@@ -1,605 +1,479 @@
 # ABV 每日五層情報報告
 
-產生時間：2026-12-12T23:09:57.218328+08:00
+產生時間：2026-12-13T21:57:57.119693+08:00
 時區：Asia/Taipei
 
 ## 當日最新新聞
-資料區間：2026-12-12T00:00:00+08:00 至 2026-12-12T23:09:57.218328+08:00
+資料區間：2026-12-13T00:00:00+08:00 至 2026-12-13T21:57:57.119693+08:00
 
 ### 第一層：關鍵字新聞列表
-- [古埃及法老也來過聖誕！奇美博物館「雙王同框」 百攤市集、星光電影一次玩到飽 - LIFE 生活網](https://news.google.com/rss/articles/CBMihANBVV95cUxPb3ktOXJxMXJjZDk5RzJYM3lpNmV3WUN5aTgwaGVSLVFnTEhoWVZDS0V3MjBiX3BVMjhJM1UwSWxBdzlqZmU4R1NKMDVlMHVFTHV6R1AwYmlONFNYWG1KMWVkMHh6TUFxRFNPUjk4YzQxWGYxMG5IaV9YX3phRkZsRUEtczVjcnV1bzROZVlqMlF2YU5BRjNQMHlpRFhPNzNOR3pmN2dQOV92aE9kTGpvNlpPM2F3WnVVaGJBVElOTXpNdVk5RFhpcGROZks2dDNEWG80ZEVZS2RhdGl5cFUwODk4M2RWY2U4aVBKZU5kZkUzcXBta2JkRnRQNmotRWhPczByZXQ4X0V0ZS02c3FIOUNxSUhMZzBQSmV6dVF1YlJRVzNsUGx6Q3lOUWc5c3hXcEEyUjZRa2hobnRXTV9kMUNldC15VmZiTE9fOF9kVUNlUmc5TkxaODBjaGhDdHNVLVBpSkR2N1lpVFR6Vm8wRGtJek8xT0FoTnVRbHJhS09Hb0Qt?oc=5)
-  - 來源：LIFE 生活網
-  - 日期：2026-12-12T13:49:05+00:00
-  - 命中關鍵字：ABV 地中海餐酒館
-- [從在地實踐到雲端創新 高科大攜手謝健南探索數位轉型新趨勢 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQkFOWGpMNThCRUtSYzJxeWJmME82VksxdXRFaThrVGRYTW9fUkxhTHZsUVgtS0xkeWR2amVQT1J5R2dNa1FLT1ZVTWZ6aXJzTFE?oc=5)
+- [餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbUVlbk80MVUyeFFYRWJHcmttRldWTGY3Y2NZTzh6U2g0MVVtX054c1FwOUIwZ0pqbVZhNTZNVGRIOVI1VjBKVDBPNmRxX1JqQWc?oc=5)
   - 來源：蕃新聞
-  - 日期：2026-12-12T13:36:06+00:00
-  - 命中關鍵字：美食趨勢
-- [線上訂房網公布 2027 年旅遊趨勢：台灣人「跟著感覺走」 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OQUUtQ2tuSTBocDh2WGRZS2lXaThFdzVkWk9sNTRxdUstbmFkNEppeW83U1IwV1lKTWN1d3RldVBpbGUwTXBzdQ?oc=5)
-  - 來源：PeoPo 公民新聞
-  - 日期：2026-12-12T12:13:00+00:00
-  - 命中關鍵字：餐飲趨勢
-- [台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網](https://news.google.com/rss/articles/CBMiygJBVV95cUxOZDc5b0NSWmdLRm1FUzk3dGFNR2tqNmFPdFBBMVd3UG5HcWNmYlU5OWlCQW1ISVZCc0NaR3ZBMTBYSmpYbUhiZXNRZmhzVk9GMmMzblBlNE1fS0RLQjhkdWllMFV4eEJJREtwMFg4THJFeUx6V1RSa2VTUkM4MnVLMEpVanRPZUZ4WElyRFNSXzJhTG96U2JtYllya2R0T0xOUmw3R1REand2d0w0cFNDT2JZa1FyTWhVU2ZDamRZVlowbW5XR3k0UXZ1djJsWGZlNkZJM2p0VlJFQXlaNTVZUVpGdDR3NDVGYVVIamRadHE4VWx4V0RXd000cFBKUE1hZ09YeFpPRjNIVEhNQTlPZXRaYWV4U3JQUUhObzhQaGJrUnVxU2VjNThwWW8za2tGVWJfM2dVMjl2VlRVNGNvS1k3Q09hdlptZFE?oc=5)
-  - 來源：LIFE 生活網
-  - 日期：2026-12-12T12:03:26+00:00
-  - 命中關鍵字：ABV 地中海餐酒館、精釀啤酒
-- [奇美聖誕週末跨週熱鬧登場 法老歡慶世紀大派對 好玩節目遍布全館、市集美食人氣爆棚 - 行銷人](https://news.google.com/rss/articles/CBMiiANBVV95cUxQa1hXM2FwSWxSU3VNdkNaamVaTGR3TXJyUS0tMUZrMUdUUU9CVVVyWUptR1ZOVVpBdEtNNS1VaU94Z2tqNXpzSU4wbXYwY2JiNG5FMEZ3NEhTLVZINkpRYTlxeU1lemk0RDZSQTlvZ05RckVGVVN5NDAyVm5yNWkyYkx4Z3FoeHQyeWFTOWZvd3NQUloyNHVETElZQmYyZWFyMlZrU3NUWEk3c0xOLUd1UkVqbFRaejd4UWFjRVV6cGZaT25OZktPTjVYYWlCOUxVWE1TUHdBc2JWQW9vU3ltTTFrZVR4T3JCRUktcTlkS0tWT0NUdnctNnVndlh5Y3Y2NnNVQjdkWkk2bkZPd05nanh0RUlaaGJ6b0R3SlF6TkNuTFR3SF9QTEdvRy01emIyTjZUM2kxTHBiM0QxNUFKR1JlN2FSeGY2TE9fUTUtTjdlYklHWXdOZmNLdzFGZFB4UnBJTjhWdjRpZDFqdXVMeXY5NWVualBfWktCYUZ2a2R0WlNyZUhlMw?oc=5)
-  - 來源：行銷人
-  - 日期：2026-12-12T12:00:19+00:00
-  - 命中關鍵字：美食趨勢
-- [【夏一新快評】賴清德政府被國際邊緣化 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWSUhkUDRsMEU3N095ZWpBMVJYSmE3aVVsRjZDQXllMXRHaUwwVXZGZVFKMExNdzZ3aWI5Mk00bTVFOW04U21pQUdPVjRfdDdwbXc?oc=5)
-  - 來源：蕃新聞
-  - 日期：2026-12-12T11:53:00+00:00
-  - 命中關鍵字：會員經濟
-- [蔬食年菜預購 蔡老師3,288元、祥和3,380元、鈺善閣4,399元 - 品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CRklzRW5rZU44VFB0amxJSUxTWGtVNmNFOV9xVUg5Y0cta2xZRWNIMzlpa0hhVVliQ3JjNjRfaXg1RG8xSFN5T0hMd0FubkU?oc=5)
-  - 來源：品傳媒
-  - 日期：2026-12-12T11:15:14+00:00
-  - 命中關鍵字：世界料理
-- [聖誕老人狂歡活動 新州捷運局全禁酒 - Singtaousa](https://news.google.com/rss/articles/CBMihwFBVV95cUxNckpDNUdyRElaczFJQ2dXR0pDZ1d6T3ZQS25iTllFMTZSX2Rrc2tfcGZBSjZOamNWejRiczBKLWtkSmtjTHZxd0hMNkk4akhvcVd3MTdtanBBQVhBcUhjMVZUdExTTXpxOGpQLWdLdVJkcWJCODdvZ3BnMjRoenlqMVZXSUtUTXM?oc=5)
-  - 來源：Singtaousa
-  - 日期：2026-12-12T11:00:00+00:00
-  - 命中關鍵字：酒吧活動
-- [基隆港國際郵輪客首破年度百萬人次 幸運兒來自日本 - 放言Fount Media](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBULVdwUFVtU2NfcmZNbWJ1Z3hsdW05T3lQNFphby04Nnp0SXpTVV9DWnZyUS1EcmpWQWxnM2cxRzhURTlIeWcxbEU5bkl0bnAwR0E?oc=5)
-  - 來源：放言Fount Media
-  - 日期：2026-12-12T10:55:58+00:00
-  - 命中關鍵字：觀光餐飲
-- [臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網](https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUZkRDJoc1g0Y3VBWVNadXlrMWRrTUwzalM5ejFWMUZXcUpqd0xZSWctUzhhR1NjRWt2UHI2SjVSRW1VZEYxQmhwLWZUS0xrUzU1eFBHREhNc3Z5SW5WZ0NPdG15NXNaYk1RZDhhRjVIc0R6dkQ4czljUG1faXRLOWc4dXRxcHpsbkRPcDFPS0FvMF9QN04wa0ZSa0dXWDlPam45SnJ4VS1vcWlpcXRnak9JWlNBV1RVY2REZzlMeEZzMmRBMElRdGRtWUJOck5EOTdweHFzWU1DTU4yeHJBc3dsTUFwZFpoYTZEUXNEblBraVVxSUM0NTRHZnBGUXlJQnFSNlN0ZFZ2c3l4R0IwOThkaEtmbDE5?oc=5)
-  - 來源：LIFE 生活網
-  - 日期：2026-12-12T10:34:45+00:00
-  - 命中關鍵字：精釀啤酒
-- [油尖區打擊無牌賣酒 搜酒吧餐廳拘10人 - on.cc東網](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeDRYN0ZOZlVXUlJkOGdUN2JRQVp4dUI3dkhsTzV3STVRS0x2cVU3UHg1anR6ajdPTU1oSVJDczhmdEpPMTZhandhM3dqLVlJbDJvcTJsMVBsYVdKX0d1NXowbjdOT2tWZDIxQnd1WTRSdWdxR3plbktDaEo0amdFekJNX0tLTHBiRjgw?oc=5)
-  - 來源：on.cc東網
-  - 日期：2026-12-12T10:15:14+00:00
-  - 命中關鍵字：啤酒餐廳
-- [大海開吃啦！2026茄萣烏魚海鮮美食節登場 大型氣偶聯展萌翻全場 - 行銷人](https://news.google.com/rss/articles/CBMijgNBVV95cUxPQldpYjM5YV9vbWRnVG5Sc1FrUVRESHJwTW54R09qU0s2QWttejdqUU9LRU9wUXNzS0NYbHZGWlBrcEZBM0JUZUVWTG9RUVUySDZ5QUpiRUhxdTVIbjdlVXI1S0N2czR0aDJkcDVtTzY5Z1VkYlg5Q015SEVUVG9NSmh6M2Y3SE1mRGZHdE9WaEx0Xzl4WkZYV25udDc3ZV9rRkpySkk0ODc3cnBnaElQakRLaEh5WTA1SGJjSzF0cUxVSkctQk5IV212RHpPTGpVX2hqVGRyZllJV1VxQk9Qd3NPWUlPaHlLeXJlSzdOOUdSREcySS1RRkNIbkJWLU5haEM0RVJ4LVo5TXl6QlpmWXk1YlJ5bFJENUR3Q19XOE5vRU1hMGNiSDhLQ1BYakNsQ013NS1qZHFzLVZka2I5cGhhclpERGp0WHFpckgwTVpxa0d1dW5uOFA5NjRmUnhKZV9fM3U5U08wQ2xRd3A2TzIxc1hqSTFuVnZhbF90T3V2UnU2WmttSmNldXZqUQ?oc=5)
-  - 來源：行銷人
-  - 日期：2026-12-12T10:10:08+00:00
-  - 命中關鍵字：美食趨勢
-- [2026茄萣烏魚美食節開鑼！大型氣偶聯展萌迎海味控 - 行銷人](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNSTlSSk9hQ1AwcF9XS1hJc1cxSEdIcDJxbHJiRmZWVm9JeFowaHowYmo0bFFiRnlJVkQ2cTRhX0phZXo5aElsaGRrLVNpWUF3V3NkM21YMzA5Z3dfYjNXby1YVFBmZlNkaUxQSlp0RllKajduS24tWl91WXdiOExpX050SUdOYmx3Uk40OWJVMlRtc3pIMlhlUXpfM21oZlJ5N1RyN3lVY2JJajRvVEUwQnlpVkRiV1hwQ2dNSmFVNmZkODhPdy10OFVFVUdYbHVxQy0tSGpMcnBrenViNElYVkFTbGdiSHVhd3k2by04czFCcGo5cjN5NkV5alRCVzNpcUt6cXRPeGNHQ2o0WFhFRlBJTlZjYmxpY1l1QzRxcHp1ZC0yVUdSX3dvNHZoYk9tUVNCMmVZbUlCclRoUTl0dEpvX0xVX09UMDc0REZnSW5ORTJWYWJZbGlWOXhDN1o0?oc=5)
-  - 來源：行銷人
-  - 日期：2026-12-12T10:10:03+00:00
-  - 命中關鍵字：美食趨勢
-- [《黑白》鄭智善飆罵年輕員工！曝對方提「無理要求」　來賓全傻眼 - ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5haEVScVpnSTI3ZDR4R1pFSHE0bUd1c2p1dFU3NFNnVm84SW91Nm1obG9CYWZfRGs5TURZR1Z0ZmpNN2pmSkYwSWlrbjNnVzFWSnJZRE9CMEpxdGpFQUHSAUtBVV95cUxOaFpOUGZBc05IM2tBV0dTM3N1NFRGWHh4ZEJIR1pyYWpoWXVJekdveC1aSlRZejk2bld0SHJWWTg5enFJQmJIZnVGaEU?oc=5)
+  - 日期：2026-12-13T13:25:09+00:00
+  - 命中關鍵字：餐飲趨勢、台灣餐飲市場
+- [餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6WWFMTGh0c1g4bUpxS1UxZk5paVlDb3gwQVdOUHpDQkt3N095dWgtX29Vd2tBR1U2Q2dpWE4zY2M2bEdUZ1ZQSG4xb1BjbThJcHdOaEVjSjdoM1cyZkHSAUtBVV95cUxPUVNRWEc2bjBzbEwyOEw2UjFhSVNxLVJPZDhoeGFhbHF4M2RJNC12d0xaTzVkR291eHg4cWZ3ZkU0T3NfMlBwMTBrd0E?oc=5)
   - 來源：ETtoday新聞雲
-  - 日期：2026-12-12T09:57:00+00:00
+  - 日期：2026-12-13T12:25:00+00:00
   - 命中關鍵字：台灣餐飲市場
-- [警方打擊油尖區無牌賣酒 巡酒吧食肆派對房等拘10人 - singtao.ca](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHUwcENPQmpTOExsMzZ2ZFJQRlg0aVRXZVBwSzdKSXpTSUYzLXBiYVpWRi1RMHY4QWo0NXhUb0NHOWtZSmx0NDNQTlROaTB4aE9RMGZaeWVJYWJjbkZaNmotd2FiUXkzbUU0M1dCZlR0aUZXdzBSajJWTlZSeTR5aHNERlN0QzQ4ZkHSAYoBQVVfeXFMTWh1MHBDT0JqUzhMbDM2dmRSUEZYNGlUV2VQcEs3Skl6U0lGMy1wYmFaVkYtUTB2OEFqNDV4VG9DRzlrWUpsdDQzUE5UTmkweGhPUTBmWnllSWFiY25GWjZqLXdhYlF5M21FNDNXQmZUdGlGV3cwUmoyVk5WUnk0eWhzREZTdEM0OGZB?oc=5)
-  - 來源：singtao.ca
-  - 日期：2026-12-12T09:49:42+00:00
-  - 命中關鍵字：酒吧活動
-- [飯店異國海鮮季，三款泰國蝦、現切牛排、炙燒和牛握壽司、哈根達斯冰淇淋吃到飽 - 陳小可的吃喝玩樂](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvanpGUnlxVHp1d3NmYWE4clBlQ1RXWWpBUGxkMXdrSHhsVUd3SHF5OERkd2g5cEs3Q3czcjVtXzRGYWEwMVhTVjkwWmZnV3V1aXllTXB2NXJjVEhNcWEyVi0ySExLczhW?oc=5)
-  - 來源：陳小可的吃喝玩樂
-  - 日期：2026-12-12T09:39:52+00:00
-  - 命中關鍵字：異國料理
-- [伴手禮是城市的名片！臺中十大伴手禮票選12/12-12/13市府廣場熱鬧登場 - 勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tazZlOEVtZThPekpWU2l3ZzlYTGliN2g0SVkydGRyT3VESE15T05wd2NxSmtBOTdGQy0tNGEyZzJXY3VIcFZEYkhNS1NjYVl3V1E?oc=5)
-  - 來源：勢傳媒
-  - 日期：2026-12-12T09:34:19+00:00
-  - 命中關鍵字：美食趨勢
-- [豆皮壽司美國米 by YPH - 愛料理](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1jMnBHRUUzVjBPV2ZmMHlCYmF0Ui1DVzRVOHhHZElFQnlpWjlUS2owcEwxUEUyT041Y1NRVjFIWXFJb2NaWGc?oc=5)
-  - 來源：愛料理
-  - 日期：2026-12-12T09:33:58+00:00
-  - 命中關鍵字：異國料理
-- [警油尖區打擊無牌賣酒 拘10人包括酒客 檢$4.3萬烈酒紅白酒啤酒 - 香港01](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6WDVVTkZHaWVGanhvWHpBNVJMMm1Rem5SSUw0WGtNYnpDQW9ucE1mWjZnYmdCQUlhXzl6LUhmN0dwb2N3U2hTb2k3OTNfdw?oc=5)
-  - 來源：香港01
-  - 日期：2026-12-12T09:30:06+00:00
-  - 命中關鍵字：酒吧活動
-- [紐約名廚推慈善午餐「收入捐梁傑財家屬」125元位子全部訂滿 - 世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CbXRKZUdfaGtQQVhVTTcwZWFIN3VNV1h5SnBnNHFzMGRfZGE5enRZVmtIdGNtYmNSUnNPRlhHNDVScUxsQnMyS3N2WXlMR3BTVFVMYk15VTlBcDVCeW9PVG50OUZOZ2fSAWdBVV95cUxOQm10SmVHX2hrUEFYVU03MGVhSDd1TVdYeUpwZzRxczBkX2RhOXp0WVZrSHRjbWJjUlJzT0ZYRzQ1UnFMbEJzMktzdll5TEdwU1RVTGJNeVU5QXA1QnlvT1RudDlGTmdn?oc=5)
-  - 來源：世界新聞網
-  - 日期：2026-12-12T09:10:00+00:00
-  - 命中關鍵字：世界料理
-- [法老王攜手聖誕老公公！奇美聖誕周末回歸首日吸破萬人- 瘋台灣 - 觸mii](https://news.google.com/rss/articles/CBMibEFVX3lxTFBLYlU4ektIdnQxQnBseVNQVUpqOC1WelU3a2xNejg1NHNtSU5xMmVsNy1kN3pHdWZWQWIyN1AxLXpmLXMxZEhOTFZET3dLSnU4WmVUVTc1STExSC1UajBxSl9OR0VJWER3dDNNUQ?oc=5)
-  - 來源：觸mii
-  - 日期：2026-12-12T08:48:07+00:00
-  - 命中關鍵字：異國料理
-- [在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWERTWC03TGFucDBvRlpsVF84UUpZaURET0lyRTBKNFN0SG9kZWlsX2pOS3hJeHNwNHhjOTQ1eWlxUVdDSmN2SVdQclBkd2laVjJ0WE5xUFA?oc=5)
-  - 來源：Taiwan News
-  - 日期：2026-12-12T08:46:00+00:00
+- [新疆天山女籃 vs 河南豫光金鉛女籃 直播 - 懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sUGkzUnVjVVRBX18xSzdudEdON3p3TzBWeE9EdndZeFZ3R3hjOElFcWdVVGRESXBBbWxoblBHUTdUcWhEZ2Z0dWZOUWU2ODg4eVE?oc=5)
+  - 來源：懂球帝
+  - 日期：2026-12-13T12:00:00+00:00
   - 命中關鍵字：啤酒節
-- [台東鳳梨釋迦銷中收購價跌 產農盼企業民眾支持 - 放言Fount Media](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FQzR3eWRWd2VvMmJfaHNzV2JnZ21aMmdWNWtBdnczcXY0cjE5VFl1VG5PbDVhOXVRR2dMaU1aNUJtbkRZYXdLV1M5UXJpbGVUSlE?oc=5)
-  - 來源：放言Fount Media
-  - 日期：2026-12-12T08:35:58+00:00
-  - 命中關鍵字：台灣餐飲市場
-- [2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網](https://news.google.com/rss/articles/CBMijAJBVV95cUxPaU5jdUQwbkxhUE1vdF9iWUdEbDhuZGZjUllnd1BBZ2JsMTB6RFQ2dDRxaFNKZjVxT0l5aHpEaXd3YVJlbXZ2eXh2eUxfalFhN1ZVYjd0R2VQQlE3Wl9iaE9KZTZPT2t0LXM0NFVqOEl6YTRJTk5QWnRSZ0UxWDV0Uk9VZTF6dWR5RFAzTnFMZHhBeHNWTldjUi1iSVdXVTZZZ21nVHFkZDVNeFljd0Nxc1BObUoxSGRKUllkUExsaGF3RE1FQWQ2U0w4QVZfQ1ljcVF2ZUdWTWpuSnotc2tPaE9NUDhLeGVFcTRrQTBhbmdwcnNUTXhWYkUyRGVOM1lzcUF5ZHdLeWlZeGkz?oc=5)
+- [影音／池上不只有米！ 黃豆+米穀粉做成豆腐餅乾 全天然又涮嘴 - LIFE 生活網](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNbTZ5QnlyR05DRmtLdWdnaWIzcnZ3RlVXa2lKSUpfbDJJVzFfTTVfdWJ5OWJvekgyc29YY1g4OVcwU05sUnhHQmFKT3IzQTE5UzBWOFRvOFVOQVc1NXUwQVNnbjJrLW0wZzVCWlBjVF9jdTdsc1NwaGZqQXpmYW9WdGlwR3ZpVm9jQ0ZudnBkTnhUN013cFhudkhpcUFlQmdNd0tkZTRza1NBMjc3ZWhkV2RyUXI3Y3pzeW9DajlFZFNwRjBDcldlbjNzYlliUkdJYmVFX2o4T2xZWmVuNkNHUVNyck5MLV9aYlRmNUNZSEc1amkzaGpzbTJ4ejZRUHJPenEySmZXdEtjSmVKODQ4UzJMbVVaRHpsS0swZ1RHRUVsYTFhU1h6ZE1CX2hzalRwNW1WTVdBQ1E0ZjNacC0xNm5ic2hNMTJ6Z0VYRmNtU2YwTU1TLVZTay1lNnZ1TjNnSzJXWmU2Y1NfeFFQY0hZMlRRR3YwZw?oc=5)
   - 來源：LIFE 生活網
-  - 日期：2026-12-12T08:25:40+00:00
-  - 命中關鍵字：ABV 地中海餐酒館、精釀啤酒
-- [藍海饌突停業！行銷專家：2層面須關注 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tNndsRFNfcmdJRGVaTUNqOGlkUk0tcFg5dl9ycmI1MEVtckQ1RndURHY0UFBTSVhxUUloLTFEVThlV3NVZDF5TzlGZFplUVJxM0lTdU1EQlBsTER4?oc=5)
-  - 來源：鏡週刊Mirror Media
-  - 日期：2026-12-12T08:18:00+00:00
-  - 命中關鍵字：餐飲行銷
-- [韓國娛樂巨頭CJ ENM布局新竹？《棒球傳奇》將新竹棒球場納入拍攝規劃 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YeXpUVW03UUV4QlE0ZmxPRW9MX2NEOHdCeVBEaTF0eExOaWJVN2VBSXhybEJGS1cxZXQ3dEI0TVJuWDBjbzZ2Skc5NVlOcmh1OEE?oc=5)
-  - 來源：蕃新聞
-  - 日期：2026-12-12T08:10:24+00:00
-  - 命中關鍵字：觀光餐飲
-- [圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞](https://news.google.com/rss/articles/CBMinANBVV95cUxPcG94cWxJNTdkVGFENkRtZmFaSnNra29IMUcxMko1ajVvbjFWYVNlakJ1WDlId2pDQVpBaGJERGh1cldmLTdPT1FuUm5WZl95SkpVQllMaWlXN1c2ZUdYNUxBeXJXV3AyWjhlUTdUYmkyR25obG1TWFlPRHFjMlUxTkVIY1NUeWdxaXBvc0JmYWQ1aTYycTVPNnU2dzAzZWhxSzRaMlV6OVJZQ0RFa1RPR29QMXFreFVENllndFU5UkJhOUk2R3lRNW44ZFQ5dGRCWmRUempZQk5IcHQzamJTWE50R196SXZBTEdTTURTWmhQeFRTWWhSRmRwV2dCV2lza2o5OW80Tm9qbFF4Sm1nZWlXZTM0Wk9jUno3OUpjaUg2NXVmcFhJdkhDQkxDN2RiakNvZGFoU2FJMXpjOEZvWjAyZ0Y5aXNHcnNCa0pUdUVWZkxUNXBZYUo1M1dBRjdOa1JNc0V5T1dlTHNQOF9GZWhZUng5UXBCeUJTcFFUb0U2c01fckpLTjhhSk5PNFNTQ0gwQURrbXdJMHF6?oc=5)
+  - 日期：2026-12-13T11:47:22+00:00
+  - 命中關鍵字：異國料理
+- [唯賀餐飲高峰會 五大核心能力領航品牌突圍 - Yahoo新聞](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOREZKYWNtNEY3VjA1R1d3MV9xdnV3U3hTbHNXeEFUeWF6dllxNmpLaDdRNHNwaWxEa1ZPSEdKazU5QlI1cjlob0NzZXVEb1pTYnVaSnF1SmIyaFpoVVhLRU1vNGplV0tMSGlBSU9JMG1NU3kyRl9lVkEwd1h0aUtsTlpnY2tacC1lQjhnWkJlc2lpeDk3TGJiTnNyOEYxRmNNLWp3bGd4a1dqN0d5TXAtbzJRTkVJZXR3eUt4VTZvcm9RY1hhYm4tdzRjcnRMTEVuel9CZWplLUVZWEY3cjdtdTIwYy00RjBWS2Z5aGtWbklQcHE4QVhEVDFoVkhGZ0s0Tk4zcU56MjdpT2NLUlV2YkRTckRyNlRYWW1ielBsS0pTVXdzVXpzX3lqSEJqeVMzT0M4NkNuVTk?oc=5)
   - 來源：Yahoo新聞
-  - 日期：2026-12-12T08:09:25+00:00
+  - 日期：2026-12-13T11:40:34+00:00
+  - 命中關鍵字：台灣餐飲市場
+- [薩巴蒂尼：比塞克犯錯可以理解，但凌晨4點就不該開車 - 懂球帝](https://news.google.com/rss/articles/CBMiW0FVX3lxTE14MDh6ZE1pcGxXRHY0TEN2dnpSSnpqWjhmS3JTaTk1UTlWVlhHNjRxQkN6T210VWxaRHFlMjdOTlNOdU1qQm1MU3Y3aExTVGZtNUZ4WU1rR1h3NTg?oc=5)
+  - 來源：懂球帝
+  - 日期：2026-12-13T11:37:00+00:00
   - 命中關鍵字：啤酒節
-- [國籍航空首例！華航宣布取消機上免稅品販售服務 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxNckpYQW1pVnIxbDFMX0dVWTBCTnEtQ21EeGIzRUhkWllMTVA5blNXaVJySUE0THpfejRuZ1N2RFFJd01FVkZkOUlvM19wR2RzRGNqTzhiazBMNmxBVlNfMm05dUk3TkxMai1yS2FvdktJY3pyRDJFcjBudnZCdW5EU0tkcFlKenQtcndXTy11T0xNTnlxb0htT0dEODlRUFlJaDRhRmxDWGE5aDBEU1BsQm1LZ3RhekczckdKbUE3bWVIaXBnSlhUVjdqOTJfWGxyYktlOGxBTHdVbUEwU2xHbnlfQ0pVTWQxajVxazRSNG5scWs4RHZLX2JfTHduYVVxZ2pHQ0pQNlB2NENCYkx2Si1pb2stbFJYQXF2X205bUQyZWlNTVNKM1NucGVpNTZudVhhZkxiTWlVeXVyY0huSnpPWkQ?oc=5)
+- [山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ydEp1cDlsekxvZ3F4dEJWS0JuNXBlNGNWMzdLOHFmc1ZXTlFyV25qLWJXa2wtaVlHa19QY1JLOHItWTVDV1ZneTZ0bXlQMTJ0eVE?oc=5)
+  - 來源：懂球帝
+  - 日期：2026-12-13T11:35:00+00:00
+  - 命中關鍵字：啤酒節
+- [全日空再爆資安問題！駭客入侵不正當存取 　4700萬會員服務喊卡 - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsRkowdzNXS2Y5YzFqRXYyV0JrYWtUNGstaEZOTFNpQno0XzA1eEZEekx5ZXR5dks0TnFnSjBvNzU5ekNOZDhmU3J6T3JYdmE5SUHSAVJBVV95cUxQbEZKMHczV0tmOWMxakV2MldCa2FrVDRrLWhGTkxTaUJ6NF8wNXhGRHpMeWV0eXZLNE5xZ0owbzc1OXpDTmQ4ZlNyek9yWHZhOUlB?oc=5)
+  - 來源：NOWnews今日新聞
+  - 日期：2026-12-13T11:21:20+00:00
+  - 命中關鍵字：會員經濟
+- [「日本三重祭」12/12登場同步打造三重觀光主題展示 - 台灣民眾電子報](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oQ0prdG0yRjFDYXd5ZXJIZUtZVlBkYzdHTnpPak12SXRNWTBWZjk1QjcxcmZZLW9NV0Y0S1RXSXhkRmNNQkotSA?oc=5)
+  - 來源：台灣民眾電子報
+  - 日期：2026-12-13T10:39:49+00:00
+  - 命中關鍵字：觀光餐飲
+- [購物節壓軸抽千萬豐原好宅廣告片正式公開 倒數兩週消費登錄抽大獎 - LIFE 生活網](https://news.google.com/rss/articles/CBMipANBVV95cUxOLXRuTlNROXNMYk1TLVdJc0NmVW9nQklWc05BczJ3bE5oMWs2aHR6X2loVHVrR0hrQVE2THVwRkZMT3FQZTk2RDdwa3NsZ29CVENOdFlOVFhFZEhkRjlUM3FNc21WZHpqcFJwUjNIcC0zTV9HbE1rbGJpYkVfN2NhRHJmUlViYW9mZzRvOFJxZXVnN0tjMUVjQzRFZDN4dUtrUXpQZFhJdDhIMFR5YWlQclZ6M1FYWjY0VmJ0a0ZwTXUyNVJWRDJEN0JucWtBT2w0c1ZlNW5yS3JQanNxU3N6LUhGQXZlZ0dsVmdkWHFObmlNMlNqb1dCQ3NrNTFncWxiekticTFOWEJVZFoyRS04RFloNjV1RmJnQ01mU0tHbFRJY3NVMFVfWUF0UmtXXzVyY2FIakNGWFk5dkVmZC1ldGloQ05hSHlnR201elBtd3B6WGtSb1RlSnp5dVFoR0x5LWxQSkFyWWhyd2ZEejJyV1VGMkVPNHRWSkgxQTlqdmVHUk9uZC0yQVpXSThFLXFkYVdna2N0NXdTcEVTUGZBd2RMeGU?oc=5)
   - 來源：LIFE 生活網
-  - 日期：2026-12-12T07:47:17+00:00
-  - 命中關鍵字：世界料理
-- [《產業》超商、百貨業 加碼放大點數 - 富聯網](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHFpXzJiT3hQdjZ1S0Z0aTl4STA2R3N0WGRJeVN4cE9wU2VKOXRxamd6bXN5VDdubk5obDI3b0Q2U0F4ZE4tVFB3MzdDYUdqYkVUSXZJU3pQQU1jc25MTDV3WlhtN1ROcjRPQkEyT1V6c2laSFlLVExBUDE5VElqVTR1STlLWkZk?oc=5)
-  - 來源：富聯網
-  - 日期：2026-12-12T07:42:00+00:00
-  - 命中關鍵字：會員經濟
-- [股市受災戶／「鼎泰豐排隊指數」象徵股情？餐飲業老實說更怕這些事 - Yahoo新聞](https://news.google.com/rss/articles/CBMimwNBVV95cUxNUUZSQUdEUWN0V2hPTGxPTnFHeXZ2dl95S1had0lQNVNocF9DU18wMUcxQm10cEdJOFpNS2haR3R1YVFNaXRMZml2amJBeUJkV3NPZFVQc3lKQkN6dlktODlCY1dDOHRQYUxaSEVzY0c4NElTd09oN2JnSzgzVTB0c3duUmwwRFN1a3hSUVFpeGtDM3RnQTREVXFYSldxTWlyTWFIUnExeXNYOUNhTlZhc3NmQmVxVFRMLUVfUWFOejE0UEg1ZlFWRTJKQ3lCOE9PTnZNTjdpNlJKN2xWNDBjTHRFUkFxdi1lN20yRC1zUExSTTFFeEVkaXc4RkM2SDBxRHNKVVcyUUZpMnUzN080RFJOcUhxUTMxek41eVdsNVphWU82OVg4cU1LbGIwNU4yOVZjSHY4NHRJbWFnMjFKZWo3UDEtRHY2OGdzb3JQN1JkZ21RS0NfTmJPdzlpcm02dktmTFh5ZWNSMmFUQ216cWkwTEI0TE1oY1ozbmw4YndWcS1vRl92dE80YnA0aFNwUzZOeHRST0JUWWM?oc=5)
-  - 來源：Yahoo新聞
-  - 日期：2026-12-12T07:25:37+00:00
-  - 命中關鍵字：台灣餐飲市場
-- [RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵 - TechNews 科技新報](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeld6OFd2TDdQb0NaT1RRYkRlZmZ1S2ZNZ1JOY0doQW9PTkcwd0FDUlVHZGRxZzNTRmd5Yy1XYlRvRUJnNE1idzlab0JFWEpmS2poM2FQSnBEMnJWbGoxalJSX0ZuZ05TZEVta2Jtc1hzbE1WbDhSYzV0ZjB5cGUyOEVlemxiNFM1eHF1SFpMSXNWdHFXSHFRWE9nNA?oc=5)
-  - 來源：TechNews 科技新報
-  - 日期：2026-12-12T07:18:35+00:00
-  - 命中關鍵字：會員經濟
-- [台灣虎航Tiger Run吸引7,000人參與 報名費轉點數搶攻會員商機 - UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Pdm5CM1N1VHdYR2ZMNmZ1M2VvM3puUHY5S3BOTTVoRzRBemNBZnYya0pwZ3Qtc0pPWXVQQnV6NXpOdFNhc21fRHdJaHpmc2xP0gFWQVVfeXFMT0NFTE4xWS1ObkFlN2RPV2txamRGRGJsQjRBalE5MnFfZ2RhR2Y0cWxWV0twSlJTM21yM0F3NmdzeUh5V3lJVnI3UjNaVXRCRXl3NGh0OXc?oc=5)
-  - 來源：UDN
-  - 日期：2026-12-12T07:08:34+00:00
-  - 命中關鍵字：會員經濟
-- [7-11 OPENPOINT點數快到期！6000點可換7200元抵用券 - 壹蘋新聞網](https://news.google.com/rss/articles/CBMiggFBVV95cUxOM1RzRjE0TDRtVVQ2LXlCYWtudEpqTkpKUldKMVFta29QY3lsRzFvN3EtcFB4Smc4ejJWNTdHT0lPZEVNY25GcjB4Z0VWSXNBcVpfb0c2UFRNVWJTLXFNUVZOY19WZ1NPaVdoSENEQnRfS1Uwc1VhMFdmOTh2dl9TQ0pn?oc=5)
-  - 來源：壹蘋新聞網
-  - 日期：2026-12-12T07:02:00+00:00
-  - 命中關鍵字：會員經濟
-- [2026關渡蔬食市集 匯聚特色美食感受永續生活新風貌 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VUVQxUnJqNVZsUFFYeVFEN2tPSndfSzBNSkg2R3E4dFdzQjg1YVVQZmhPNEFyeVltVzFxY1FWV1R0SEdKbEV4aC00SmpjNWQydlE?oc=5)
-  - 來源：蕃新聞
-  - 日期：2026-12-12T05:58:42+00:00
-  - 命中關鍵字：異國料理
-- [米其林星級主廚的餐飲團隊，將如何提升飯店的價值？ - Bella.tw儂儂](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlYyNWszTTZqTlZZbnNXMkZQQnFrWldpaW5uT3RJdDVQVDlEQlRRMU9MVnBQUjlYVThKSFFEYjhwUFp5OFZTWWpMa0Z5ODQzcThiLUM2NEtacm9wVk12Z1ppblhCbUhKRmdYZHNXRGRfNVhTVDNRdGxaamx4UWFnejZpX1QyUHZITU00WS1JQ1NqWHcwa2tLbkZZN2dQM3ptazhxM3R3djQ?oc=5)
-  - 來源：Bella.tw儂儂
-  - 日期：2026-12-12T05:48:22+00:00
-  - 命中關鍵字：餐飲趨勢
-- [香繼光11月營收年增6.4% 再推新品牌搶市 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUEtiUWxjZENWREZMaFJ4YS1nQnpRSmZKRUpaM0pvLW02LXZZVGpMb3FuSGtSaXJ1cFA5Znk1aUxOTXpWQUVEUDNLZWFhQUNNWjNOamVBa0FtV2gw?oc=5)
-  - 來源：鏡週刊Mirror Media
-  - 日期：2026-12-12T03:50:00+00:00
-  - 命中關鍵字：台灣餐飲市場
-- [百貨餐飲戰再升級！ 炸雞連鎖11月營收年增6.4% 再推新品牌搶市- 尋夢新聞 - 尋夢園聊天室](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FeFczV0hpWGc0TXFrT0VSU1JDVWNnUzdjeFgwbFA2NWdRbE9aaUZfNVcyOXlCNmxQLUFsZWd4MUwxRi1MMEVsNVJRUndPSHRqUXdwWE9tRG0zZw?oc=5)
-  - 來源：尋夢園聊天室
-  - 日期：2026-12-12T03:50:00+00:00
-  - 命中關鍵字：台灣餐飲市場
-- [12月11日焦點新聞 (A1電台YouTube頻道) - singtao.ca](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbUo3cGJzNVY3MnpSSUxyS2czRW83ck9MamotcUVwZFFISzZBNWdyWXFJbkxGRzhZYUZ0Rm5ZX1FQTl8wNFd3WEdCdEd5YVNOQUJReXBZRTU3MFlDSFZWX3lVREVMZ0xIS3pEb1FFRXlSYUwzYWVzUUZOTjhyVlMwcnNpU2VfMnZqT25GMlNGRUI2ZThtTEMtN0NMSmdtT01uXzBqWlVhWnJ3RE1NbkJNS25POWhud0hobWxmTDh0QmExR3ZFQzREUng1ZXNNeUxWd0R1enlnRlpHRDdVMFF2S2ZDNUZnSl9fVV9YenZDNA?oc=5)
-  - 來源：singtao.ca
-  - 日期：2026-12-12T03:45:00+00:00
-  - 命中關鍵字：啤酒餐廳
-- [千千YT經營10年宣布重大喜訊 全新身分曝光好友阿翰親眼見證 - 緯來新聞網](https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDZsMmxGNTVHT1JnU0NBNDRVZTM4RklTeV9HUzRjZVAwOTlGMmpFckk4WERvZFd5bEpsZlRsU0RIMjRNR0JxZnVrdXAxWTlKbFNmZm1sVWhncE5LV0h5Q2NEdGpiaVc0QjR3TW5weWNtNHhhZ0hoSDhmczN4Y0ZGZnFEMndEdw?oc=5)
-  - 來源：緯來新聞網
-  - 日期：2026-12-12T03:38:00+00:00
-  - 命中關鍵字：世界料理
-- [警方公布新照片籲民眾協尋北溫失蹤少女 - singtao.ca](https://news.google.com/rss/articles/CBMitAJBVV95cUxQdGZlTUVDMldBVDFRTGRiX1ZISEtMR1RXR2Rjc1pDamUwaEhUSm9Wc0tRQml4NlJFa0Z0RURJQTVzdVQ2OGZJZHZ2MG01WjZGNXB3YW9ibUdOMTJ2eWhMNjR4cFYybE95XzhQWDhuVF94WHY5TGdhaENPelBoRkV1bXhmd1FVRklaRlpXZTB2bm5iLS1hRW1fS1EzWUVITWpZSnNfYmJEMms3c0VQNjVySUxCaU1NQ2paRm5IQTA4VWNIbXljd2ZHbzE1bXpZNFY2ZTR2dnBfVU1jMnhiV3h2R19pMWVsUF9aOGZTSXp4Z3BxdFZvUTVPM2dkcWljcTlJcUdrLVIwRjN1NU1La2RWNjdJak80UW9jSHphTy1WczVYT2xQMXFwMWcwZnZrNERJUFFIYtIBjAFBVV95cUxQM1hocnVuandzV2pzcDhxU2JmUkF5MXMwV0RCbDVZTUh2X2s2SmcwT3VnbXBYa0gxdUg3MlluaVl0TXZTSGNNZ2ZrVmozd0U5LUVxSVpqSHpSTTcwaDhKTHNmTHF6ZEp5TkJiTldHU2Zab1RYc2RpNktUdDBYd0kwNmhRcXpGQnRzS3ZtTg?oc=5)
-  - 來源：singtao.ca
-  - 日期：2026-12-12T03:21:06+00:00
-  - 命中關鍵字：啤酒餐廳
-- [春節出國搶便宜！機票來回含稅3999元 宮古島買1送1 - 中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwOEFLSXgyenF3OTN1MWNRbklCb0lnMUhmSTlyRzlQT2ItNkZfMmhXaFh1b0hhS1o2d2FzV1Y5RU55RzVBRjFHc0hhdXZ3VlFWWnB4MEkwMWpDUkliWFhPSmcyQm9PWU11N0xsb2ln?oc=5)
-  - 來源：中時新聞網
-  - 日期：2026-12-12T03:11:09+00:00
-  - 命中關鍵字：觀光餐飲
-- [日本三重祭登場 WIRED CHAYA推4款三重限定餐飲 - 行銷人](https://news.google.com/rss/articles/CBMizgJBVV95cUxQcTRjU0tyVWUwcEFoa2RpYndjbmM3NGliUWhaaVJIQVNVNFVpcElDck5wVjFZM2cwN1FiRGVjSU9PTHhsekk5b0tEemRZbnEySzM5OUxWRTVxZTF3TTRjQVBXYURuY0VPbnNLaEJtS0VsUkc4UDYtYzUyUWhnS0UzNnR4d3M5eVBjOXEzckNqakpzNUV5WjkyWnhYcWtpUHB6aUQ3MTZNVW84X3hLVkJBcFJUREtiQUo4NWhYX0pBanJjQVJHci1IZ2VLWUQyV2ppZTY3RHNxTEVISnlZYjVkV25ERXEzRl9QT3RLN3E2TnR0WE5uQTNuUVJwOXp0aHFFU0VWQTN1UzNvUmEwSEZEUmpXR0pHR0dGU2htN2ZfcDQta2RfODZUbjhkY0lmQUFXSnpfU3NDaFVCR3B2amNXTk1DWmUwMVZtdEdSZUNB?oc=5)
-  - 來源：行銷人
-  - 日期：2026-12-12T02:25:06+00:00
-  - 命中關鍵字：餐飲行銷、餐飲趨勢
-- [日本三重祭登場 WIRED CHAYA推4款三重限定餐飲 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSk5EY3AwMVVGclVqeWtkT2hHUi1ILWo3Q3Vmb2R1SjlBTXQ1TUJoUFk5UGdnbDd4Y3FqNWNVSEVjY2ZDOHlVM1I2RjZWckJPQ2pkWTF2YU81UHVKRkxRbjM0TkxoSWp1SlNoWFRoRVY5OXNHT3VLeFhTUTBHbjdVZUNucnJfU25QdER1blI4aFUxZmJHbWZRbWhqV0wwRWxVN2tIaEZrTi1yV1dPdmJ5czVVNVJybW5OeElaRW1TdnRuNjZ3bmxRSEhxRU42ckZNalhOclJfeG16djJKQnpsV2RTbzhEY0huMTFJTkozTFBlamd4eWVJcHVha2dCbkd3bzB0X2w2YmpqX25QdjFtUGZ3Yk44OU1naDBxYW1jZC1VQXRYWE9VdUVTejhyWXM?oc=5)
-  - 來源：報新聞 Mega News
-  - 日期：2026-12-12T02:01:43+00:00
-  - 命中關鍵字：觀光餐飲
-- [【冬遊卑詩】維多利亞全新體驗：圓頂小屋晚餐及海上漂浮桑拿 - singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQVFVFLVAwSEU2eUIzbWk2U2NXR0J0cDJRb3JNZWQ0Y2kyeW1ENnpISnYzU0pDckZ5NE1Qem1KMU9hcVd6b0x6LXdReHlTRC1QNzFjcFdGTTJ6T29Ea3BCQnk4V0NrN0FOTkladHJTQlZDbnZCMlpUaE80S3RubDhmS2FNbVZ3RUpvOUZYSDNlZ0xkYUZ6cm51ZUpwYzJZZmF3RE5uQ1lQZVJYUUdYVkxlQUNpaVBnams4OWdPTVVCbmVzNmh3ZjRKTkJ2UmFWTFVZREVKYXo2UUEzMFZCUlcyZGNzX2pnMnkteF9JOHVONlBsaHlDTWVOQTVzeHlYMGZlOE9JNW50VWxPVWNFWkFzYkJmblFIYXZzajI0UGpCODVSTXg3SV9qQ3NkLWlBTW91SEhOTzJxZ29xLWF5WnJ2dHpaZDlnWGhSeTZVdnI3TVYySl9YS3ljTTU3NGYzQQ?oc=5)
-  - 來源：singtao.ca
-  - 日期：2026-12-12T01:44:23+00:00
-  - 命中關鍵字：啤酒餐廳
-- [聖誕好去處2026︱三大冬日小鎮︰中環巨型22米聖誕樹＋沉浸式光影表演＋尖沙咀太空館水晶球＋銅鑼灣戶外酒吧及市集 - etnet 經濟通](https://news.google.com/rss/articles/CBMinAFBVV95cUxObE5DY214VXFTUFl6WGh2WEVsbHZTUU9tSlM0Z05EUWlDSlo3T3BZdjR6bFgxbHJ0ZmRRNXBKZ1JZc3BYdnU2cUhOQVR3eXpCTXZ3VGF5N1d5WVBrcDBYX09QcVNkQldwVGhDeTRrQ1dTa0RaVjFnRHY1LV9pd2ZIUjR6V3JLMF9MbEhCSzJJbjhpR3J0cGl0XzZWNm8?oc=5)
-  - 來源：etnet 經濟通
-  - 日期：2026-12-12T01:21:34+00:00
-  - 命中關鍵字：酒吧活動
-- [旅行劃重點！德國十大城市 - DW.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNREUxelJOUlpEMEg1M2JFby0yLTdrV0N6Q0dmbl9ucS1jRE81Z3RWVVByb3lQQTdLaHlQWmc5RDBXSWpYTkE4dXJNTV9EMmEyQl9iTlo1eFdkV2h5bmQ4UThPdUlqVG83WDdFLXV3RzhraGRlaWdfWlBLUUU3ZHJBaElOU1A1RE9GNDlOYUJoWE92WFZjWHlLUXBvT2tRLUg2VDByYWJHd08xMW9rVjNzTEZtQTFJSm5PelBYS3JwOTZtWUx3V2JwSjJvQmgzUWc5SURv?oc=5)
-  - 來源：DW.com
-  - 日期：2026-12-12T01:04:06+00:00
-  - 命中關鍵字：啤酒節
-- [漢來日月行館開幕兩週年 許淑華縣長盼帶動日月潭觀光服務升級 - 八方新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JRXhJall6UmQzSWJtWkVJOUNFR29yS3VJbEo3ZVNCQzkydnFxeG5fOWwyYlJPQnc1bm5kNHZrN3lJMXhLSFNWempzVEp2MUdhaFE?oc=5)
-  - 來源：八方新聞
-  - 日期：2026-12-12T00:27:45+00:00
-  - 命中關鍵字：觀光餐飲
-- [常不輕蔬食奪食創獎雙獎 再獲亞洲純素獎肯定 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WSkkyQlAtczFGQ29NLWlGS3UzY0RRRXlUYXdHRjcxVm1VWmJRUGpPcE0zTGY3Rzg3MEdPZ0xzTWRrMkNrN0lOWjhDcHFpSE5idGc?oc=5)
-  - 來源：蕃新聞
-  - 日期：2026-12-12T00:23:20+00:00
-  - 命中關鍵字：餐飲行銷、餐廳社群行銷
-- [「冬日小鎮」市集薑汁撞奶雪糕港味濃- 港聞 - 大公文匯網](https://news.google.com/rss/articles/CBMidEFVX3lxTFBqdUVnSHVKRjVISk9VQ1hPaHZUaUpDYlRTLXVLcnVGV0NXaEctTzBEQ2owWUtUdjA3bnlHOWVZbVlyQmpOS0puVy1rWG5ONEY3N2FCdE1WUDNYbXhha1pfX2c4c1plYlozQ2RQVUVFRVRXekE1?oc=5)
-  - 來源：大公文匯網
-  - 日期：2026-12-11T20:28:39+00:00
-  - 命中關鍵字：啤酒節
-- [萬芳商圈熱門南洋美食！多國料理齊聚 樓梯餅、海南雞飯都上桌 - ENN台灣電報](https://news.google.com/rss/articles/CBMiOkFVX3lxTE1BaWpyTWp6S0pVeEpjcG5aLXZaOWJkYld2aExzTVZTeGdQS1dYblFnNVN3NGJUZ0ladUE?oc=5)
-  - 來源：ENN台灣電報
-  - 日期：2026-12-11T20:16:32+00:00
-  - 命中關鍵字：異國料理
-- [PDD Holdings Inc(PDD)股票12月11日盤中上漲5.02%：真相來了 - TradingKey](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGkxRmNTV3I1cXhjQ3M4Y0FFU1ZEcGFzZGZZQXlGWElSMjR2b0FIbWhUcC1MX1lFX1E1Smo3d25Gc0hUZnV5Szl0c0MyLXhfejJua0N1RXlIUU9raGx3MnNKODItbTN2NllsTkdSVkJXUzVuYVZ6T2JNaXdncFF5NkowTkNya2QtWmZQc01BQXZSZVla?oc=5)
-  - 來源：TradingKey
-  - 日期：2026-12-11T19:16:47+00:00
-  - 命中關鍵字：顧客忠誠計畫
-- [福岡中洲的「清流公園」南端將於2027 年 1 月 9 日開放，設有運河基地廣場、河畔餐廳及每小時上演的聲光秀 - www.haveagood-holiday.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQazdGTEl1OTdkc05KQk8tRi1hQ1c5M05ZNzl6Q1Exel9nTE1wUFU5N09NNVlyZGJ1Q0llR19qSFBRc1RUVFBfdDhCeElRUHRNbURrUW5VcG14blF5MHdFeEZUV2NpWFgtT1JZeW56VWVLbHQweF9VR0Y2a0FkWE1OYVZxVC0xbkt0TjNNMDd6NjloOVYtZWtjZm55ZDdsZw?oc=5)
-  - 來源：www.haveagood-holiday.com
-  - 日期：2026-12-11T18:33:36+00:00
+  - 日期：2026-12-13T10:17:05+00:00
   - 命中關鍵字：精釀啤酒
-- [卡拉OK招財貓狸小路4丁目店將於12月18日在札幌開幕，設有自助酒水吧，前500組顧客可獲贈限定版佐久間花俏水果糖鐵盒 - www.haveagood-holiday.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFEwYnU1SmE4UWJ5MGdRQ0FsR1pjT1h2Qm1vUktRUzNMVF9zX0x0bzB1MFk4REp0NFFDcFBwTW03dHJkR3I5MTNKRUc5VlZ4al9uYUdEbk1XaWRaQjlnOFJjTVJUS0JjQlpMaW4yLUdBSWN3RVk2TGR6QXFJMGF1WS14ZHRKR1FJNWM0TkpveTRwcEpwdnpCYlpJdVpqSS0zdl8yamIxcnJjQldJWHdZbUNB?oc=5)
-  - 來源：www.haveagood-holiday.com
-  - 日期：2026-12-11T18:33:28+00:00
-  - 命中關鍵字：酒吧新開幕
-- [六福村耶誕祭開跑 12米SNOOPY耶誕樹、烤雞饗宴陪玩到跨年 - 勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjNDFGNzd0X2pxbXh2ZVNVVmFyLWFsb2xLVEJpajBsdmtTcUpxSXNPc0xrVXFzelBUR0lGUm9FeWRmRnNmYzFZcHpWVGJPR0Z4bXc?oc=5)
-  - 來源：勢傳媒
-  - 日期：2026-12-11T16:34:15+00:00
+- [饗饗全台第3家分店要來了！進駐南港台壽大樓　餐價、必吃菜先看 - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkS0M4R2NkWllQbTREelBQU1doSm83N2pCZC03TEtiYXhjcUtfS3pyTU03QXM5T1NhWnBXbkREdkNFYW5BSkZxdkZkdEREQll6SnfSAVJBVV95cUxQZEtDOEdjZFpZUG00RHpQUFNXaEpvNzdqQmQtN0xLYmF4Y3FLX0t6ck1NN0FzOU9TYVpwV25ERHZDRWFuQUpGcXZGZHREREJZekp3?oc=5)
+  - 來源：NOWnews今日新聞
+  - 日期：2026-12-13T09:38:14+00:00
+  - 命中關鍵字：異國料理
+- [只想看展卻被迫逛市集？奇美聖誕多收350元惹議 網友吵翻 - 中時新聞網](https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSkhPMHQ3S2o0Z3JWc2NiMnpTQUNXVi1jT2l0V0xiQURrV0JodUE0SFRPa0FsaVV0NGM1a1FVQ2JKcS1PTGNRNjJsbDMzVlRudExLMmowRjZrWjNHclEzQjVkOGxYV09IYUtaRU9R?oc=5)
+  - 來源：中時新聞網
+  - 日期：2026-12-13T09:23:59+00:00
+  - 命中關鍵字：觀光餐飲
+- [股市受災戶／「鼎泰豐排隊指數」象徵股情？餐飲業老實說更怕這些事 - 鏡新聞](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TcGEyT2w4cVoyc211YURXcHo0R3NYTVJMVFNRS2NzWl8zVlZ4UG9NMTRXeS1sbzhHeG5lTDdiY3JXMWgzSTJGUzJyWEIwYnQ1ek9ERjFiX1pDNFdjODZBYkp3?oc=5)
+  - 來源：鏡新聞
+  - 日期：2026-12-13T09:20:12+00:00
+  - 命中關鍵字：台灣餐飲市場
+- [74歲婦玩漂流突落水！獲救還說沒事 20分鐘後劇烈嘔吐身亡 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iS2w3TFB5eTBrcmxlOElyQWdJSWdMZlRhR3prdjVFbUhZR2JDcXpITDl1NWhNcFo3Q3RjeVQzZEgwWUpoNS03THRGVGtOMk1ER1MxMkl3WHRCOERMeFZaZHRlSlM?oc=5)
+  - 來源：鏡週刊Mirror Media
+  - 日期：2026-12-13T09:02:00+00:00
+  - 命中關鍵字：酒吧活動
+- [跨年咖啡占卜！星巴克餐廳再推破萬元套餐 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CeFlzZ1ZsbVQ3TDVxdGhjNmNFYzJ3MV80TlVwcFdMeWE5R0lsTlNSTGlJbGE0MEQyVVFKN2tVeU1WM3Z2SVF2Zk5iNlVCMXRxT0dqTzlvSHBCVHMtS0E?oc=5)
+  - 來源：鏡週刊Mirror Media
+  - 日期：2026-12-13T08:32:00+00:00
+  - 命中關鍵字：世界料理
+- [遊日注意｜全日空部分系統遭非法存取 暫停會員及貨運服務 - 香港01](https://news.google.com/rss/articles/CBMipANBVV95cUxNWHE0WjFQOHB1SlNXVWc0VjdXNWRJcWJOUEpXUVNiTm5OQmNmbnJtcmp5WTFtTUxJZWFCNWRLa0g0Y3NOREVMMkNab0xvM3JmQTBrc1RFMG84TDh3UDQ2TkNHUUdtTGxQWEZMamR2cm16VmdvVjYxVVZhN0UwQ0x3WDdpNm5lYTIwczNDZ2VncXF3RUw2ZUFDU3J2eERkd0IzcmFJZkVLeUFmLS1ia3p4OU0yTmRTZDBKZUhxOWhTNnB3cnJqcXR5cThPWWhQeENzajB2dllpUzBzclRCOS1IblAzUVYwN2JWYXNXMlRxV3BNS3JyMlhHODM2N2pra3hiLXQyRmpORUNlYmtTMHRsRVItQ3RkVWNOODZkNmhRYVhwdUJLbmxtNHRrX3RrRUVLUGJXXzZMRFhzNm10NC1kbjB2a2FROE1ISWpFUmJOeWtucVdUOVJtNXlsSXFSY3BtdmFJd3hHREdjRTZRWldxaExRZDk1OG5TOFUzeE8yd1R3UlZrNkpnWTVkTzVvcDY3LXE4Mi1JYS1iWHE1TXNaLVlLMjE?oc=5)
+  - 來源：香港01
+  - 日期：2026-12-13T06:46:36+00:00
+  - 命中關鍵字：會員經濟
+- [銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food](https://news.google.com/rss/articles/CBMiuARBVV95cUxPUDdIRGwydnMwNFlfU3U2M251YnphX09CcnI1cHlvZC1hYWdSSFBCQ3FqbnVCTkRmd1hkdVpaamRvMlpZQVpMLVhtU3lBT0NlY2RVOERKUnZmb0xxY00zTm04aGpXRWdUNFZ4R3FxTllsd1lhdUlYVllwN2RPOXJEbkM1TUk2UHZtclNBS0dzUkNxUzdzUVByM3dPeTk2bkVhUm5EVk5OWVgyUlE5a2toQW1sUE9BRl80aXZmMEZ2LXhCbFhNN2M0VGljRGpvTjY2d3dkcVZmaWpvYWFyNlFHMnhncWJSbDZhVkJlcUJJZnpaNnBJWVpGYThNUV9nMm9UdmJ5Z2VvN0RmRDNIZUltZVlmZW1jcm11Z1hYMS1Ub1N4LVp4TjRqNnNqX3ZITjZ1amtIc21qeXV6cWliYzAxT2pvcUUyM2JZbU1vUTJ4c3pfelFxZHBqaWdGbXRrRUdKN0lYUFZKX1BEblh2cjVQb24tejZfOTVzc19Bc1lodFZjR2ljNmFsZ0ZqYzhEZU41QW1WUXpJdFlZOVZwbHpUZUVkbWtZZDVKNVdHLWo3Wm96YUEwSmg3X2tZOW1XcUlGZ3pRenNMMU0yaWFsN1F5TlpIMWZNNTBtY3dyZjdwNnJRbXZxTlBLcnU3QVpyOUx4UGI1VDhsSTF6TUdiRDNrZlVBOTZvVlVTZ1J6NF9TTWRKQ3I2MjYzZzNYTWNvajh6QjdYTU0xTGhRUXVLZ2FMSGpteENyak1a?oc=5)
+  - 來源：U Food
+  - 日期：2026-12-13T06:38:25+00:00
+  - 命中關鍵字：酒吧活動、精釀啤酒
+- [嘉義烤鴨夯店是這間！「新北平啤酒鴨餐廳」傳承好味道 櫻桃烤鴨、啤酒鴨招牌必點 - UDN](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ON0hCbmJpMjJIdUZVaVZGSk9FQWNfSXBaSWJhdkRVb0ctX3hEc1U2dmRTNEpQa1dDVGQ5Yy1lUGVmclZTUW05d2Uwd1ZUb1liYTc4Rk13ZjI1dGJu?oc=5)
+  - 來源：UDN
+  - 日期：2026-12-13T05:00:29+00:00
+  - 命中關鍵字：啤酒餐廳
+- [跨年不一定要倒數狂歡！從墾丁海鮮烤聚到四重溪冬夜暖湯 屏東慢旅讓全家找到自己的節奏 - LIFE 生活網](https://news.google.com/rss/articles/CBMimgNBVV95cUxOc1d6TnhsUWpVakhVTzNLSVBMa0pWYVhHUkM3T252LVcyVE9hSFJaQno0Wk1oa1NaUXZxLVkycThiSWxXNDlNTmNZREF0M0tKZlg5MFdtZ3pTdEdaUG1HeENLcXZWbjJJM2F1NWwxMXhLR09IbTB4WFhRNU5qSDllemR3UmktR0txNVIwWFJzX3ZyNkhlWFJxNmFxdWVHcFZMSmwxYlpUdmQ3NEJxbGxJZWNybE5aeDVaQVJlTnFkLXBnVVlfOEZLWUtpVXc1SEIxU1NHUGxSNW9wcWFCZ3pTbGJPb1J2M0pIUXRyVXlsNy1lS2JYNExvUEhxQVp6WWFqZ1F4Y1ZzSEVMV2Z6Rmg5TzUyckFDbXdJeEtWN25jS1lCMV9wNDM3clRsTDdVV2VWRlNhakpUbnQ1VkIxeGQzMlFzX2ZmY0V1djljU2RMb0tNMlMzUkxMOElfS2lWcnFhNmY1cjJpWW40ZEZsV3JFcGZmQ29lektFV2xWV1ZHNWxhSjdFSkJrckp1dmJ2emQ3MDdaS09KUEs5Zw?oc=5)
+  - 來源：LIFE 生活網
+  - 日期：2026-12-13T04:27:07+00:00
+  - 命中關鍵字：觀光餐飲
+- [右臂有中國獅子紋身囚犯逃逸 警發布全國通緝令 - singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPczFXaVRRRU9uaFE0c3pMR0thNkM4NlZXdlk5eGJibFNadmpmSTctQzFuTlBkRmwtNFAtVDRFOTh0LUxWZXdjNndhYzhTZTY0Z0pEbVFJNzU4OXo3dW8xaEdlMm9rZm9EcG5JUDdwbEo0M1VXbWZ3aVBzMV9PZ2t2NnRuWE9nNEh2OVJFMktXUFl3RFpOVFp4VFg3ai1lb1QzbU9NcDZiSEtubEw3eEZJeWkxTm83d0w5OHlXdHdRWlVRVUpyYnpHWDVIVTBnWGQtcy1SLUNIUWI1TmJvX04wUExZd2lyLVR4cEp5UHp1QnNaYzFlcWs4M21JMHlNbVVSa2VXd1dobk1FcWV6bXdKZkJwU0NRQ2M3WDhZQ0JjWTFTbWdjUHBjNXJyWGNfQjJZcHlIOWVhdGpUaHJCa2hwRWZaZXZpRlpVY3JYaThZZGpnd29VSDM2MHZJcXZ3UdIBigFBVV95cUxOdFF5Y1JQT2xZaTJHUF80dTc2NDYzLXNzMGM1S2lkSGxMS0RrNmpnRnh5TjhUM0ZzVUdzX1V0RmN5QUdCd3UxZmpzQ3g0QVd0VVJNLWZqRG5ueFV3S1ZoOFZlUy1zcHpNOWM1VENrSUw1ZVpwSVRkLS1IRXRLeDQwbl9vVG9sZ0Y5SVE?oc=5)
+  - 來源：singtao.ca
+  - 日期：2026-12-13T04:26:09+00:00
+  - 命中關鍵字：啤酒餐廳
+- [金士懿觀點／APEC前哨戰：川習普同桌，全球能源競爭與永續經濟新秩序| 專欄 - 三立新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0waGVrT3AwRVVmUnYxOEpMLXdhSGQ4OFBVSXUzU3N0Q0M4eE9mUDRudk0yRTZlUlhzM0pUSGJUOTU2YlZvSER4cA?oc=5)
+  - 來源：三立新聞
+  - 日期：2026-12-13T04:22:37+00:00
+  - 命中關鍵字：會員經濟
+- [日本三重縣×WIRED CHAYA推「4款期間限定餐飲」！ - 經商新聞](https://news.google.com/rss/articles/CBMiTkFVX3lxTFByc1kxQVJueVQwV2ZjMUMzRzhSZ3c5MjFJVE9jeGRZTmdwZWhVa3hidTJZZFJpblJ2dEhMcVp2NHZORjlDMS1BazY5ZFBkdw?oc=5)
+  - 來源：經商新聞
+  - 日期：2026-12-13T03:27:09+00:00
+  - 命中關鍵字：觀光餐飲
+- [「花蓮禮好」獲韓國通路關注 拓展採購與代理合作契機從試吃、體驗到深入洽詢 13家品牌在首爾累積海外拓銷經驗 - 更生新聞網](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9rYTAweGdTTDBwR2tYTG92YWNMSW1hUm1WNW51LUEyNnFPQmlJdEJwbmdjdUJZZkhKWWN0WVVyX0hKdmNqcXlPNGln?oc=5)
+  - 來源：更生新聞網
+  - 日期：2026-12-13T02:55:52+00:00
+  - 命中關鍵字：觀光餐飲
+- [團圓同桌口味不必相同！台北福華五大餐廳推2027外帶年菜 - 壹蘋新聞網](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdm5JUlE0M3hxZFBTdkpEbTlRN0VIRnZnZDFIWVMzc3dlamVtcFRTNHBHR09NRGE5T3FmRGpmcDdJNTlZZTZIMUtXcVlLRy1IOU9jVjZELXA4ZkFwMDBvbURTeEI1dTFCekdMUkhKRnc3ZFo2ZURrMG9yb0hBeFFnRUV6cnk?oc=5)
+  - 來源：壹蘋新聞網
+  - 日期：2026-12-13T00:00:00+00:00
+  - 命中關鍵字：異國料理
+- [自動洗碗機清潔產品市場展望至2035年：都市化與雙薪家庭支撐成長 - 新聞與統計 - IndexBox](https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2tGZnE4bHBuQnBmWEpLMUJWMklJMXF4dEtvTGZQY19tMkxELWFLNjdNWU1mWk1NWWlsUlowN1FkMng5d2QzZGhPa1l6VDh0RFNBU3JUbkRsd1dvOGpmQVlFN0lwRFQtckdNY1g1TGJuT01GWUdnYmJWeEZzRU1Uci1BdlpibmdNNU40TlRWWEJlZTJOc3h3bU13NTRHalh5UzFXQ0w3UzNZM2RrUnRfaVFxWkZLeEZtUXBSbm9qR3dSMHQtcS1KdGRtaC1vTXRJZE9zdzUwbnpycFZ2eVJaLUZ6ZUtfODhCcUE?oc=5)
+  - 來源：IndexBox
+  - 日期：2026-12-12T23:26:07+00:00
   - 命中關鍵字：餐飲趨勢
-- [屯門仁愛廣場｜2026社區文化大使：香港非洲藝術文化協會「節拍部落」互動鼓舞巡演- 2026年12月13日 - 香港好去處 - etnet 經濟通](https://news.google.com/rss/articles/CBMikgRBVV95cUxOWEZsVzdKRHdLV2RONFZxYVdfbURwNEc0enQyOWwyYnpKMXBlZk13RmwtUnAxS1pqZFRfVHJhUUgyUjBXMkhHMU1IVzRpTlZQLWZ4bTdocFUtbWF4Z2RrcTZ3aTZGV3JUYkM4RU9BWTZzWU9Da2FjRUg0SGprSTVGb1BVbkhTT3JBUUR1ZTJkXzlSaEFGNzBJeTFOcWo1bWZhVkRGQW91UmgtVVEzTUVrdmM3N0dTMUFzcW9ndGt3Zzdlcjd2Tk9xWDMxeXlhVEY3Zmt0NHEwMGRmUnk5ZlBsWi1GNXh2TmxwVktrczF3d2l6dzVpQ1paaFVKemU4Nld3MmpDZXdsYXYzNlFNVTNISVpMT3BsSXVHYUUxQ1hFaHkzNk9XTlY2RlFlY1o4Qk5ibEFwdzBmZnFabGdCT05EU3loWmxHZThMM3NTNmVCUjl6M3hOaDh5T3ZqenpHd0lQVkFQZWt1azA0ZU56YzEzOVVERDBqZ0c5UmlrQThJUGdRWktVVUhQaEltWDZwd09BaHBOcTZCclRfZFpEN1pJbWpfN2tZNkpPLWJlM05UeTFEcVlMcG90Nm5JV1lKUlJHcW9CdlNDZXgtX3dmb3U0QlZmUWVmSkphSnFlWjQtYTNlRzR6Wl9ZNEZtUkRZd3FnX1FNMUlFQWZ5SkJ4Qk9lWGJ1cFBpbmVZMmxOWGZpY3lNQQ?oc=5)
-  - 來源：etnet 經濟通
-  - 日期：2026-12-11T16:32:42+00:00
+- [台灣名店／非「筆」尋常 novium極山 - 鏡週刊Mirror Media](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQTBRY1NhS1BXZWc3MTdzX24xZzdDdWpWNXhqeHVmVkVFanJoUjZFelFkODVsOV9Bek50Y0VfckZxTkFRWDVkOVZGOEJGQnZyOTJzdldzMW1kT28?oc=5)
+  - 來源：鏡週刊Mirror Media
+  - 日期：2026-12-12T22:28:59+00:00
+  - 命中關鍵字：啤酒餐廳
+- [紐約名廚推慈善午餐「收入捐梁傑財家屬」125元位子全部訂滿 - 世界新聞網](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oak9vcF9PT2tCaWdkd1RaU3U3SDc2T0dpOExJSlhNcnpMSHk4MEhuVUszT3lEeEpEVF9KcFVRS21WZ2h3bGc3bWdiaG1UUkNyX2ViVEFnNEtIaVNsY1k0YUJkclV0Z2vSAWdBVV95cUxPaGpPb3BfT09rQmlnZHdUWlN1N0g3Nk9HaThMSUpYTXJ6TEh5ODBIblVLM095RHhKRFRfSnBVUUttVmdod2xnN21nYmhtVFJDcl9lYlRBZzRLSGlTbGNZNGFCZHJVdGdr?oc=5)
+  - 來源：世界新聞網
+  - 日期：2026-12-12T22:24:35+00:00
+  - 命中關鍵字：世界料理
+- [赤嵌不夜城 串聯15特色店開趴 - 中國時報- 翻爆](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXRwaVJMUExIS25IdE1tZnYyeEY3ZDBOaG40bktxbHBiX1RxZGtobHNGSF9BOGwwSzNEeHB3SmtOYlJXam05cGc4ZV84eDRpLTcxcUFvVkg0QmlkdlRNcGYzV2JpRnNMdXoxN19nMnlXTFdoR293NVhqOGNzZzl0SURKNW44czJT?oc=5)
+  - 來源：中國時報- 翻爆
+  - 日期：2026-12-12T22:08:14+00:00
+  - 命中關鍵字：酒吧活動
+- [可洗碗機清洗不鏽鋼鍋市場預測至2035年：高階化與電子商務成長帶動 - IndexBox](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcTdUNjgtQk1qYk5RWXpiVzRSRFFKRFhxaXhKUTZlcktTdWhWNVdqVnhvOGw1VERrM0VENjdiRUwybjNQSGNwZjQyeFBKOXlZX3dNZkFuaWs0LUdBa19haDQ1ZFpfYXotaUpGWkEySWhOZW9sTFNnTW1zRUdERlRad2EtNU1ycHJDcUpWR2FqaERrODlyeUkwckxKUFZkRGU4eWhfVUhmdWVPa2VIb2N1a2kxbTFDeEJlNzJSZEpZdHkxQ3F2WUlnVmdvV1EzaHkyb2RUd3ktdmx3ZzRt?oc=5)
+  - 來源：IndexBox
+  - 日期：2026-12-12T21:46:07+00:00
+  - 命中關鍵字：餐飲趨勢
+- [美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxMW1SQk9UejNZQkxfVG5Ua0RuR1VjZFFWUUpIMG90SnhLbEwtOGF6NlVsSlJ1ZWtobVVVWWRiUm4wWjhOQnk0a3UwcVFLVWp6TkE?oc=5)
+  - 來源：蕃新聞
+  - 日期：2026-12-12T20:56:44+00:00
+  - 命中關鍵字：餐飲趨勢
+- [美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 商傳媒](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOZDB6RUxNRG5JbUJuRlV5MFpuQjVJbi1pVl80aHIwbC1JVXh4Y2hxdGk4WVFQMWZFODcwY3lQbW5Jd0NFai16Nk9IYnpyZlBZOEgtYzE0VHFicnp4dXR5UzlFN0hVUFItMVZjeERkZmtkaUNxb0tGUzVzQzNMTG5JU0tyaE1fWW9VZVJLNTNpWDlOUGdQekRiSHVHYi13OWdTaFVPYXc1T2lhZHlGVnhxS24wcUM2aTQyLWRmcnJ1d2E5QTh5c2VZU0FoQ3BQYXpMZzlJVmhzbjJUOHotX29zM3hYc3c1NWlLTGUzRmw3VmRtVWcxemwtaHhPcjY5Q1NYZVNTeXB1N1NES09IempqT0JUaURhcHZaRkVNTXl2dVBkTVJDOUllRnpfTHNJQVZRWUZFS2pSdFBDSG1NVWlCQ081ajFWbGlxcVFPVm9tbTBfZGZrME91cUlIX1JOUjMwR1ZlMl9xTUZwZGhG?oc=5)
+  - 來源：商傳媒
+  - 日期：2026-12-12T20:56:44+00:00
+  - 命中關鍵字：美食趨勢
+- [今日工展會特色活動 - 香港文匯報](https://news.google.com/rss/articles/CBMid0FVX3lxTFAyRXRVbDI5NTc0dk91Z3gtMkN5NVhXVl91QkoxX1JWTVRDdzhUSERPekVpMzdqT3BZYW9kY0lxN1UwSWFtX19oZWtzczdERXg5bVVaZGRwdExpdmRIVmt4Z3JKNTZWd19kWHRTY3doVTJJa01kaGFn?oc=5)
+  - 來源：香港文匯報
+  - 日期：2026-12-12T20:51:14+00:00
+  - 命中關鍵字：酒吧活動
+- [福華飯店外帶年菜打造團圓盛宴- 產業特刊- 工商時報 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE5keERqZHY1SFMwMkU2Z2NZOWdWalBybFBUWUVzeld1NHBfdFAwT0NqUU5PeGtGTEJIcWlObVRCbWQ3bHJWS0RiNEQyY2RMbHN2bGRrTWJFbjRxSzJOSUpySngtWFR3UkFHZFVF?oc=5)
+  - 來源：中時新聞網
+  - 日期：2026-12-12T20:10:00+00:00
+  - 命中關鍵字：異國料理
+- [智庫研討會一波波解析2027經濟展望- 財經要聞- 工商時報 - 中時新聞網](https://news.google.com/rss/articles/CBMia0FVX3lxTE1iWUZQU0tacUxwamc5QnppS2YzZkRENmhVQ25naGdCNTdhd1RDWjQ3d0dVWHJzcjNka0dZTmtlQThwem5aNHVramdQMjNMOEhLUEVWZFR2U1BTcHd5TExScUNGZFp6eV9XMUNj?oc=5)
+  - 來源：中時新聞網
+  - 日期：2026-12-12T20:10:00+00:00
+  - 命中關鍵字：會員經濟
+- [饗賓2026年前11月營收突破127億元！上市前揭未來10年5大成長策略 2027年再拓逾20家分店 - 食力 foodNEXT](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IemNwT0hCMEJKUDFHYlNVVTVhSkp3V2dRYl92UGtUZHpxdTA4dVNid0ExT3hOMWxNNXVsYnVFYUhhYWJqMlZJUTI5N3AtZFlaRUg5dFdPcXRMdU1FRTlvandQT2JNUQ?oc=5)
+  - 來源：食力 foodNEXT
+  - 日期：2026-12-12T18:40:04+00:00
+  - 命中關鍵字：台灣餐飲市場
+- [綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox](https://news.google.com/rss/articles/CBMixwFBVV95cUxOemN5RVBKVDZkQUlORWJrUlowVUhjaFJEcDZ3QmtlZHZUX3duaWRDLVRJeHM0U2w4ZFp6YnltSEJkYzYyalJ0T3NDQzJuaWptUUhpckZLV256YlB4aHh2RXlMWUNYcjZvOGRWa0gzOV9MR1ZtODFwQTctMkJQUG9meVJGM3V1NnJ0Nk1VcWZQLWxyYmhheWFJS3RHZHlyMGxIQ2plR0FucjR5TXl2dEpZcXpTbGRRY29ISEJHN25DR3VDV1VIbTJJ?oc=5)
+  - 來源：IndexBox
+  - 日期：2026-12-12T17:31:06+00:00
+  - 命中關鍵字：餐飲趨勢、顧客忠誠計畫
+- [海陸雙起司粉紅醬義大利麵 by Bosh - 愛料理](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IRkpUSkFHV1d3LUQ4Y3ZqSkRULXVPSFhVOTZQb1BqU2k4c0k2T0tFdDVsMjBkQnVRVHowcTh1aThlZ203bFE?oc=5)
+  - 來源：愛料理
+  - 日期：2026-12-12T17:17:27+00:00
+  - 命中關鍵字：異國料理
+- [20261211德國聖誕市集在臺北市 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oSk9fU3lFdENHdmZTczVVdlhJa1ByRFFWMFFWeUpiaVMxa0JBQUNuemg4dmdJRHNidWxhTjZqVDJOMi0teWRGRQ?oc=5)
+  - 來源：PeoPo 公民新聞
+  - 日期：2026-12-12T17:01:00+00:00
   - 命中關鍵字：啤酒節
 
 ### 第二層：AI 智能篩選
-- 古埃及法老也來過聖誕！奇美博物館「雙王同框」 百攤市集、星光電影一次玩到飽 - LIFE 生活網
+- 餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞
   - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：品牌監控
-  - 理由：命中 ABV 地中海餐酒館，可作為「品牌監控」的輔助觀察。
-- 從在地實踐到雲端創新 高科大攜手謝健南探索數位轉型新趨勢 - 蕃新聞
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。
-- 線上訂房網公布 2027 年旅遊趨勢：台灣人「跟著感覺走」 - PeoPo 公民新聞
-  - 是否值得閱讀：是
-  - 評分：3 / 5
+  - 評分：5 / 5
   - 分類：市場情報
-  - 理由：命中 餐飲趨勢，可作為「市場情報」的輔助觀察。
-- 台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網
+  - 理由：命中 餐飲趨勢、台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。
+- 餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲
   - 是否值得閱讀：是
   - 評分：4 / 5
-  - 分類：品牌監控
-  - 理由：命中 ABV 地中海餐酒館、精釀啤酒，且與「品牌監控」高度相關，值得優先閱讀。
-- 奇美聖誕週末跨週熱鬧登場 法老歡慶世紀大派對 好玩節目遍布全館、市集美食人氣爆棚 - 行銷人
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
-- 【夏一新快評】賴清德政府被國際邊緣化 - 蕃新聞
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
-- 蔬食年菜預購 蔡老師3,288元、祥和3,380元、鈺善閣4,399元 - 品傳媒
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
-- 聖誕老人狂歡活動 新州捷運局全禁酒 - Singtaousa
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：行銷靈感
-  - 理由：命中 酒吧活動，可作為「行銷靈感」的輔助觀察。
-- 基隆港國際郵輪客首破年度百萬人次 幸運兒來自日本 - 放言Fount Media
-  - 是否值得閱讀：否
-  - 評分：2 / 5
   - 分類：市場情報
-  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
-- 臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網
+  - 理由：命中 台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。
+- 新疆天山女籃 vs 河南豫光金鉛女籃 直播 - 懂球帝
   - 是否值得閱讀：是
-  - 評分：4 / 5
+  - 評分：3 / 5
   - 分類：精釀啤酒
-  - 理由：命中 精釀啤酒，且與「精釀啤酒」高度相關，值得優先閱讀。
-- 油尖區打擊無牌賣酒 搜酒吧餐廳拘10人 - on.cc東網
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
-- 大海開吃啦！2026茄萣烏魚海鮮美食節登場 大型氣偶聯展萌翻全場 - 行銷人
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
-- 2026茄萣烏魚美食節開鑼！大型氣偶聯展萌迎海味控 - 行銷人
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
-- 《黑白》鄭智善飆罵年輕員工！曝對方提「無理要求」　來賓全傻眼 - ETtoday新聞雲
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
-- 警方打擊油尖區無牌賣酒 巡酒吧食肆派對房等拘10人 - singtao.ca
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：行銷靈感
-  - 理由：命中 酒吧活動，但目前訊號較弱，可低優先追蹤。
-- 飯店異國海鮮季，三款泰國蝦、現切牛排、炙燒和牛握壽司、哈根達斯冰淇淋吃到飽 - 陳小可的吃喝玩樂
+  - 理由：命中 啤酒節，可作為「精釀啤酒」的輔助觀察。
+- 影音／池上不只有米！ 黃豆+米穀粉做成豆腐餅乾 全天然又涮嘴 - LIFE 生活網
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：世界料理趨勢
   - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
-- 伴手禮是城市的名片！臺中十大伴手禮票選12/12-12/13市府廣場熱鬧登場 - 勢傳媒
+- 唯賀餐飲高峰會 五大核心能力領航品牌突圍 - Yahoo新聞
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：市場情報
+  - 理由：命中 台灣餐飲市場，可作為「市場情報」的輔助觀察。
+- 薩巴蒂尼：比塞克犯錯可以理解，但凌晨4點就不該開車 - 懂球帝
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：精釀啤酒
+  - 理由：命中 啤酒節，可作為「精釀啤酒」的輔助觀察。
+- 山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：精釀啤酒
+  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
+- 全日空再爆資安問題！駭客入侵不正當存取 　4700萬會員服務喊卡 - NOWnews今日新聞
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：會員經濟
+  - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
+- 「日本三重祭」12/12登場同步打造三重觀光主題展示 - 台灣民眾電子報
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
+- 購物節壓軸抽千萬豐原好宅廣告片正式公開 倒數兩週消費登錄抽大獎 - LIFE 生活網
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：精釀啤酒
+  - 理由：命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。
+- 饗饗全台第3家分店要來了！進駐南港台壽大樓　餐價、必吃菜先看 - NOWnews今日新聞
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
-- 豆皮壽司美國米 by YPH - 愛料理
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 異國料理，可作為「世界料理趨勢」的輔助觀察。
-- 警油尖區打擊無牌賣酒 拘10人包括酒客 檢$4.3萬烈酒紅白酒啤酒 - 香港01
-  - 是否值得閱讀：是
-  - 評分：3 / 5
+  - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
+- 只想看展卻被迫逛市集？奇美聖誕多收350元惹議 網友吵翻 - 中時新聞網
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
+- 股市受災戶／「鼎泰豐排隊指數」象徵股情？餐飲業老實說更怕這些事 - 鏡新聞
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
+- 74歲婦玩漂流突落水！獲救還說沒事 20分鐘後劇烈嘔吐身亡 - 鏡週刊Mirror Media
+  - 是否值得閱讀：否
+  - 評分：2 / 5
   - 分類：行銷靈感
-  - 理由：命中 酒吧活動，可作為「行銷靈感」的輔助觀察。
+  - 理由：命中 酒吧活動，但目前訊號較弱，可低優先追蹤。
+- 跨年咖啡占卜！星巴克餐廳再推破萬元套餐 - 鏡週刊Mirror Media
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
+- 遊日注意｜全日空部分系統遭非法存取 暫停會員及貨運服務 - 香港01
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：會員經濟
+  - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
+- 銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food
+  - 是否值得閱讀：是
+  - 評分：5 / 5
+  - 分類：行銷靈感
+  - 理由：命中 酒吧活動、精釀啤酒，且與「行銷靈感」高度相關，值得優先閱讀。
+- 嘉義烤鴨夯店是這間！「新北平啤酒鴨餐廳」傳承好味道 櫻桃烤鴨、啤酒鴨招牌必點 - UDN
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：競品異動
+  - 理由：命中 啤酒餐廳，且與「競品異動」高度相關，值得優先閱讀。
+- 跨年不一定要倒數狂歡！從墾丁海鮮烤聚到四重溪冬夜暖湯 屏東慢旅讓全家找到自己的節奏 - LIFE 生活網
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
+- 右臂有中國獅子紋身囚犯逃逸 警發布全國通緝令 - singtao.ca
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：競品異動
+  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
+- 金士懿觀點／APEC前哨戰：川習普同桌，全球能源競爭與永續經濟新秩序| 專欄 - 三立新聞
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：會員經濟
+  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
+- 日本三重縣×WIRED CHAYA推「4款期間限定餐飲」！ - 經商新聞
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
+- 「花蓮禮好」獲韓國通路關注 拓展採購與代理合作契機從試吃、體驗到深入洽詢 13家品牌在首爾累積海外拓銷經驗 - 更生新聞網
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：市場情報
+  - 理由：命中 觀光餐飲，且與「市場情報」高度相關，值得優先閱讀。
+- 團圓同桌口味不必相同！台北福華五大餐廳推2027外帶年菜 - 壹蘋新聞網
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
+- 自動洗碗機清潔產品市場展望至2035年：都市化與雙薪家庭支撐成長 - 新聞與統計 - IndexBox
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：市場情報
+  - 理由：命中 餐飲趨勢，可作為「市場情報」的輔助觀察。
+- 台灣名店／非「筆」尋常 novium極山 - 鏡週刊Mirror Media
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：競品異動
+  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
 - 紐約名廚推慈善午餐「收入捐梁傑財家屬」125元位子全部訂滿 - 世界新聞網
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：世界料理趨勢
   - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
-- 法老王攜手聖誕老公公！奇美聖誕周末回歸首日吸破萬人- 瘋台灣 - 觸mii
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
-- 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
-- 台東鳳梨釋迦銷中收購價跌 產農盼企業民眾支持 - 放言Fount Media
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
-- 2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：品牌監控
-  - 理由：命中 ABV 地中海餐酒館、精釀啤酒，且與「品牌監控」高度相關，值得優先閱讀。
-- 藍海饌突停業！行銷專家：2層面須關注 - 鏡週刊Mirror Media
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：行銷靈感
-  - 理由：命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。
-- 韓國娛樂巨頭CJ ENM布局新竹？《棒球傳奇》將新竹棒球場納入拍攝規劃 - 蕃新聞
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
-- 圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
-- 國籍航空首例！華航宣布取消機上免稅品販售服務 - LIFE 生活網
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
-- 《產業》超商、百貨業 加碼放大點數 - 富聯網
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
-- 股市受災戶／「鼎泰豐排隊指數」象徵股情？餐飲業老實說更怕這些事 - Yahoo新聞
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
-- RE100 揭台灣綠電市場現況，供給與採購彈性成關鍵 - TechNews 科技新報
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
-- 台灣虎航Tiger Run吸引7,000人參與 報名費轉點數搶攻會員商機 - UDN
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
-- 7-11 OPENPOINT點數快到期！6000點可換7200元抵用券 - 壹蘋新聞網
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
-- 2026關渡蔬食市集 匯聚特色美食感受永續生活新風貌 - 蕃新聞
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
-- 米其林星級主廚的餐飲團隊，將如何提升飯店的價值？ - Bella.tw儂儂
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。
-- 香繼光11月營收年增6.4% 再推新品牌搶市 - 鏡週刊Mirror Media
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。
-- 百貨餐飲戰再升級！ 炸雞連鎖11月營收年增6.4% 再推新品牌搶市- 尋夢新聞 - 尋夢園聊天室
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。
-- 12月11日焦點新聞 (A1電台YouTube頻道) - singtao.ca
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
-- 千千YT經營10年宣布重大喜訊 全新身分曝光好友阿翰親眼見證 - 緯來新聞網
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
-- 警方公布新照片籲民眾協尋北溫失蹤少女 - singtao.ca
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
-- 春節出國搶便宜！機票來回含稅3999元 宮古島買1送1 - 中時新聞網
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
-- 日本三重祭登場 WIRED CHAYA推4款三重限定餐飲 - 行銷人
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：行銷靈感
-  - 理由：命中 餐飲行銷、餐飲趨勢，可作為「行銷靈感」的輔助觀察。
-- 日本三重祭登場 WIRED CHAYA推4款三重限定餐飲 - 報新聞 Mega News
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
-- 【冬遊卑詩】維多利亞全新體驗：圓頂小屋晚餐及海上漂浮桑拿 - singtao.ca
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
-- 聖誕好去處2026︱三大冬日小鎮︰中環巨型22米聖誕樹＋沉浸式光影表演＋尖沙咀太空館水晶球＋銅鑼灣戶外酒吧及市集 - etnet 經濟通
+- 赤嵌不夜城 串聯15特色店開趴 - 中國時報- 翻爆
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：行銷靈感
   - 理由：命中 酒吧活動，但目前訊號較弱，可低優先追蹤。
-- 旅行劃重點！德國十大城市 - DW.com
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 啤酒節，可作為「精釀啤酒」的輔助觀察。
-- 漢來日月行館開幕兩週年 許淑華縣長盼帶動日月潭觀光服務升級 - 八方新聞
+- 可洗碗機清洗不鏽鋼鍋市場預測至2035年：高階化與電子商務成長帶動 - IndexBox
   - 是否值得閱讀：是
   - 評分：3 / 5
   - 分類：市場情報
-  - 理由：命中 觀光餐飲，可作為「市場情報」的輔助觀察。
-- 常不輕蔬食奪食創獎雙獎 再獲亞洲純素獎肯定 - 蕃新聞
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：行銷靈感
-  - 理由：命中 餐飲行銷、餐廳社群行銷，可作為「行銷靈感」的輔助觀察。
-- 「冬日小鎮」市集薑汁撞奶雪糕港味濃- 港聞 - 大公文匯網
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 啤酒節，可作為「精釀啤酒」的輔助觀察。
-- 萬芳商圈熱門南洋美食！多國料理齊聚 樓梯餅、海南雞飯都上桌 - ENN台灣電報
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 異國料理，可作為「世界料理趨勢」的輔助觀察。
-- PDD Holdings Inc(PDD)股票12月11日盤中上漲5.02%：真相來了 - TradingKey
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：會員經濟
-  - 理由：命中 顧客忠誠計畫，可作為「會員經濟」的輔助觀察。
-- 福岡中洲的「清流公園」南端將於2027 年 1 月 9 日開放，設有運河基地廣場、河畔餐廳及每小時上演的聲光秀 - www.haveagood-holiday.com
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。
-- 卡拉OK招財貓狸小路4丁目店將於12月18日在札幌開幕，設有自助酒水吧，前500組顧客可獲贈限定版佐久間花俏水果糖鐵盒 - www.haveagood-holiday.com
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：競品異動
-  - 理由：命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。
-- 六福村耶誕祭開跑 12米SNOOPY耶誕樹、烤雞饗宴陪玩到跨年 - 勢傳媒
+  - 理由：命中 餐飲趨勢，可作為「市場情報」的輔助觀察。
+- 美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 蕃新聞
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：市場情報
   - 理由：命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。
-- 屯門仁愛廣場｜2026社區文化大使：香港非洲藝術文化協會「節拍部落」互動鼓舞巡演- 2026年12月13日 - 香港好去處 - etnet 經濟通
+- 美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 商傳媒
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
+- 今日工展會特色活動 - 香港文匯報
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：行銷靈感
+  - 理由：命中 酒吧活動，可作為「行銷靈感」的輔助觀察。
+- 福華飯店外帶年菜打造團圓盛宴- 產業特刊- 工商時報 - 中時新聞網
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 異國料理，但目前訊號較弱，可低優先追蹤。
+- 智庫研討會一波波解析2027經濟展望- 財經要聞- 工商時報 - 中時新聞網
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：會員經濟
+  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
+- 饗賓2026年前11月營收突破127億元！上市前揭未來10年5大成長策略 2027年再拓逾20家分店 - 食力 foodNEXT
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
+- 綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox
+  - 是否值得閱讀：是
+  - 評分：5 / 5
+  - 分類：市場情報
+  - 理由：命中 餐飲趨勢、顧客忠誠計畫，且與「市場情報」高度相關，值得優先閱讀。
+- 海陸雙起司粉紅醬義大利麵 by Bosh - 愛料理
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 異國料理，可作為「世界料理趨勢」的輔助觀察。
+- 20261211德國聖誕市集在臺北市 - PeoPo 公民新聞
   - 是否值得閱讀：是
   - 評分：3 / 5
   - 分類：精釀啤酒
   - 理由：命中 啤酒節，可作為「精釀啤酒」的輔助觀察。
 
 ### 第三層：戰情報告
-#### 1. 台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網
-- 摘要：這則新聞聚焦於「台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網」，可放在 品牌監控、精釀啤酒 脈絡下觀察。台中大雅12月25日前參與購物節 消費登錄抽百萬電車&nbsp;&nbsp;LIFE 生活網
-- 對 ABV 的可能影響：可協助 ABV 掌握品牌被討論的情境，及早回應口碑與搜尋需求。本則可從「ABV 地中海餐酒館、精釀啤酒」切入。
-- 原文：https://news.google.com/rss/articles/CBMiygJBVV95cUxOZDc5b0NSWmdLRm1FUzk3dGFNR2tqNmFPdFBBMVd3UG5HcWNmYlU5OWlCQW1ISVZCc0NaR3ZBMTBYSmpYbUhiZXNRZmhzVk9GMmMzblBlNE1fS0RLQjhkdWllMFV4eEJJREtwMFg4THJFeUx6V1RSa2VTUkM4MnVLMEpVanRPZUZ4WElyRFNSXzJhTG96U2JtYllya2R0T0xOUmw3R1REand2d0w0cFNDT2JZa1FyTWhVU2ZDamRZVlowbW5XR3k0UXZ1djJsWGZlNkZJM2p0VlJFQXlaNTVZUVpGdDR3NDVGYVVIamRadHE4VWx4V0RXd000cFBKUE1hZ09YeFpPRjNIVEhNQTlPZXRaYWV4U3JQUUhObzhQaGJrUnVxU2VjNThwWW8za2tGVWJfM2dVMjl2VlRVNGNvS1k3Q09hdlptZFE?oc=5
+#### 1. 餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞
+- 摘要：這則新聞聚焦於「餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞」，可放在 市場情報 脈絡下觀察。餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵&nbsp;&nbsp;蕃新聞
+- 對 ABV 的可能影響：可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢、台灣餐飲市場」切入。
+- 原文：https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XbUVlbk80MVUyeFFYRWJHcmttRldWTGY3Y2NZTzh6U2g0MVVtX054c1FwOUIwZ0pqbVZhNTZNVGRIOVI1VjBKVDBPNmRxX1JqQWc?oc=5
 
-#### 2. 臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網
-- 摘要：這則新聞聚焦於「臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網」，可放在 精釀啤酒 脈絡下觀察。臺中購物節大雅活動 消費567元抽百萬電車&nbsp;&nbsp;LIFE 生活網
-- 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。
-- 原文：https://news.google.com/rss/articles/CBMimAJBVV95cUxNOUZkRDJoc1g0Y3VBWVNadXlrMWRrTUwzalM5ejFWMUZXcUpqd0xZSWctUzhhR1NjRWt2UHI2SjVSRW1VZEYxQmhwLWZUS0xrUzU1eFBHREhNc3Z5SW5WZ0NPdG15NXNaYk1RZDhhRjVIc0R6dkQ4czljUG1faXRLOWc4dXRxcHpsbkRPcDFPS0FvMF9QN04wa0ZSa0dXWDlPam45SnJ4VS1vcWlpcXRnak9JWlNBV1RVY2REZzlMeEZzMmRBMElRdGRtWUJOck5EOTdweHFzWU1DTU4yeHJBc3dsTUFwZFpoYTZEUXNEblBraVVxSUM0NTRHZnBGUXlJQnFSNlN0ZFZ2c3l4R0IwOThkaEtmbDE5?oc=5
+#### 2. 銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food
+- 摘要：這則新聞聚焦於「銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food」，可放在 行銷靈感、精釀啤酒 脈絡下觀察。銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧&nbsp;&nbsp;U Food
+- 對 ABV 的可能影響：可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「酒吧活動、精釀啤酒」切入。
+- 原文：https://news.google.com/rss/articles/CBMiuARBVV95cUxPUDdIRGwydnMwNFlfU3U2M251YnphX09CcnI1cHlvZC1hYWdSSFBCQ3FqbnVCTkRmd1hkdVpaamRvMlpZQVpMLVhtU3lBT0NlY2RVOERKUnZmb0xxY00zTm04aGpXRWdUNFZ4R3FxTllsd1lhdUlYVllwN2RPOXJEbkM1TUk2UHZtclNBS0dzUkNxUzdzUVByM3dPeTk2bkVhUm5EVk5OWVgyUlE5a2toQW1sUE9BRl80aXZmMEZ2LXhCbFhNN2M0VGljRGpvTjY2d3dkcVZmaWpvYWFyNlFHMnhncWJSbDZhVkJlcUJJZnpaNnBJWVpGYThNUV9nMm9UdmJ5Z2VvN0RmRDNIZUltZVlmZW1jcm11Z1hYMS1Ub1N4LVp4TjRqNnNqX3ZITjZ1amtIc21qeXV6cWliYzAxT2pvcUUyM2JZbU1vUTJ4c3pfelFxZHBqaWdGbXRrRUdKN0lYUFZKX1BEblh2cjVQb24tejZfOTVzc19Bc1lodFZjR2ljNmFsZ0ZqYzhEZU41QW1WUXpJdFlZOVZwbHpUZUVkbWtZZDVKNVdHLWo3Wm96YUEwSmg3X2tZOW1XcUlGZ3pRenNMMU0yaWFsN1F5TlpIMWZNNTBtY3dyZjdwNnJRbXZxTlBLcnU3QVpyOUx4UGI1VDhsSTF6TUdiRDNrZlVBOTZvVlVTZ1J6NF9TTWRKQ3I2MjYzZzNYTWNvajh6QjdYTU0xTGhRUXVLZ2FMSGpteENyak1a?oc=5
 
-#### 3. 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
-- 摘要：這則新聞聚焦於「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」，可放在 精釀啤酒 脈絡下觀察。在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你&nbsp;&nbsp;Taiwan News
+#### 3. 綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox
+- 摘要：這則新聞聚焦於「綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox」，可放在 市場情報、會員經濟 脈絡下觀察。綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計&nbsp;&nbsp;IndexBox
+- 對 ABV 的可能影響：可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢、顧客忠誠計畫」切入。
+- 原文：https://news.google.com/rss/articles/CBMixwFBVV95cUxOemN5RVBKVDZkQUlORWJrUlowVUhjaFJEcDZ3QmtlZHZUX3duaWRDLVRJeHM0U2w4ZFp6YnltSEJkYzYyalJ0T3NDQzJuaWptUUhpckZLV256YlB4aHh2RXlMWUNYcjZvOGRWa0gzOV9MR1ZtODFwQTctMkJQUG9meVJGM3V1NnJ0Nk1VcWZQLWxyYmhheWFJS3RHZHlyMGxIQ2plR0FucjR5TXl2dEpZcXpTbGRRY29ISEJHN25DR3VDV1VIbTJJ?oc=5
+
+#### 4. 餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲
+- 摘要：這則新聞聚焦於「餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲」，可放在 市場情報 脈絡下觀察。餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海&nbsp;&nbsp;ETtoday新聞雲
+- 對 ABV 的可能影響：可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。
+- 原文：https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6WWFMTGh0c1g4bUpxS1UxZk5paVlDb3gwQVdOUHpDQkt3N095dWgtX29Vd2tBR1U2Q2dpWE4zY2M2bEdUZ1ZQSG4xb1BjbThJcHdOaEVjSjdoM1cyZkHSAUtBVV95cUxPUVNRWEc2bjBzbEwyOEw2UjFhSVNxLVJPZDhoeGFhbHF4M2RJNC12d0xaTzVkR291eHg4cWZ3ZkU0T3NfMlBwMTBrd0E?oc=5
+
+#### 5. 山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝
+- 摘要：這則新聞聚焦於「山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝」，可放在 精釀啤酒 脈絡下觀察。山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果&nbsp;&nbsp;懂球帝
 - 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。
-- 原文：https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWERTWC03TGFucDBvRlpsVF84UUpZaURET0lyRTBKNFN0SG9kZWlsX2pOS3hJeHNwNHhjOTQ1eWlxUVdDSmN2SVdQclBkd2laVjJ0WE5xUFA?oc=5
-
-#### 4. 2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網
-- 摘要：這則新聞聚焦於「2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網」，可放在 品牌監控、精釀啤酒 脈絡下觀察。2027臺中十大伴手禮票選12/12-12/13市府廣場登場&nbsp;&nbsp;LIFE 生活網
-- 對 ABV 的可能影響：可協助 ABV 掌握品牌被討論的情境，及早回應口碑與搜尋需求。本則可從「ABV 地中海餐酒館、精釀啤酒」切入。
-- 原文：https://news.google.com/rss/articles/CBMijAJBVV95cUxPaU5jdUQwbkxhUE1vdF9iWUdEbDhuZGZjUllnd1BBZ2JsMTB6RFQ2dDRxaFNKZjVxT0l5aHpEaXd3YVJlbXZ2eXh2eUxfalFhN1ZVYjd0R2VQQlE3Wl9iaE9KZTZPT2t0LXM0NFVqOEl6YTRJTk5QWnRSZ0UxWDV0Uk9VZTF6dWR5RFAzTnFMZHhBeHNWTldjUi1iSVdXVTZZZ21nVHFkZDVNeFljd0Nxc1BObUoxSGRKUllkUExsaGF3RE1FQWQ2U0w4QVZfQ1ljcVF2ZUdWTWpuSnotc2tPaE9NUDhLeGVFcTRrQTBhbmdwcnNUTXhWYkUyRGVOM1lzcUF5ZHdLeWlZeGkz?oc=5
-
-#### 5. 圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞
-- 摘要：這則新聞聚焦於「圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞」，可放在 精釀啤酒 脈絡下觀察。圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天&nbsp;&nbsp;Yahoo新聞
-- 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。
-- 原文：https://news.google.com/rss/articles/CBMinANBVV95cUxPcG94cWxJNTdkVGFENkRtZmFaSnNra29IMUcxMko1ajVvbjFWYVNlakJ1WDlId2pDQVpBaGJERGh1cldmLTdPT1FuUm5WZl95SkpVQllMaWlXN1c2ZUdYNUxBeXJXV3AyWjhlUTdUYmkyR25obG1TWFlPRHFjMlUxTkVIY1NUeWdxaXBvc0JmYWQ1aTYycTVPNnU2dzAzZWhxSzRaMlV6OVJZQ0RFa1RPR29QMXFreFVENllndFU5UkJhOUk2R3lRNW44ZFQ5dGRCWmRUempZQk5IcHQzamJTWE50R196SXZBTEdTTURTWmhQeFRTWWhSRmRwV2dCV2lza2o5OW80Tm9qbFF4Sm1nZWlXZTM0Wk9jUno3OUpjaUg2NXVmcFhJdkhDQkxDN2RiakNvZGFoU2FJMXpjOEZvWjAyZ0Y5aXNHcnNCa0pUdUVWZkxUNXBZYUo1M1dBRjdOa1JNc0V5T1dlTHNQOF9GZWhZUng5UXBCeUJTcFFUb0U2c01fckpLTjhhSk5PNFNTQ0gwQURrbXdJMHF6?oc=5
+- 原文：https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ydEp1cDlsekxvZ3F4dEJWS0JuNXBlNGNWMzdLOHFmc1ZXTlFyV25qLWJXa2wtaVlHa19QY1JLOHItWTVDV1ZneTZ0bXlQMTJ0eVE?oc=5
 
 ### 第四層：社群內容靈感池
-#### 台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網
-- FB/IG 貼文角度：用「台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 品牌監控？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「品牌監控」相關的餐酒體驗或活動。
-- SEO 文章題目：品牌監控趨勢怎麼看？從「台中大雅12月25日前參與購物節 消費登錄抽百萬電車 - LIFE 生活網」看餐酒館內容與選品機會
+#### 餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞
+- FB/IG 貼文角度：用「餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 市場情報？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「市場情報」相關的餐酒體驗或活動。
+- SEO 文章題目：市場情報趨勢怎麼看？從「餐飲市場規模逾9千億！ 唯賀高峰會揭品牌突圍五大關鍵 - 蕃新聞」看餐酒館內容與選品機會
 
-#### 臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網
-- FB/IG 貼文角度：用「臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+#### 銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food
+- FB/IG 貼文角度：用「銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 行銷靈感？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「行銷靈感」相關的餐酒體驗或活動。
+- SEO 文章題目：行銷靈感趨勢怎麼看？從「銅鑼灣聖誕精靈市集記者直擊！近30個品牌：必食HONBO鐵壓漢堡／Pici聯乘生啤／Pokémon特調咖啡＋40米戶外酒吧 - U Food」看餐酒館內容與選品機會
+
+#### 綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox
+- FB/IG 貼文角度：用「綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 市場情報？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「市場情報」相關的餐酒體驗或活動。
+- SEO 文章題目：市場情報趨勢怎麼看？從「綜合堅果（散裝）市場展望2035年：高端化與自有品牌帶動成長- 新聞與統計 - IndexBox」看餐酒館內容與選品機會
+
+#### 餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲
+- FB/IG 貼文角度：用「餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 市場情報？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「市場情報」相關的餐酒體驗或活動。
+- SEO 文章題目：市場情報趨勢怎麼看？從「餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲」看餐酒館內容與選品機會
+
+#### 山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝
+- FB/IG 貼文角度：用「山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
 - Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 精釀啤酒？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
 - LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
-- SEO 文章題目：精釀啤酒趨勢怎麼看？從「臺中購物節大雅活動 消費567元抽百萬電車 - LIFE 生活網」看餐酒館內容與選品機會
-
-#### 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
-- FB/IG 貼文角度：用「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 精釀啤酒？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
-- SEO 文章題目：精釀啤酒趨勢怎麼看？從「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」看餐酒館內容與選品機會
-
-#### 2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網
-- FB/IG 貼文角度：用「2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 品牌監控？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「品牌監控」相關的餐酒體驗或活動。
-- SEO 文章題目：品牌監控趨勢怎麼看？從「2027臺中十大伴手禮票選12/12-12/13市府廣場登場 - LIFE 生活網」看餐酒館內容與選品機會
-
-#### 圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞
-- FB/IG 貼文角度：用「圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 精釀啤酒？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
-- SEO 文章題目：精釀啤酒趨勢怎麼看？從「圓山聖誕市集週末登場！德國美食、百家品牌進駐 免費入場連逛3天 - Yahoo新聞」看餐酒館內容與選品機會
+- SEO 文章題目：精釀啤酒趨勢怎麼看？從「山西汾酒vs青島嶗山啤酒直播線上看_CBA即時比數、正選陣容與賽果 - 懂球帝」看餐酒館內容與選品機會
 
 ### 第五層：企業級輿情/趨勢分析
 #### 各分類新聞數量
-- 品牌監控：3
-- 世界料理趨勢：14
 - 市場情報：14
-- 精釀啤酒：9
-- 會員經濟：6
-- 行銷靈感：7
-- 競品異動：5
-- 高分新聞數量：10
+- 精釀啤酒：6
+- 世界料理趨勢：8
+- 會員經濟：5
+- 行銷靈感：4
+- 競品異動：3
+- 高分新聞數量：9
 
 #### 熱門詞
-- LIFE：5
-- 生活網：5
-- 蕃新聞：5
-- 美食趨勢：5
-- 會員經濟：5
-- 觀光餐飲：5
+- 餐飲趨勢：5
 - 台灣餐飲市場：5
 - 異國料理：5
-- 啤酒節：5
-- 餐飲趨勢：4
+- 觀光餐飲：5
+- 啤酒節：4
+- 會員經濟：4
+- 酒吧活動：4
+- 懂球帝：3
+- LIFE：3
+- 生活網：3
 
 #### 趨勢判斷
-今日以「世界料理趨勢」聲量最高，共 14 則；熱門詞集中在 LIFE、生活網、蕃新聞，代表內容可圍繞消費場景、選品與活動溝通展開。
+今日以「市場情報」聲量最高，共 14 則；熱門詞集中在 餐飲趨勢、台灣餐飲市場、異國料理，代表內容可圍繞消費場景、選品與活動溝通展開。
 
 #### ABV 可行動建議
-- 本週安排一則「世界料理趨勢」主題貼文，連結 ABV 的實際菜色、酒款或門市活動。
-- 針對「LIFE」製作短影音腳本，讓店內體驗變成可分享的內容資產。
+- 本週安排一則「市場情報」主題貼文，連結 ABV 的實際菜色、酒款或門市活動。
+- 針對「餐飲趨勢」製作短影音腳本，讓店內體驗變成可分享的內容資產。
 - 把高分新聞轉成 LINE 分眾推播素材，測試會員回訪與訂位反應。
 
 ## 昨日往前七日歷史新聞
-資料區間：2026-12-05T00:00:00+08:00 至 2026-12-12T00:00:00+08:00
+資料區間：2026-12-06T00:00:00+08:00 至 2026-12-13T00:00:00+08:00
 
 ### 第一層：關鍵字新聞列表
+- [線上訂房網公布 2027 年旅遊趨勢：台灣人「跟著感覺走」 - PeoPo 公民新聞](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OQUUtQ2tuSTBocDh2WGRZS2lXaThFdzVkWk9sNTRxdUstbmFkNEppeW83U1IwV1lKTWN1d3RldVBpbGUwTXBzdQ?oc=5)
+  - 來源：PeoPo 公民新聞
+  - 日期：2026-12-12T12:13:00+00:00
+  - 命中關鍵字：餐飲趨勢
+- [伴手禮是城市的名片！臺中十大伴手禮票選12/12-12/13市府廣場熱鬧登場 - 勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tazZlOEVtZThPekpWU2l3ZzlYTGliN2g0SVkydGRyT3VESE15T05wd2NxSmtBOTdGQy0tNGEyZzJXY3VIcFZEYkhNS1NjYVl3V1E?oc=5)
+  - 來源：勢傳媒
+  - 日期：2026-12-12T09:34:19+00:00
+  - 命中關鍵字：美食趨勢
+- [在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWERTWC03TGFucDBvRlpsVF84UUpZaURET0lyRTBKNFN0SG9kZWlsX2pOS3hJeHNwNHhjOTQ1eWlxUVdDSmN2SVdQclBkd2laVjJ0WE5xUFA?oc=5)
+  - 來源：Taiwan News
+  - 日期：2026-12-12T08:46:00+00:00
+  - 命中關鍵字：啤酒節
+- [【冬遊卑詩】維多利亞全新體驗：圓頂小屋晚餐及海上漂浮桑拿 - singtao.ca](https://news.google.com/rss/articles/CBMi3gJBVV95cUxQVFVFLVAwSEU2eUIzbWk2U2NXR0J0cDJRb3JNZWQ0Y2kyeW1ENnpISnYzU0pDckZ5NE1Qem1KMU9hcVd6b0x6LXdReHlTRC1QNzFjcFdGTTJ6T29Ea3BCQnk4V0NrN0FOTkladHJTQlZDbnZCMlpUaE80S3RubDhmS2FNbVZ3RUpvOUZYSDNlZ0xkYUZ6cm51ZUpwYzJZZmF3RE5uQ1lQZVJYUUdYVkxlQUNpaVBnams4OWdPTVVCbmVzNmh3ZjRKTkJ2UmFWTFVZREVKYXo2UUEzMFZCUlcyZGNzX2pnMnkteF9JOHVONlBsaHlDTWVOQTVzeHlYMGZlOE9JNW50VWxPVWNFWkFzYkJmblFIYXZzajI0UGpCODVSTXg3SV9qQ3NkLWlBTW91SEhOTzJxZ29xLWF5WnJ2dHpaZDlnWGhSeTZVdnI3TVYySl9YS3ljTTU3NGYzQQ?oc=5)
+  - 來源：singtao.ca
+  - 日期：2026-12-12T01:44:23+00:00
+  - 命中關鍵字：啤酒餐廳
+- [常不輕蔬食奪食創獎雙獎 再獲亞洲純素獎肯定 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WSkkyQlAtczFGQ29NLWlGS3UzY0RRRXlUYXdHRjcxVm1VWmJRUGpPcE0zTGY3Rzg3MEdPZ0xzTWRrMkNrN0lOWjhDcHFpSE5idGc?oc=5)
+  - 來源：蕃新聞
+  - 日期：2026-12-12T00:23:20+00:00
+  - 命中關鍵字：餐廳社群行銷
+- [PDD Holdings Inc(PDD)股票12月11日盤中上漲5.02%：真相來了 - TradingKey](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGkxRmNTV3I1cXhjQ3M4Y0FFU1ZEcGFzZGZZQXlGWElSMjR2b0FIbWhUcC1MX1lFX1E1Smo3d25Gc0hUZnV5Szl0c0MyLXhfejJua0N1RXlIUU9raGx3MnNKODItbTN2NllsTkdSVkJXUzVuYVZ6T2JNaXdncFF5NkowTkNya2QtWmZQc01BQXZSZVla?oc=5)
+  - 來源：TradingKey
+  - 日期：2026-12-11T19:16:47+00:00
+  - 命中關鍵字：顧客忠誠計畫
 - [蔬食年菜預購 里仁如意四品年菜組1,888元 陽明春天朝陽迎春早鳥價 - 品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE16eFJnSFdCUU9aLUpTcW9BcHM3d3pzN0ZDTElQWjdGV1p4aFF1UjRyOXRJclM4R3ZqZTNiaWU1Q2d1dWxRQ3ByVkpHeFo2ZHM?oc=5)
   - 來源：品傳媒
   - 日期：2026-12-11T11:14:38+00:00
+  - 命中關鍵字：世界料理
+- [《請世界吃桌》三大總舖師聯手辦桌 樂天2027年菜預購開跑 - 中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KTDhsdHBGRllxTndyemNzM3Vmd1FyYXhnRDUzRnp1SjJ0akhfM1FucmhpOXRGMTVFcVdPZnNSekxENzFoQXhqbHFCemVfb1B5Ymc?oc=5)
+  - 來源：中華新聞雲／中華日報
+  - 日期：2026-12-11T10:04:10+00:00
   - 命中關鍵字：世界料理
 - [以美食連結世界 中央大學2026國際美食文化展以公益傳遞善意 - 大紀元](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeFkwUUtLcGtMaXRWMkRmeERpNk9wbENUZE1GV3UtbUxkcGFUdlJTOXZRS1h0X2lCR1JVRG9WYmo0SzZJZHlRS1dfaEVTSDYwNnBTSjR1ekhPV2FOVjhtY1VR0gFnQVVfeXFMTWFKMTd5eWNoRlVOOHc5dFNvZHJBazM2dVpOMWZ5U2k5UmFZdHpQWGl2M0FIN2dYSFNKUEdfU19IV3pSU0hqR2dwRU95X3Y5UmMzZWkzTUZSTkNyTDBsQWtlUGtkRmZ1MA?oc=5)
   - 來源：大紀元
@@ -629,6 +503,10 @@
   - 來源：工商時報
   - 日期：2026-12-10T19:00:00+00:00
   - 命中關鍵字：觀光餐飲
+- [凱捷發布2027趨勢報告 企業AI邁向自主多Agent協作 - 品傳媒](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VWDYtSzMwU0thUXdJVzM4YnVYM2pGSkVrUHM0M1dEVDlsT18taUNpOTR2SGJfYVdKWFh6ZVdWWWFIVy04NjdjLVZFWnFKTUU?oc=5)
+  - 來源：品傳媒
+  - 日期：2026-12-10T16:53:27+00:00
+  - 命中關鍵字：美食趨勢
 - [使用「NANNY」代碼可享 8 折：Nicky Hilton 讓龍蝦成為本週最熱門食物 品牌正藉此獲利 - Business Insider Taiwan](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RdlBYYklvdjdkS1BJejhtd09ZUVJHdHV5MmtINWdYMUxvQ05xbTA5eHNJQlIwNmVGZWhic3JuN184NExyWHRQbHFsM2hMMWFnU1JPTzZRVQ?oc=5)
   - 來源：Business Insider Taiwan
   - 日期：2026-12-10T13:20:34+00:00
@@ -641,14 +519,6 @@
   - 來源：台北市電腦商業同業公會Taipei Computer Association
   - 日期：2026-12-10T11:18:36+00:00
   - 命中關鍵字：會員經濟
-- [沒被推薦慘了？Muse AI改變消費習慣　專家：Google評論仍有優勢 - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2Uks5UkctZS1HVWZ5R25BOFlaajhIaldMbkhmb2lpUGJ0WU9CaDdGQnc2Sm0wLTRfWDYyeTR2R0dVeXQzYlBzY296VXNrM25FaGfSAVJBVV95cUxQNlJLOVJHLWUtR1VmeUduQThZWmo4SGpXTG5IZm9paVBidFlPQmg3RkJ3NkptMC00X1g2Mnk0dkdHVXl0M2JQc2NvelVzazNuRWhn?oc=5)
-  - 來源：NOWnews今日新聞
-  - 日期：2026-12-10T10:56:09+00:00
-  - 命中關鍵字：餐廳社群行銷
-- [饗賓從餐飲邁向世界級精品餐飲集團 2027年再拓逾20家分店 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tdDJWdzUwYUNicFFKbVhHZjhiT09nbm9EeWNHdnd4Skx5LVBtSnZoOGJmNm5LbE43NkF2RkJvbWdBdXVUOWNDUzR5WHg1RThLMkliYktMaXltQdIBX0FVX3lxTE9QaHoxWnV3aHpGTHYyZU9hc1VSajdWaGpSSDdXelFfUDlmZEhGS1Zla24yZkVJVFJ2V3FjT1I4QXNKUmhUM0Rhc3hZMHMzSmJUMWZfX3VuTS1KOVRKY0Q4?oc=5)
-  - 來源：經濟日報
-  - 日期：2026-12-10T10:50:48+00:00
-  - 命中關鍵字：台灣餐飲市場
 - [2026德國聖誕市集12/11台北圓山花博登場！84攤必吃熱紅酒、德國豬腳，時間地點一次看 - ELLE](https://news.google.com/rss/articles/CBMifkFVX3lxTE00UEZEMHhnSHZxc0k3M3VBSHF2OUt0YWxKY2tFbkhPTS0xSUhONFBKNG5WQ24xaW5kT1MzTnQtM3Frb1h2TG93ZnNBbXVyVjlrTkZqNEhVVzJkb19MNFR0S2lYb3hqZnNsYmpaUk5fSzdiWjZlNHlYNGM3V0VMQQ?oc=5)
   - 來源：ELLE
   - 日期：2026-12-10T08:00:00+00:00
@@ -657,6 +527,10 @@
   - 來源：CMoney投資網誌
   - 日期：2026-12-10T07:59:14+00:00
   - 命中關鍵字：餐飲行銷
+- [台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR](https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWW8ydFRKeS1MS1BVNE14d29TZnFNRzU1aGtZV0U5eDlKQklxWmowb3B4NFJaSm5uVFdWMWRHUzdwVEdkZ2k0OUJhcG5najFHdDhjMjhFamxFMEM5MjhfTFBYb25tSHZOWm5GNy1Lb2xGY2NCVmpQWUE3ajluZw?oc=5)
+  - 來源：Harper's BAZAAR
+  - 日期：2026-12-10T07:54:33+00:00
+  - 命中關鍵字：酒吧新開幕
 - [餐飲資本市場年終壓軸！饗賓挾百億營收實力業績發表會座無虛席- 產業 - 工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92VWlsMk9vaDg2Si10VG04UU5ENnF4OE9GRWE2ZGdVd1Z1Yjc0OTlGNHo2RW40dGhBck1KbGJGRVRiVXBmVzZIOWJnMFBQeFdVend6eHhRbDV4RE9UUWpB?oc=5)
   - 來源：工商時報
   - 日期：2026-12-10T07:51:00+00:00
@@ -693,10 +567,6 @@
   - 來源：食力 foodNEXT
   - 日期：2026-12-09T15:50:11+00:00
   - 命中關鍵字：餐飲行銷
-- [光影餐桌打造沉浸式五感體驗 eoi攜手台灣新媒體藝術家吳哲宇開啟藝術餐飲新篇章 - 勢傳媒](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IXzl3ZDhMN1JLQkJmRzVlb3ZBR1AzSU9xRndpeXp5eTI3YWF4cUc3aDFaQjVseGIxYnFoRmgzdzB6aFE0Qkg5ZHBYcGhGVVRidFE?oc=5)
-  - 來源：勢傳媒
-  - 日期：2026-12-09T15:34:19+00:00
-  - 命中關鍵字：餐飲趨勢
 - [台北福華2027外帶年菜演集結古早台味、江浙功夫菜、粵式海味與異國料理 - CARTURE 車勢文化](https://news.google.com/rss/articles/CBMi1gNBVV95cUxOdHMzNTdvMlZYZ3lPWUNBR185N3c0Xy1rN3NKdjZ4ZUpzYm5kUjRDaXRsOURwWG5Nb3BqaW1EcTE5YWhrbjVGOUdINENiTDFJNElGOExlRkh2MXVIbkNKZG5WVkNTdmZVTmpnYUZlUlhzNGpTMWJuekc4TWd0UWw4ZE1vZHlUV2hFd3VqTmFSQ3lUS1ZSX0IxZHNUMmlISTRHWXNOSWdTYUh0Y3ZZODRKUlY5emR1QlhWYmROT1hoWXJiUGY1eWdYMjZEa1hmUW5YSlFfVmZhSkdxZVlwYmZXd1p4czlCVEdyaW5tLWl5TWJKbFY0MTRXOHRjR2NLU3dXRGFfVUR3MGJycXlEWk1qZ0NEQmVHaWJrQURzQlU0WUhHLTAzWmJYY2tKY1NfSEdUdDBYTU9PS0d2cjZFMU9rb29RMmpQRXdQZEsyNDUxZkJuSDlNM1U5a0EtdWRSNVVSczdlNnNmVjlOVk0xWlZ5bGZwdURVbEwydzVGMHE4OUZHMXowbng4SE9LTS1KcmdMdTlyZWo5d3hfQXNsa3lWLVdXZ3lCbzFwX0hDanhzR2E5cUszN0wyWXo0NDEzVmtwVmpmQTF4OExzOEppVHRlaDRTX1JxUQ?oc=5)
   - 來源：CARTURE 車勢文化
   - 日期：2026-12-09T14:52:56+00:00
@@ -709,11 +579,7 @@
   - 來源：中央社 CNA
   - 日期：2026-12-09T09:29:39+00:00
   - 命中關鍵字：餐飲行銷
-- [〈王品尾牙〉餐飲業被台股走跌波及？王品：明年先加強開平價火鍋 - 鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE56alFyQ1dFU2xmbExZblJsdDZPaG5zeEI4V0F1ZXA0Q2ZoeVdFcXFPVjVJVDNDTmtzRnEtV2xmVVBxbHBxbWttcFk2WW5jQXM?oc=5)
-  - 來源：鉅亨網
-  - 日期：2026-12-09T09:08:10+00:00
-  - 命中關鍵字：台灣餐飲市場
-- [迎合國旅小家庭趨勢 龍潭石門活魚餐廳推彈性份量與多元合菜 - 理財周刊](https://news.google.com/rss/articles/CBMi4gVBVV95cUxNVXhFZWhydWZ5VF9ocEZGNUdVYkFKQkI1X2RoSXJ0ZmVhalR2M1c5V1FoZDYyNEFocnJRenNRUHBPSGNhRVB5cXhLb24tQmZWUGYzVEhCODlLUDZGUXkzZVN1QjlVVl9YNEEyQzlRSWxjYmplQWlaUzZrSW5fNFNhVXVzc2x0VTZ2dm1ZUjhRMWt1d1lnR1VyX3NtY0ZpQ2FNak83dEd5cHFkSjV6Ulh5ZGUzVzRsUk1lMmhmREpQX21Vb0x6cnY1WTQ5RzZIYmFKRW9fRTdDcWo1NjY3bkhDNGRwTk1aRERvdDJ1azNyMFFpOURsY1RGRXY4a3ZZa3BTQUlmaHFuVnFvSGxnRE9Gc0dQUHpLN2FDeUJ5QTk1S3ZrX0dRSWM3cDNLU29NUGMwREswdWp1OVFWTV9IY0o4dUo2eUU0SEE2b2xQTEFwMjQwYnhEQV92Rjdlb01RbC1jYld5ZktYMmtZd0ViY3BrMk1QSEczR1NKbl9JYVJYRmZiYzB5YXR1M2pHYWpJeHdqV2MxOEFrX2dxbEFJZEpmbE5oUlpJWDVvX0Q4bkNueDByRkJBQk14a0d1SGY2ajI1R2psZHYwMFZiT1VNanA3MmpHeTRHVE5NQXlvRGxzZTQ0RG9YVjF3RjZLdHlyU1F6d3p6RkZYV2MxVm1VWEJPMk9sZ2JOelBiV2ppb1dONF92ZVQ1ZnpKQThVb0NKaG5aNVZaZEhtXzFCcjA0U0tQVlFQbE5KclVySllpdmFZSnhoSXhQaDJjMnByVEVlbFlwTThyOGFPS2NLUjUtRUhVdEtGalpnWXpHLVV3cG9ITm0tSmN0V3E2ZG9rTkNvZGg1RkVzaVluTi1zdThDNmtfel9TNmllOTJ6TU9reTlWY09IWkVNby1WNTVla05oSEZBSFBsVG1GNGFFVUV6T0RMbk9rbk1tWlhFZXVIemhUbHQtdTVxR3ZvZHMzX0p0QXVrZVE?oc=5)
+- [迎合國旅小家庭趨勢 龍潭石門活魚餐廳推彈性份量與多元合菜 - 理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdVhiYkdfSnQ3SER1LVlIek5iMVdjRU51Y29aZmwxWmFTeTVCQnQ5ZGFPOHJoV3lWbE9OWjREZ2RqTUo0S1otWFRlc1h2SGJSVDNjRjFrWVRaOEhrTkcxVFFLWUhUeTZTdkhEQlY5SQ?oc=5)
   - 來源：理財周刊
   - 日期：2026-12-09T05:56:20+00:00
   - 命中關鍵字：餐飲趨勢
@@ -721,14 +587,18 @@
   - 來源：理財周刊
   - 日期：2026-12-09T05:53:55+00:00
   - 命中關鍵字：異國料理
-- [啤酒節上的傳統女裝 - DW.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnNGbV9iSzdvVGlfa1lNVG1jLUp0SFhrMlZOdGZLWUZOdjBPR1JtUlBkZTlMM3FOVEtpS0EyQ0N3NUFFSUYwbTM2YjBnRjRjRlNqR3FYaE1ZZTBMQ1g3cEZ1d3FEOElJLW1URlVmeE1uSFN5U3ZGQUNHbmtNdHUwVjNvbjg0QTR2ZTBBeHpCN1lfUTFrNFN0UmlSaWo3RVFMcTBOVWFMc3VjbXZHNFlHbWF1ZTN5c2lTMUJRdmVxdVg?oc=5)
-  - 來源：DW.com
-  - 日期：2026-12-09T04:20:52+00:00
-  - 命中關鍵字：啤酒節
-- [「2026茄萣烏魚海鮮美食節」即將登場 銅板價烏魚殼限量開賣 - 行銷人](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQa1dRLVpiYWFIQ0ZmNkp0ZFVBT1c2X1J6SkxEcWVEQnluNDl4UVBZX1l2anlVcGZtS0RsNXRhX1FPcHo4OHVHcTdPa3dyb3ViVjBEaDVfRXdrRDV0eG9OVFVadXVOMm1hUHpkQU1uYlRlNEZ0ZVJhZjhJamEtT0pHaDd5Z1p6NF9VNjJzemEzNWRSZWdVQ0tvdmNYX1hIWDJCVUJwQnUxeDlDX0Z2eXVWRkRScUxVQXFxZXQwbGVEdE5aS1kwd0RvbURONHduTE9FVlpnRFN1dXRaMFBDQUhiWWRwTnc5TzRpQWxzTEZDQ0RKbmFuNzdKa0lKU1ZKektuSEV4TkJzTnBmZXZZd3lGSnc3YmpJX3AyUnVqV1dWajZLMjBpQ0czYmdzVjdscW9ZX3dCNUFoSWdOWFpLZ0ZKWW5EY1ZnbFItNjhvT0t5MUYtbF90OG9ZNHJPSmxRVF84?oc=5)
-  - 來源：行銷人
-  - 日期：2026-12-09T02:25:10+00:00
+- [廣島車站minamoa一日限定小酒館「Stand吳」 12月12日喝吳市6蔵地酒 - 蕃新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mYmFnai1naElvYXBSRjhjLTRBUUExNzlQeFh0WDUtREFENzU2NTZTRC1QUGRwbXk0cTZGbUpxNG05aXpmazIwUV9MOV8yRjdId0E?oc=5)
+  - 來源：蕃新聞
+  - 日期：2026-12-09T03:48:33+00:00
+  - 命中關鍵字：精釀啤酒
+- [Google公布2026台灣年度熱搜排行榜！世界盃奪冠　Gemini升第2名 - NOWnews今日新聞](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RZlMyUUNSbUNnOTNyUmZIbnFPa0I4aHZaZmhDT2RoQ3dsV0pMa1hsdmlVeFpOMzNYV0tJVE9iQV9sQl95SEZneUY2clo2dUJiUmfSAVJBVV95cUxOUWZTMlFDUm1DZzkzclJmSG5xT2tCOGh2WmZoQ09kaEN3bFdKTGtYbHZpVXhaTjMzWFdLSVRPYkFfbEJfeUhGZ3lGNnJaNnVCYlJn?oc=5)
+  - 來源：NOWnews今日新聞
+  - 日期：2026-12-09T03:14:25+00:00
   - 命中關鍵字：美食趨勢
+- [全台餐廳單店營收之冠「饗A Joy」年收逾8億元 饗賓拚2030年前進海外 - 財訊](https://news.google.com/rss/articles/CBMie0FVX3lxTE9JTEJVQVBQanNJTnNhdVlabU1aNEN3Y2xzUmlvUkxqS2VCS1VPcXpoSGtFb3ZpeVdmeXYxQW9aSWlUVGVveFhHVnlwZzZicGFTTUtWUEJIUTNpSWxlUHV1QWFzN1dmR28zRVNBR3lUUGFLQjlhRE9DVi1fUQ?oc=5)
+  - 來源：財訊
+  - 日期：2026-12-09T02:39:05+00:00
+  - 命中關鍵字：餐飲趨勢
 - [台中人做生意「玩很大」！八層樓歐式城堡、老洋房藥妝店全入鏡- 社會新聞 - PChome Online 新聞](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTG9kdzdMSkgxalhQTGFtRWtqbVp5Q2xtWEdjdkppNEZwaHktREUtZ2VlcTlzT2VyNnJHY19lNDJGbkxIUkdLTC15OWJHUjg0aERvdWs5Zm9MbWlrMFJrTjctYUZQdkdnM0VFaXUwSlo1VUd3OVRtSVZ2NFZPWXF0WGt4X3hZcndDT0JF?oc=5)
   - 來源：PChome Online 新聞
   - 日期：2026-12-08T23:20:08+00:00
@@ -741,14 +611,10 @@
   - 來源：CMoney投資網誌
   - 日期：2026-12-08T22:01:50+00:00
   - 命中關鍵字：會員經濟
-- [誠品年輕世代會員 購書量大增 - 經濟日報](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aTk9GcGJqRjFhYnNmTUR1MVQ0M2ppbTgwbUlVZnk3UGxaS3psZ0R5SkYtOUFHNk9aUzdqbEUzLXFwMmpJQUxwZmFqdzRlT3p5X3Q4bjQ0VEF2bWvSAWBBVV95cUxPNmQ3Q253XzJaN3VIdmdmUnFBZEdXNmdQV1RyN3ZTaEs1VjNZRDFvck5vdjJkQ1JaTXhnSjV2WUVONlpjUWg0SmtVbUJBZGo3d2dOQUIta1VpZmY4Q2xXajI?oc=5)
+- [航空雙雄熱戰哩程經濟 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mX0RsR1JHUl9qNHVra1F1SlN0ekdjZ3pLLUpWcHZ4bF9vdnlFU3FwREFORU13Q2JHMmtQeVZpZXFrV2NnZFdDb25VMEx0Y3NZS2o2Y0dzdE9Qd9IBX0FVX3lxTE5Bb1J1Y2VtdmpQX2ZqbmNsQjE2RlNVVkVUYWdURGdIMkE3OFJTYzNHWWRVNWxMQ0RQRWh1WW9pRUFOTks5Rk5EZlFTRXdFMkZNVXh0SXZTVDY2MVFiblRV?oc=5)
   - 來源：經濟日報
-  - 日期：2026-12-08T17:12:49+00:00
+  - 日期：2026-12-08T16:13:42+00:00
   - 命中關鍵字：會員經濟
-- [全球咖啡設備市場升溫 《臺灣》業者布局供應鏈新商機 - 經貿透視雙周刊](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oYlhnNDlNZkx4OFk0b0NLM2M2YWw4TnJxdi1aNmpLdm9JSy1WWU1YY3JXRWMwb0FldzJfMk9vcThYd1kxdmt5UXlSNE0zVk5idFZ0NkNseVZGNXU5QzNWY1BweUE4T0J6?oc=5)
-  - 來源：經貿透視雙周刊
-  - 日期：2026-12-08T16:42:28+00:00
-  - 命中關鍵字：觀光餐飲
 - [Uber、Uber Eats 攜手華航拚會員經濟，雙平台營運考驗待解 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yZUNFOU0xb3FXcTlNVDVNTkhOR0VVaTVPT20tejVyeG1nc3Fxd29rbVVkb3RTODBFYk9adFNjYi0yazZFUXFQNy1DekdfLTlVRkFRVDVuUHhMUkhHbnAzczFwVzJIQQ?oc=5)
   - 來源：TechNews 科技新報
   - 日期：2026-12-08T14:02:35+00:00
@@ -757,10 +623,6 @@
   - 來源：ETtoday財經雲
   - 日期：2026-12-08T13:58:00+00:00
   - 命中關鍵字：餐飲會員
-- [夏天就要喝啤酒！這裡有500款　必搶中職30週年紀念酒 - 三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SVBJNzZCWXQtZEpjbGhfcnVKWjFLUEZvSVkxbzZMbEtKYXU3UFpkeXpiZ1JkQ2NvZ3R0OVM1RUJZY0lwVXZB0gFLQVVfeXFMTmRjRlpWYXJBR2h5Z0ttQTBnY3p4eWx6cHA1Z244c1JmMDB0cFdQdkZONjVVbjR2T3dxVTgzcTdJd3F2WHdrX25RVGIw?oc=5)
-  - 來源：三立新聞
-  - 日期：2026-12-08T12:58:22+00:00
-  - 命中關鍵字：精釀啤酒
 - [台北酒吧｜以音樂為靈魂的全新酒吧 Listening Bar「BSIDE」開幕 - XINMEDIA欣傳媒](https://news.google.com/rss/articles/CBMiUEFVX3lxTE90V2pZMDBLOXA3V245Q3lQZ2NlbWw4b0NTNi1wSDFwV1hpVlZKa21uai1uam9TTUwtZTdJd01RdVU1akFJVjJpNnVJdmlDTi1M?oc=5)
   - 來源：XINMEDIA欣傳媒
   - 日期：2026-12-08T12:28:17+00:00
@@ -769,22 +631,18 @@
   - 來源：TVBS新聞
   - 日期：2026-12-08T10:07:00+00:00
   - 命中關鍵字：ABV 地中海餐酒館
-- [大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 - 中華新聞雲／中華日報](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wYmgxZ1N1Vm5aclpObXFIQVpscWVBb3JvVl9yWmVoSlRDbWZaMDdpb19aQzVGcE1JWk9jV2l4WWhWM3hsNlZTTi1qYmFwWE1GN2c?oc=5)
-  - 來源：中華新聞雲／中華日報
-  - 日期：2026-12-08T09:08:03+00:00
-  - 命中關鍵字：啤酒餐廳
 - [台中購物節推出主題影片 消費登錄抽好宅與現金 - LIFE 生活網](https://news.google.com/rss/articles/CBMixAJBVV95cUxQeHROME9UdUhsLWQ5QmlvVklOVS1MdmpLaE1iNjNqcHV6YVRUU3VjMnpnUl9pQnBmRVFuMkFkaHlPXy0tQ2xRMVUwdHVYbVlBaEdOdE5KSy10Q252TXlxZW1Dd1NsRlV2Y0RVQ3VzX19ZNm5ld1RWNi1WYXlDenRjSnhVNUJxcF9Zb2RCOVoxdUJSMFlXZGVweHhUVnhmNG5nY3hDWnZpdWlRVGdaaWJfc2xPQ185T1c0Q0x4Y1NuMkJWckxqUUxCWEd2ZjgxTVlibV8tUGlqcVh3NDIybmJFV0JLQnktTURPR0h6V2EwS2FpU3VqUmQ2bm5jRTM2d0xEd3V3T25TMFB4MXJhX0tSUDB4X3QzTXFFaTFzQnZGeHdZOGVwc1pKTUo0T0pMYVhqVU8yM1l6cF9IYVM4alZicFhuVm4?oc=5)
   - 來源：LIFE 生活網
   - 日期：2026-12-08T08:43:38+00:00
   - 命中關鍵字：ABV 地中海餐酒館
+- [JCB在第37屆「Magical Christmas 2027」活動中，以日常支付為起點強化客戶忠誠度飯豐麻里惠登台演講，「今年的漢字」定為「深」 - ペイメントナビ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mRVMyLW5heVBqS0tvMThNc1BrRHNoTEVUQ3RaalhZamQwRW5sUTVvZm93WjlzSGVrYUM3SEdRNk5rbFFJSFV1SEhJU3ROV0Zxb1VhaTV1UkxJTDFZV1M1em1wQU9XZw?oc=5)
+  - 來源：ペイメントナビ
+  - 日期：2026-12-08T08:00:00+00:00
+  - 命中關鍵字：顧客忠誠計畫
 - [TikTok台灣2026趨勢榜》從王子麵漢堡到懷舊消費 短影音瘋什麼？ - 財訊](https://news.google.com/rss/articles/CBMie0FVX3lxTE95ZEZadEhVV1lPREpNcmUwU0FQVE5TN0wtRTV3cS1JajBLQTdvbjRpTzlNRzk0bEc1ZVhaWTRnbFB5TW5DMUgwT2Roa0pNdE82Y3RzQmFaOU1yVjlzdTNrT3FieFd3aEZhcHc0LUp2dDFCSFlaX2t4a29xZw?oc=5)
   - 來源：財訊
   - 日期：2026-12-08T07:54:28+00:00
   - 命中關鍵字：美食趨勢
-- [饗賓下月轉上市；明年拓20家店、後年前進海外- 新聞 - MoneyDJ](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUxxZjYzTDNqeWVCODl3NEhjWWhjSkM1UlRyNXdMbGVwLTB0ZXpKamRkOS14cTR1NTR2UEQyVDR6WlZ0ZFBKU1hjdXVNdGhfT3YwU2VZNnU4d3YxS0hXMkNra3J6c256WC1qUHVLWmoyZ05WTlZDenVuR0NxQ3RGVVFBNGdaZmxzVGdpVXk2Tk55Zk1VLUxISGxSSGVCa1F0SmU1a3RnRzhwU3M5enhNNXZzVE00ZXYzV2NUNkM0N0VKQQ?oc=5)
-  - 來源：MoneyDJ
-  - 日期：2026-12-08T07:27:00+00:00
-  - 命中關鍵字：台灣餐飲市場
 - [在地頭家有多拚？臺中購物節「台中人都是玩大的」影片揭創意 消費再抽好宅 - 臺中市政府全球資訊網](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XT01NbGRWaHVfOWxXRnVNR29McUZEcXlsSjJhM3R4NXNyaHBfTllTbUZRWVZlQ081NFdtSFl2c1Q0Szg5N05zeE1oTTc1VXFqa1E?oc=5)
   - 來源：臺中市政府全球資訊網
   - 日期：2026-12-08T07:17:09+00:00
@@ -793,9 +651,17 @@
   - 來源：stylemaster
   - 日期：2026-12-08T07:13:37+00:00
   - 命中關鍵字：酒吧新開幕
-- [歲末歡聚餐酒名單來了！馬爹利飛凡饗宴《傳奇篇章・藍帶巡禮》華麗登場！攜手全台多間餐廳和酒吧打造期間限定餐酒活動 - 500輯](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrck9hVjdLcFpxTElRM3NLXzNfRFY2TGlGUk8wcWRwTGkyR0pPMUQ1RGNHcVdGeTlSU0I2cDFhVHFMVmVPbS1hMjAyTHllX0I5ZzFQS1FtQWhJLXc3anFpWNIBZkFVX3lxTE5HdHVyc0h4VDFfVmJTRWM2bTVCSngzR0xKOEtfcDBtd0RUaktNVUdJa3Y0NUdYRnByTTJqWkEyNkhudUxVcVp0UFZHWGx4empqTTVPaVhXV1RnMjhoNndrN0JOVzV3QQ?oc=5)
-  - 來源：500輯
-  - 日期：2026-12-08T03:43:51+00:00
+- [澳洲伍爾沃斯超市疑再遭網攻 緊急關閉線上購物與會員服務 | 路透社 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3UldVUm55NUVfNmVYb08xNlFVZTJvV2liV0RpNHlnSGVBelNja2dadGk5OHhyQmRBZmR4aUpjU1RMLU9UbDZpYXgtNGNDUFJya2NVU2R3?oc=5)
+  - 來源：LINE TODAY
+  - 日期：2026-12-08T06:02:59+00:00
+  - 命中關鍵字：顧客忠誠計畫
+- [澳洲伍爾沃斯超市　疑再遭網攻急關線上服務 - 經濟日報](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZYUdRRlRQZjc1SkROTHY2TVZaaTRESTVrS0wyMUlQeXNmaVRmTW1rSHlxX0oyeUpJbEFOelRfNGs1cFJoLTF1MVN2dEpLVnl2NlNzRUpObjVWQdIBX0FVX3lxTFBnQ0ZIZWJnV0Zfb3hlWEZRZEd6QW5paVhzM0JxaHNzUFpNTkRRN1QwR09MWGVZUWFmUndtZWhhU1p4Tm1ZRmFRUnY5ZVQzWkdNaENUM3ZvVlllYjVBdFRV?oc=5)
+  - 來源：經濟日報
+  - 日期：2026-12-08T05:37:01+00:00
+  - 命中關鍵字：顧客忠誠計畫
+- [歲末歡聚餐酒名單來了！馬爹利飛凡饗宴《傳奇篇章・藍帶巡禮》華麗登場！攜手全台多間餐廳和酒吧打造期間限定餐酒活動 - UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zRGhkdUZXREZjZ1ZNTndFWUpqLW96M09HZmp2dXlqQkR2MFlUdFJ2QnYyTE15aE9NN1ZJRG5mOEVzc2ZTRUFJYjRBbThaUEI3?oc=5)
+  - 來源：UDN
+  - 日期：2026-12-08T03:33:13+00:00
   - 命中關鍵字：酒吧活動
 - [大阪舞洲The Day Osaka木屋推「岡持外送」 12月10日起送精釀啤酒到房 - 報新聞 Mega News](https://news.google.com/rss/articles/CBMi5gJBVV95cUxOSWhjV2Jqd2dYV1EzRy1qT1RPTjY4dnFWUFd4X29PTkNncmUzYkVLN3dZQ3V4aHZFaU1LVTFDRS1kcUNnY09wY1lNdTRITWhfa3FKNVk0SVFMSzREakFIdEhULWtmNVdjcC1LY3NJMzUtNUJKZUJ4MllySUlMTXltTFdtSXZBazBwa2E0b3ZUeXNRNElLc28xdjJTbm03MzNsMTVWcHZzVVlyeFpBNm9wcVFqRGEyTlV1SVBrYjl3OTdTdlkxVVJKaHZFUmNJb29LVnZiX1NHTWJUclhHckpPdVpUSWZLNmJFZThfMV9OS2Jya3FkcEt6SVQtWVhueC1UM3FERzJrcTRqSHpaaDZndXZld2N6MnF1QW1BWnBSZ0Vxd1gyN0JFNktGbHFoQXF5YmdweXh1ekFUQ1JIa3pqYXNuakRZcmoxVG5qeVVqQVJUd1NjdXpCclRBLUZjb0RvVy1PWTl3?oc=5)
   - 來源：報新聞 Mega News
@@ -805,10 +671,6 @@
   - 來源：報新聞 Mega News
   - 日期：2026-12-08T02:11:17+00:00
   - 命中關鍵字：ABV 地中海餐酒館
-- [東南亞旅遊新趨勢！不再只比價格，住宿與美食成行程亮點，跟團也能玩出質感 - UDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mM3FaOWRTWnVGRHNiN1l0ak1JX25iX1VEZDBoZzhvYnBQOHd5OU10X0VCN1l0eWw5eHc0ejByZmphMlRxa2xhb1VpdHVISDRvMXJ1WDVnckZ6ODVGU2pn?oc=5)
-  - 來源：UDN
-  - 日期：2026-12-08T02:00:29+00:00
-  - 命中關鍵字：美食趨勢
 - [2026條通祭怎麼玩？盧廣仲、陳珊妮開唱！首屆條通聖誕城、50間酒吧餐廳、免費導覽一次看｜熱門話題 - 網路溫度計 DailyView](https://news.google.com/rss/articles/CBMiU0FVX3lxTE04V3NsQzNWUzdGb0ZBYktwZWY1aEZmZUZCVWpoLTZGNzFEelFRc1M5VktnazhYM3l5eFd5dmxFWFpVc1Atd3hBZ0ZrVURvbzFRdFM0?oc=5)
   - 來源：網路溫度計 DailyView
   - 日期：2026-12-08T01:00:00+00:00
@@ -817,10 +679,10 @@
   - 來源：基隆市衛生局
   - 日期：2026-12-07T20:16:38+00:00
   - 命中關鍵字：餐飲趨勢
-- [科隆：藝術、文化與狂歡之都 - DW.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFFxcGYyMlZVc0RQM0pEZW0yMG8xc2Nzd1BCczBNZnZtZWFaRlAwOVY2NnhXaGpPWUpHS1Vrb0ROMkRrNGxEMEh0T0ZrcVlGSUZJRXBBSWpGMTBJMUJab0pwem9jZS1rMFgwcUI2cTRVVmF4OXkxU2ZSRlY4SllwM05VRFlIZHNVMVBiTER5eEVwMktzVDhCcHFReUJISHhVME9wNEVqRkxYbXRFQTNBZUFPaFdxVFZsNmFLTFhialBPMnV6c1dLTktCcVBIOHhtcDNj?oc=5)
-  - 來源：DW.com
-  - 日期：2026-12-07T18:16:24+00:00
-  - 命中關鍵字：啤酒餐廳
+- [臺虎秋日限定啤酒全家獨賣！還可爽睡礁溪老爺豪華露營車 - 三立新聞](https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xNXdZWG53d0FHZllFVUd4U0RzbjluSXBwbkxOVzFvWVlmbC1ETDVSR3c4YUdOSkFxUVZQbHByQ09ZLTZaVk930gFLQVVfeXFMUEszQWRXU0tUWG51cHg4YzJMN0psZ3U5bDhFUG53cFRyM3RYUWY1dHdyZDA1dElidFdlcTh1ZzNrVFoxTlJzNXQyenNR?oc=5)
+  - 來源：三立新聞
+  - 日期：2026-12-07T17:30:37+00:00
+  - 命中關鍵字：啤酒節
 - [高雄跨年高空派對登場！英迪格頂樓變身「金曲大包廂」龍蝦、生蠔、紅白酒奢華迎新年| 徐炳文 | 地方新聞 - 風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nTVJkN3lwUkF3cnUwODAwaWRtV0xsd0xCdFdVbk1ZOFBVcURkWGhmME5PVXlBbzlWSU43cGU1cG9OQUNKbkRDbUNONk85Zw?oc=5)
   - 來源：風傳媒
   - 日期：2026-12-07T12:31:00+00:00
@@ -849,17 +711,17 @@
   - 來源：自由財經
   - 日期：2026-12-07T08:04:10+00:00
   - 命中關鍵字：會員經濟
-- [搭車、叫外送也能累積航空哩程？Uber布局跨界會員經濟 - 自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vdUF2VldpeXYycm55MWx3LWpKaHZ0dUhqQjA3dV9jcVVVbkhZYjRsOGNfU1F5N09ENmhXRWdVZFI0MjBnREw5b1FVcGctX1BzSl9weHJkVkU?oc=5)
-  - 來源：自由時報
-  - 日期：2026-12-07T08:04:10+00:00
-  - 命中關鍵字：餐飲會員
 - [日本B型企業COEDO靠廢棄地瓜 創造20年營收10倍成長、打進全球30國 - 倡議家](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YejE3cnVTdmhwNFQ0a1dnR0JWU2RsYmFraVJsdFlFMktTT3Uyb2xPcGRweGVBY2plMHUxSWM1cVJEN2F5OGFkX1dwX0xwdlpRMEtYTVRMQ3dBdFVlblgw0gFkQVVfeXFMTkJUWGM5RV9oaFp0YjdraXQzZHVDLVg5SWZVTXhrQWNEeVh3MGJDRFVubnoyemFYSFg2UldybHpzU3VYVDkya1A2TG5CY18wT1haSDZwckx0TTI4YVFtenhYY2tDNg?oc=5)
   - 來源：倡議家
   - 日期：2026-12-07T07:57:02+00:00
   - 命中關鍵字：精釀啤酒
+- [在Buffet品飲冠軍調酒！URBAN PARADISE聯手Bar Mood推5款「紐約主題調飲」 - Harper's BAZAAR](https://news.google.com/rss/articles/CBMijAFBVV95cUxQQmF2ZU9faW1FdGd2WWluRFhEdXE2Y1QzcWV1UERJZHZUS0pkQ3Zuc0UwdDFuUU1rUko0Y3lwOW9DWkt3bWt6bzZycUh0YjV4ZkdrSm0tVURGR3R1bnFzVTFoSmc2dm1VLVY4WjVqLUlaU3Rua05kSl9wU2lnWVNpS0gyZmNqZi1rLWdsYQ?oc=5)
+  - 來源：Harper's BAZAAR
+  - 日期：2026-12-07T06:58:30+00:00
+  - 命中關鍵字：酒吧活動
 - [餐飲業搶才！四大集團明年徵逾3,000人 研發主廚月薪上看20萬元 - Yahoo新聞](https://news.google.com/rss/articles/CBMi_wJBVV95cUxPdkZqS0pYQkxFRzBKWUVCZ2dfRkljUGJfVkZIZy0yb09GdVRHUGhqWmptN2J3aUl5UlgzcElfVEYwX3BiU0VjaXctYWs2UG5lY0FmR2xCWGJab3hkb2pZRDdiM251UUxZVFNHVmJ5Tk4ySWM5cURtdG81cURld2NPTnVyWkVxOXBpTko0SjNFc19wdFlvYnhYVFRLbkRMeUVJNVRPZ2ZyT3p1N0VPaWF0SUJkbldxQWZTVEJQQkZENWZfcC0zd0FWV0RhVkhkUWhta05henZfUVpPVDhEelliNWZuZXVKY3pMbWVFb0lRdGh3eG9nNVJjbHlCU0xxeVQ1WEhxNVdMYkdXckJTX0dSa1BzbG04cEM4eEp2S2Q1Z09PZUFGUVNieDRjYTdJdkNqMk5scVBobEpGTllsVGFZVzFGMDZJSGstdU4yS05lZ0NreThSclpaVUFUZnpNV0dNcTAzdks1elh0a1Zna2k5aWhVdTdld2NBelpENC1hdw?oc=5)
   - 來源：Yahoo新聞
-  - 日期：2026-12-07T05:25:06+00:00
+  - 日期：2026-12-07T05:24:11+00:00
   - 命中關鍵字：台灣餐飲市場
 - [台灣餐廳「主廚社群帳號」怎麼影響你的訂位決定？從限定菜色到幕後日常的流量轉換邏輯 - 墨新聞-MORE News](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PQW00b2tXbEpmdC1iYmI3Unc2REgtNzB2b1VJNFVZWWhCZEdDenMwOGJ5SXEyVWFmc3p3VDhKNDdOUQ?oc=5)
   - 來源：墨新聞-MORE News
@@ -877,29 +739,48 @@
   - 來源：CMoney
   - 日期：2026-12-07T00:56:55+00:00
   - 命中關鍵字：觀光餐飲
-- [料理功夫／南瓜四季好滋味 3道簡易南瓜料理 - 世界新聞網](https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMnprSmwycXJkU2dYRXdhMU84QzVxRjhEVWQ2bkEyZE1JQ29xQ1B4OHMyVUFLUzBPcFE5ZFhwaU5leW1rWkh4T0VpSFFfYkZuOC1KMkk3bnRFbHdHb0lFdFpn0gFnQVVfeXFMUEVEMnhNUTF2QnZIOUFtOTBtOUpqVGFzS1g0MjZENm1zRnd3c0prVlRiRFFDczBLYVlHT0NnY1VBMk5lQTk1Z3BaSnlNNWUwUVVYcndubXF1NjZFblA3ekcxR3hYM1N2NA?oc=5)
-  - 來源：世界新聞網
-  - 日期：2026-12-06T06:11:00+00:00
-  - 命中關鍵字：世界料理
 - [商場泊車優惠2025｜38大商場免費泊車攻略！港九新界消費/睇戲/會員泊車優惠一文睇晒(持續更新) - 新假期](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZElLM2hjemRtcnpPOHpveFBSc0ZJdzd4RldFTWRWbkRmZUM1R29GZ2FITWV0N0Y3UXJEVXU0aXZOZGpBVk0xRVU3WS0tTDJ1Rm53cmVneXBzR29fMnQ1ZzE5TEtKNHFuQmZNa2NDT2ZvSjNRclVyaEI2eVdNNEQ2bFpDZnQ0QVFUdEx1RXRCZUwydEdVcG00OGtQc1NObklNZUdyV0E2NnhoNktTaFVFZFlTa1NtUjJjaDRWSmxWNmR3eWotV3hVZlo1dDhwbF92T0VZNnpGVnFjMDFhMWRCM0JTLWRxMnRWeDhCYkhYYlBjdmpkSWtldHpIbk4?oc=5)
   - 來源：新假期
   - 日期：2026-12-05T22:00:00+00:00
   - 命中關鍵字：餐飲會員
-- [條通祭活動12日起跑蔣萬安：盼體驗台北夜間魅力| 地方 - 中央社 CNA](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TUXpFQk4wNXI5RHdBUDlOZEgxZFpxY0h5UVVUNUVvaFVKVnVzZjJRckU4RGhEdkF2VHcwY0RLY0xkcmo1WE05VHBtLTRJbU0xdEhBeFpVNHNJemNFazhV?oc=5)
-  - 來源：中央社 CNA
-  - 日期：2026-12-05T06:27:00+00:00
-  - 命中關鍵字：酒吧活動
-- [台北新酒吧「POLLEn.」12/11開幕！帕馬森起司入酒、貓王三明治變奶昔，台灣佛跳牆也上桌 - ELLE](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWMHdTSmNGU0lidGoyRHlnclo0WFpnTjBtbzVLX2FNM20xMjNaUGU0NDZIV0pWTU9RMlNqZmRjMDBuODJEOTR0NkZOdktwSms2ZzFIM092WVp5TzRUUG5jbG5YWmNmZjZp?oc=5)
-  - 來源：ELLE
-  - 日期：2026-12-05T02:57:22+00:00
-  - 命中關鍵字：酒吧新開幕
-- [討論牆 | 東南亞旅遊新趨勢！不再只比價格，住宿與美食成行程亮點，跟團也能玩出質感 - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxQjAyWU1ZekNyWDd4alVVTnh0U1I4bXQ5V2lFRnQxeG8xWGpzcklJRzhYa0lnY1pfZ2h0c0hSWWhYLVJDOFhyQ2ViSGxvcWpLTFNqbWgxRi0tUGZjVHZIV3hlSks?oc=5)
-  - 來源：LINE TODAY
-  - 日期：2026-12-04T18:16:28+00:00
-  - 命中關鍵字：美食趨勢
 
 ### 第二層：AI 智能篩選
+- 線上訂房網公布 2027 年旅遊趨勢：台灣人「跟著感覺走」 - PeoPo 公民新聞
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：市場情報
+  - 理由：命中 餐飲趨勢，可作為「市場情報」的輔助觀察。
+- 伴手禮是城市的名片！臺中十大伴手禮票選12/12-12/13市府廣場熱鬧登場 - 勢傳媒
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
+- 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：精釀啤酒
+  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
+- 【冬遊卑詩】維多利亞全新體驗：圓頂小屋晚餐及海上漂浮桑拿 - singtao.ca
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：競品異動
+  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
+- 常不輕蔬食奪食創獎雙獎 再獲亞洲純素獎肯定 - 蕃新聞
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：行銷靈感
+  - 理由：命中 餐廳社群行銷，但目前訊號較弱，可低優先追蹤。
+- PDD Holdings Inc(PDD)股票12月11日盤中上漲5.02%：真相來了 - TradingKey
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：會員經濟
+  - 理由：命中 顧客忠誠計畫，可作為「會員經濟」的輔助觀察。
 - 蔬食年菜預購 里仁如意四品年菜組1,888元 陽明春天朝陽迎春早鳥價 - 品傳媒
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 世界料理，但目前訊號較弱，可低優先追蹤。
+- 《請世界吃桌》三大總舖師聯手辦桌 樂天2027年菜預購開跑 - 中華新聞雲／中華日報
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：世界料理趨勢
@@ -939,6 +820,11 @@
   - 評分：2 / 5
   - 分類：市場情報
   - 理由：命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。
+- 凱捷發布2027趨勢報告 企業AI邁向自主多Agent協作 - 品傳媒
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：世界料理趨勢
+  - 理由：命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。
 - 使用「NANNY」代碼可享 8 折：Nicky Hilton 讓龍蝦成為本週最熱門食物 品牌正藉此獲利 - Business Insider Taiwan
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -954,16 +840,6 @@
   - 評分：3 / 5
   - 分類：會員經濟
   - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
-- 沒被推薦慘了？Muse AI改變消費習慣　專家：Google評論仍有優勢 - NOWnews今日新聞
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：行銷靈感
-  - 理由：命中 餐廳社群行銷，但目前訊號較弱，可低優先追蹤。
-- 饗賓從餐飲邁向世界級精品餐飲集團 2027年再拓逾20家分店 - 經濟日報
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
 - 2026德國聖誕市集12/11台北圓山花博登場！84攤必吃熱紅酒、德國豬腳，時間地點一次看 - ELLE
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -974,6 +850,11 @@
   - 評分：3 / 5
   - 分類：行銷靈感
   - 理由：命中 餐飲行銷，可作為「行銷靈感」的輔助觀察。
+- 台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：競品異動
+  - 理由：命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。
 - 餐飲資本市場年終壓軸！饗賓挾百億營收實力業績發表會座無虛席- 產業 - 工商時報
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -1019,11 +900,6 @@
   - 評分：2 / 5
   - 分類：行銷靈感
   - 理由：命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。
-- 光影餐桌打造沉浸式五感體驗 eoi攜手台灣新媒體藝術家吳哲宇開啟藝術餐飲新篇章 - 勢傳媒
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。
 - 台北福華2027外帶年菜演集結古早台味、江浙功夫菜、粵式海味與異國料理 - CARTURE 車勢文化
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -1039,11 +915,6 @@
   - 評分：4 / 5
   - 分類：行銷靈感
   - 理由：命中 餐飲行銷，且與「行銷靈感」高度相關，值得優先閱讀。
-- 〈王品尾牙〉餐飲業被台股走跌波及？王品：明年先加強開平價火鍋 - 鉅亨網
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
 - 迎合國旅小家庭趨勢 龍潭石門活魚餐廳推彈性份量與多元合菜 - 理財周刊
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -1054,16 +925,21 @@
   - 評分：4 / 5
   - 分類：世界料理趨勢
   - 理由：命中 異國料理，且與「世界料理趨勢」高度相關，值得優先閱讀。
-- 啤酒節上的傳統女裝 - DW.com
+- 廣島車站minamoa一日限定小酒館「Stand吳」 12月12日喝吳市6蔵地酒 - 蕃新聞
   - 是否值得閱讀：是
-  - 評分：4 / 5
+  - 評分：3 / 5
   - 分類：精釀啤酒
-  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
-- 「2026茄萣烏魚海鮮美食節」即將登場 銅板價烏魚殼限量開賣 - 行銷人
+  - 理由：命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。
+- Google公布2026台灣年度熱搜排行榜！世界盃奪冠　Gemini升第2名 - NOWnews今日新聞
   - 是否值得閱讀：否
   - 評分：2 / 5
   - 分類：世界料理趨勢
   - 理由：命中 美食趨勢，但目前訊號較弱，可低優先追蹤。
+- 全台餐廳單店營收之冠「饗A Joy」年收逾8億元 饗賓拚2030年前進海外 - 財訊
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：市場情報
+  - 理由：命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。
 - 台中人做生意「玩很大」！八層樓歐式城堡、老洋房藥妝店全入鏡- 社會新聞 - PChome Online 新聞
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -1079,16 +955,11 @@
   - 評分：3 / 5
   - 分類：會員經濟
   - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
-- 誠品年輕世代會員 購書量大增 - 經濟日報
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：會員經濟
-  - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
-- 全球咖啡設備市場升溫 《臺灣》業者布局供應鏈新商機 - 經貿透視雙周刊
+- 航空雙雄熱戰哩程經濟 - 經濟日報
   - 是否值得閱讀：是
   - 評分：3 / 5
-  - 分類：市場情報
-  - 理由：命中 觀光餐飲，可作為「市場情報」的輔助觀察。
+  - 分類：會員經濟
+  - 理由：命中 會員經濟，可作為「會員經濟」的輔助觀察。
 - Uber、Uber Eats 攜手華航拚會員經濟，雙平台營運考驗待解 - TechNews 科技新報
   - 是否值得閱讀：是
   - 評分：4 / 5
@@ -1099,11 +970,6 @@
   - 評分：4 / 5
   - 分類：會員經濟
   - 理由：命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。
-- 夏天就要喝啤酒！這裡有500款　必搶中職30週年紀念酒 - 三立新聞
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：精釀啤酒
-  - 理由：命中 精釀啤酒，且與「精釀啤酒」高度相關，值得優先閱讀。
 - 台北酒吧｜以音樂為靈魂的全新酒吧 Listening Bar「BSIDE」開幕 - XINMEDIA欣傳媒
   - 是否值得閱讀：是
   - 評分：4 / 5
@@ -1114,26 +980,21 @@
   - 評分：3 / 5
   - 分類：品牌監控
   - 理由：命中 ABV 地中海餐酒館，可作為「品牌監控」的輔助觀察。
-- 大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 - 中華新聞雲／中華日報
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
 - 台中購物節推出主題影片 消費登錄抽好宅與現金 - LIFE 生活網
   - 是否值得閱讀：是
   - 評分：3 / 5
   - 分類：品牌監控
   - 理由：命中 ABV 地中海餐酒館，可作為「品牌監控」的輔助觀察。
+- JCB在第37屆「Magical Christmas 2027」活動中，以日常支付為起點強化客戶忠誠度飯豐麻里惠登台演講，「今年的漢字」定為「深」 - ペイメントナビ
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：會員經濟
+  - 理由：命中 顧客忠誠計畫，且與「會員經濟」高度相關，值得優先閱讀。
 - TikTok台灣2026趨勢榜》從王子麵漢堡到懷舊消費 短影音瘋什麼？ - 財訊
   - 是否值得閱讀：是
   - 評分：3 / 5
   - 分類：世界料理趨勢
   - 理由：命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。
-- 饗賓下月轉上市；明年拓20家店、後年前進海外- 新聞 - MoneyDJ
-  - 是否值得閱讀：否
-  - 評分：2 / 5
-  - 分類：市場情報
-  - 理由：命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。
 - 在地頭家有多拚？臺中購物節「台中人都是玩大的」影片揭創意 消費再抽好宅 - 臺中市政府全球資訊網
   - 是否值得閱讀：是
   - 評分：3 / 5
@@ -1144,7 +1005,17 @@
   - 評分：4 / 5
   - 分類：競品異動
   - 理由：命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。
-- 歲末歡聚餐酒名單來了！馬爹利飛凡饗宴《傳奇篇章・藍帶巡禮》華麗登場！攜手全台多間餐廳和酒吧打造期間限定餐酒活動 - 500輯
+- 澳洲伍爾沃斯超市疑再遭網攻 緊急關閉線上購物與會員服務 | 路透社 - LINE TODAY
+  - 是否值得閱讀：是
+  - 評分：4 / 5
+  - 分類：會員經濟
+  - 理由：命中 顧客忠誠計畫，且與「會員經濟」高度相關，值得優先閱讀。
+- 澳洲伍爾沃斯超市　疑再遭網攻急關線上服務 - 經濟日報
+  - 是否值得閱讀：是
+  - 評分：3 / 5
+  - 分類：會員經濟
+  - 理由：命中 顧客忠誠計畫，可作為「會員經濟」的輔助觀察。
+- 歲末歡聚餐酒名單來了！馬爹利飛凡饗宴《傳奇篇章・藍帶巡禮》華麗登場！攜手全台多間餐廳和酒吧打造期間限定餐酒活動 - UDN
   - 是否值得閱讀：是
   - 評分：4 / 5
   - 分類：行銷靈感
@@ -1159,11 +1030,6 @@
   - 評分：3 / 5
   - 分類：品牌監控
   - 理由：命中 ABV 地中海餐酒館，可作為「品牌監控」的輔助觀察。
-- 東南亞旅遊新趨勢！不再只比價格，住宿與美食成行程亮點，跟團也能玩出質感 - UDN
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。
 - 2026條通祭怎麼玩？盧廣仲、陳珊妮開唱！首屆條通聖誕城、50間酒吧餐廳、免費導覽一次看｜熱門話題 - 網路溫度計 DailyView
   - 是否值得閱讀：否
   - 評分：2 / 5
@@ -1174,11 +1040,11 @@
   - 評分：2 / 5
   - 分類：市場情報
   - 理由：命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。
-- 科隆：藝術、文化與狂歡之都 - DW.com
+- 臺虎秋日限定啤酒全家獨賣！還可爽睡礁溪老爺豪華露營車 - 三立新聞
   - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：競品異動
-  - 理由：命中 啤酒餐廳，可作為「競品異動」的輔助觀察。
+  - 評分：4 / 5
+  - 分類：精釀啤酒
+  - 理由：命中 啤酒節，且與「精釀啤酒」高度相關，值得優先閱讀。
 - 高雄跨年高空派對登場！英迪格頂樓變身「金曲大包廂」龍蝦、生蠔、紅白酒奢華迎新年| 徐炳文 | 地方新聞 - 風傳媒
   - 是否值得閱讀：否
   - 評分：2 / 5
@@ -1214,16 +1080,16 @@
   - 評分：4 / 5
   - 分類：會員經濟
   - 理由：命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。
-- 搭車、叫外送也能累積航空哩程？Uber布局跨界會員經濟 - 自由時報
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：會員經濟
-  - 理由：命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。
 - 日本B型企業COEDO靠廢棄地瓜 創造20年營收10倍成長、打進全球30國 - 倡議家
   - 是否值得閱讀：是
   - 評分：3 / 5
   - 分類：精釀啤酒
   - 理由：命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。
+- 在Buffet品飲冠軍調酒！URBAN PARADISE聯手Bar Mood推5款「紐約主題調飲」 - Harper's BAZAAR
+  - 是否值得閱讀：否
+  - 評分：2 / 5
+  - 分類：行銷靈感
+  - 理由：命中 酒吧活動，但目前訊號較弱，可低優先追蹤。
 - 餐飲業搶才！四大集團明年徵逾3,000人 研發主廚月薪上看20萬元 - Yahoo新聞
   - 是否值得閱讀：否
   - 評分：2 / 5
@@ -1249,31 +1115,11 @@
   - 評分：3 / 5
   - 分類：市場情報
   - 理由：命中 觀光餐飲，可作為「市場情報」的輔助觀察。
-- 料理功夫／南瓜四季好滋味 3道簡易南瓜料理 - 世界新聞網
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 世界料理，可作為「世界料理趨勢」的輔助觀察。
 - 商場泊車優惠2025｜38大商場免費泊車攻略！港九新界消費/睇戲/會員泊車優惠一文睇晒(持續更新) - 新假期
   - 是否值得閱讀：是
   - 評分：4 / 5
   - 分類：會員經濟
   - 理由：命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。
-- 條通祭活動12日起跑蔣萬安：盼體驗台北夜間魅力| 地方 - 中央社 CNA
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：行銷靈感
-  - 理由：命中 酒吧活動，可作為「行銷靈感」的輔助觀察。
-- 台北新酒吧「POLLEn.」12/11開幕！帕馬森起司入酒、貓王三明治變奶昔，台灣佛跳牆也上桌 - ELLE
-  - 是否值得閱讀：是
-  - 評分：4 / 5
-  - 分類：競品異動
-  - 理由：命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。
-- 討論牆 | 東南亞旅遊新趨勢！不再只比價格，住宿與美食成行程亮點，跟團也能玩出質感 - LINE TODAY
-  - 是否值得閱讀：是
-  - 評分：3 / 5
-  - 分類：世界料理趨勢
-  - 理由：命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。
 
 ### 第三層：戰情報告
 #### 1. 英國精釀啤酒漏標過敏原 多款無酒精飲品遭急召回 - 商傳媒
@@ -1286,20 +1132,20 @@
 - 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。
 - 原文：https://news.google.com/rss/articles/CBMi5gJBVV95cUxOSWhjV2Jqd2dYV1EzRy1qT1RPTjY4dnFWUFd4X29PTkNncmUzYkVLN3dZQ3V4aHZFaU1LVTFDRS1kcUNnY09wY1lNdTRITWhfa3FKNVk0SVFMSzREakFIdEhULWtmNVdjcC1LY3NJMzUtNUJKZUJ4MllySUlMTXltTFdtSXZBazBwa2E0b3ZUeXNRNElLc28xdjJTbm03MzNsMTVWcHZzVVlyeFpBNm9wcVFqRGEyTlV1SVBrYjl3OTdTdlkxVVJKaHZFUmNJb29LVnZiX1NHTWJUclhHckpPdVpUSWZLNmJFZThfMV9OS2Jya3FkcEt6SVQtWVhueC1UM3FERzJrcTRqSHpaaDZndXZld2N6MnF1QW1BWnBSZ0Vxd1gyN0JFNktGbHFoQXF5YmdweXh1ekFUQ1JIa3pqYXNuakRZcmoxVG5qeVVqQVJUd1NjdXpCclRBLUZjb0RvVy1PWTl3?oc=5
 
-#### 3. 沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網
+#### 3. 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
+- 摘要：這則新聞聚焦於「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」，可放在 精釀啤酒 脈絡下觀察。在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你&nbsp;&nbsp;Taiwan News
+- 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。
+- 原文：https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWERTWC03TGFucDBvRlpsVF84UUpZaURET0lyRTBKNFN0SG9kZWlsX2pOS3hJeHNwNHhjOTQ1eWlxUVdDSmN2SVdQclBkd2laVjJ0WE5xUFA?oc=5
+
+#### 4. 台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR
+- 摘要：這則新聞聚焦於「台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR」，可放在 競品異動 脈絡下觀察。台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗&nbsp;&nbsp;Harper's BAZAAR
+- 對 ABV 的可能影響：可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。
+- 原文：https://news.google.com/rss/articles/CBMifkFVX3lxTE1NWW8ydFRKeS1MS1BVNE14d29TZnFNRzU1aGtZV0U5eDlKQklxWmowb3B4NFJaSm5uVFdWMWRHUzdwVEdkZ2k0OUJhcG5najFHdDhjMjhFamxFMEM5MjhfTFBYb25tSHZOWm5GNy1Lb2xGY2NCVmpQWUE3ajluZw?oc=5
+
+#### 5. 沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網
 - 摘要：這則新聞聚焦於「沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網」，可放在 行銷靈感 脈絡下觀察。沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味&nbsp;&nbsp;LIFE 生活網
 - 對 ABV 的可能影響：可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐廳社群行銷」切入。
 - 原文：https://news.google.com/rss/articles/CBMijwNBVV95cUxQZmpBdWF4eW5xc0F2d2pxZ2VZeThaTEdfVFpDNkY4dkJQVHl1eTVTcmlobm9zaTZTaTBJcHBvZHY0enF2ZFFRUTh1Q3kzTVNlQWROaUxDaHZqejVHQWNCbC1VUVdFU20xSDNSODJuR2Jkc2pBMmMxd3VqM0JPeFZtYlRxZ0lETjR3NFFHTzFkMGhOYTBGanNyTWxyaVZVREFwaWFxWWdibG9GREFRQ1R1RU9VaElLbHFCbDdfd0dPRm9reWFRcnZvWGFDLVNVWXlINjZ2XzlJenVOb3pJVk54dnFoNG5ZWFY5eC02RlExMUg3aXluRVJJWEVCSlNYZmM1NEwxdEM0WHZaYVBWMlE5VnBIMG9yXzR3UGFid2RmTnRrdzMtTUdMTjlyRnBrTG5xalBuSFFRMEpwUEtuU2xVM3pHcGwzY2J5Mk0tdTJrN0JwUU1mQW8yUUFCNDVoS0VwYS1RQS1xQnpCNFk4RDkySkdJdTl0TDAwVVF0NHVTb2IzNS1BOWZ4ZUVUal80OHc?oc=5
-
-#### 4. 【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣 - GQ Taiwan
-- 摘要：這則新聞聚焦於「【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣 - GQ Taiwan」，可放在 競品異動 脈絡下觀察。【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣&nbsp;&nbsp;GQ Taiwan
-- 對 ABV 的可能影響：可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。
-- 原文：https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByYjVRZnR3VFNsd3lXa2JoNGNwVVpmbkZ2WXZsSGJEc2xVRlp6bXJwaEwxQzZINzdmbGt1dmFLVnpKMExscHdLd0N3dS1oQ0tSbVlVY1dPcklrcUhQQzRjMVJTVi1yalk?oc=5
-
-#### 5. 又貴又任性 慕尼黑啤酒節限價令泡湯 - DW.com
-- 摘要：這則新聞聚焦於「又貴又任性 慕尼黑啤酒節限價令泡湯 - DW.com」，可放在 精釀啤酒 脈絡下觀察。又貴又任性 慕尼黑啤酒節限價令泡湯&nbsp;&nbsp;DW.com
-- 對 ABV 的可能影響：可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。
-- 原文：https://news.google.com/rss/articles/CBMikAJBVV95cUxPcm1FMjdGMldOQTFDUGxUZVZnckVBSHAyN2UxY3d4dy1lY2RNZXRCR043eTFqSlBUVW9vTDlMSjNTdUk2MFdBWUJsSWRaeXhxNjhhaF9kdDdlZ2RvWGJlWHlQTkx4c05wUkxfRmx0V21WQW9PZnJyYWxqaTFkNXNRWmI3U25yODFfQkVzOGlnNDRTQzJXb2hVcHY3Uk5VT3dLQmw3QkFqcUNPb19CRE9uTXNQY2pEYS1VQTFSVzd5R0VSVndIV1I2bmpxSGZ5MWQ4RzVkaFc0ckJYYnJkZ3BIOTJsZDJkaWMxX0lJS29uc1l5dFF4bmxUYTFJZ0F0a1ZTVVAwdFBvNEtGVnZKWUotYw?oc=5
 
 ### 第四層：社群內容靈感池
 #### 英國精釀啤酒漏標過敏原 多款無酒精飲品遭急召回 - 商傳媒
@@ -1314,51 +1160,51 @@
 - LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
 - SEO 文章題目：精釀啤酒趨勢怎麼看？從「大阪舞洲The Day Osaka木屋推「岡持外送」 12月10日起送精釀啤酒到房 - 報新聞 Mega News」看餐酒館內容與選品機會
 
+#### 在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News
+- FB/IG 貼文角度：用「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 精釀啤酒？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
+- SEO 文章題目：精釀啤酒趨勢怎麼看？從「在音樂節喝啤酒、共枕同眠？ 小心蚊子找上你 - Taiwan News」看餐酒館內容與選品機會
+
+#### 台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR
+- FB/IG 貼文角度：用「台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
+- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 競品異動？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
+- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「競品異動」相關的餐酒體驗或活動。
+- SEO 文章題目：競品異動趨勢怎麼看？從「台北最新聆聽酒吧「BSIDE」開幕！400首策展歌單、特調酒單呼應歌曲塑造獨特聆聽體驗 - Harper's BAZAAR」看餐酒館內容與選品機會
+
 #### 沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網
 - FB/IG 貼文角度：用「沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
 - Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 行銷靈感？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
 - LINE 推播角度：以會員專屬提醒切入：本週精選一個與「行銷靈感」相關的餐酒體驗或活動。
 - SEO 文章題目：行銷靈感趨勢怎麼看？從「沙鹿素食餐廳從零開始做品牌 南洋、酸辣與胡麻入菜 打開全素料理更多風味 - LIFE 生活網」看餐酒館內容與選品機會
 
-#### 【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣 - GQ Taiwan
-- FB/IG 貼文角度：用「【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣 - GQ Taiwan」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 競品異動？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「競品異動」相關的餐酒體驗或活動。
-- SEO 文章題目：競品異動趨勢怎麼看？從「【GQ Bar】台北全新 Listening Bar「BSIDE」開幕！翻開黑膠 B 面私藏好歌，找回聽歌樂趣 - GQ Taiwan」看餐酒館內容與選品機會
-
-#### 又貴又任性 慕尼黑啤酒節限價令泡湯 - DW.com
-- FB/IG 貼文角度：用「又貴又任性 慕尼黑啤酒節限價令泡湯 - DW.com」包裝成一則趨勢觀察，邀請粉絲留言分享自己的餐酒經驗。
-- Reels/Shorts 腳本方向：開場 3 秒提出問題：最近大家都在聊什麼 精釀啤酒？接著用 3 個畫面帶出 ABV 的菜色、酒款與情境。
-- LINE 推播角度：以會員專屬提醒切入：本週精選一個與「精釀啤酒」相關的餐酒體驗或活動。
-- SEO 文章題目：精釀啤酒趨勢怎麼看？從「又貴又任性 慕尼黑啤酒節限價令泡湯 - DW.com」看餐酒館內容與選品機會
-
 ### 第五層：企業級輿情/趨勢分析
 #### 各分類新聞數量
+- 市場情報：11
 - 世界料理趨勢：14
+- 精釀啤酒：11
+- 競品異動：8
 - 行銷靈感：14
-- 競品異動：9
-- 市場情報：14
-- 精釀啤酒：10
-- 會員經濟：10
+- 會員經濟：13
 - 品牌監控：5
 - 高分新聞數量：22
 
 #### 熱門詞
-- 新聞：7
-- Uber：7
+- Bar：6
+- 新聞：6
+- Uber：6
+- 餐飲趨勢：5
+- 啤酒節：5
 - 世界料理：5
 - 酒吧活動：5
-- 觀光餐飲：5
 - 精釀啤酒：5
 - 餐飲行銷：5
 - 會員經濟：5
-- 台灣餐飲市場：5
-- 異國料理：5
 
 #### 趨勢判斷
-今日以「世界料理趨勢」聲量最高，共 14 則；熱門詞集中在 新聞、Uber、世界料理，代表內容可圍繞消費場景、選品與活動溝通展開。
+今日以「世界料理趨勢」聲量最高，共 14 則；熱門詞集中在 Bar、新聞、Uber，代表內容可圍繞消費場景、選品與活動溝通展開。
 
 #### ABV 可行動建議
 - 本週安排一則「世界料理趨勢」主題貼文，連結 ABV 的實際菜色、酒款或門市活動。
-- 針對「新聞」製作短影音腳本，讓店內體驗變成可分享的內容資產。
+- 針對「Bar」製作短影音腳本，讓店內體驗變成可分享的內容資產。
 - 把高分新聞轉成 LINE 分眾推播素材，測試會員回訪與訂位反應。
