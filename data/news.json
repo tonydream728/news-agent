@@ -1,12 +1,483 @@
 {
   "today": [
     {
-      "id": "4435919e04c1735b",
+      "id": "30d2dd977e70a9f0",
       "period": "today",
-      "title": "大湖草莓文化季登場 農會推草莓果凍米香新品 - 報新聞 Mega News",
+      "title": "京都百年料亭控遭台灣客放鳥！凌晨3時傳訊取消 「濱登久」損失17萬日圓掀波 - 知新聞",
+      "source": "知新聞",
+      "published_at": "2026-12-21T06:28:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LcEJEM0RRZkZ5RzVYanZ1WEhuQzRHaS1XcDBGMXJVOVlFYU9xQl9tclRxUjNib3hSc3hnTEgxOHlYTzFuTjdNandKaGxxUjJFX2xTU2JLMjBrbXZjb1pDbVBpYmhRMlhFOWl1MUpwOA?oc=5",
+      "matched_keywords": [
+        "世界料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5LcEJEM0RRZkZ5RzVYanZ1WEhuQzRHaS1XcDBGMXJVOVlFYU9xQl9tclRxUjNib3hSc3hnTEgxOHlYTzFuTjdNandKaGxxUjJFX2xTU2JLMjBrbXZjb1pDbVBpYmhRMlhFOWl1MUpwOA?oc=5\" target=\"_blank\">京都百年料亭控遭台灣客放鳥！凌晨3時傳訊取消 「濱登久」損失17萬日圓掀波</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">知新聞</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「京都百年料亭控遭台灣客放鳥！凌晨3時傳訊取消 「濱登久」損失17萬日圓掀波 - 知新聞」，可放在 世界料理趨勢 脈絡下觀察。京都百年料亭控遭台灣客放鳥！凌晨3時傳訊取消 「濱登久」損失17萬日圓掀波&nbsp;&nbsp;知新聞",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
+      }
+    },
+    {
+      "id": "e9adac0d081fc584",
+      "period": "today",
+      "title": "雲豹推買1送8超狂優惠 高錦瑋率隊逆轉勝 - 鏡週刊Mirror Media",
+      "source": "鏡週刊Mirror Media",
+      "published_at": "2026-12-21T05:48:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nWHJDRDlVQ2ZaZGRMTXJwV0tmVWVSNWVLNkxNTE5tSFIyQlBKb3oxYkplNHMxSTJwOU5DTk1ocDEwVzZpVWRJa3dEUUM5QlVwSS1XMEZNMnBXTXhp?oc=5",
+      "matched_keywords": [
+        "啤酒節"
+      ],
+      "categories": [
+        "craft_beer"
+      ],
+      "category_labels": [
+        "精釀啤酒"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nWHJDRDlVQ2ZaZGRMTXJwV0tmVWVSNWVLNkxNTE5tSFIyQlBKb3oxYkplNHMxSTJwOU5DTk1ocDEwVzZpVWRJa3dEUUM5QlVwSS1XMEZNMnBXTXhp?oc=5\" target=\"_blank\">雲豹推買1送8超狂優惠 高錦瑋率隊逆轉勝</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 啤酒節，可作為「精釀啤酒」的輔助觀察。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「雲豹推買1送8超狂優惠 高錦瑋率隊逆轉勝 - 鏡週刊Mirror Media」，可放在 精釀啤酒 脈絡下觀察。雲豹推買1送8超狂優惠 高錦瑋率隊逆轉勝&nbsp;&nbsp;鏡週刊Mirror Media",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。"
+      }
+    },
+    {
+      "id": "e0adb0a0f4e61a98",
+      "period": "today",
+      "title": "炒蛋加1款美國經典調味料 美味「瞬間升級」 鹹香微辣同時滿足 - 世界新聞網",
+      "source": "世界新聞網",
+      "published_at": "2026-12-21T05:35:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yNmZTakpEWW9PeEhTMUtQSWVIMURFbzNhV2lkMjNHLUpTa19RZ1FxNHVfM0RiVmlKb2JvWUxQM0VkdUJ5dmZ1eDdVdWVtNjRwNTVIUDhTRWNVZEluODRCb09JalN2NkXSAWdBVV95cUxOcjZmU2pKRFlvT3hIUzFLUEllSDFERW8zYVdpZDIzRy1KU2tfUWdRcTR1XzNEYlZpSm9ib1lMUDNFZHVCeXZmdXg3VXVlbTY0cDU1SFA4U0VjVWRJbjg0Qm9PSWpTdjZF?oc=5",
+      "matched_keywords": [
+        "世界料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yNmZTakpEWW9PeEhTMUtQSWVIMURFbzNhV2lkMjNHLUpTa19RZ1FxNHVfM0RiVmlKb2JvWUxQM0VkdUJ5dmZ1eDdVdWVtNjRwNTVIUDhTRWNVZEluODRCb09JalN2NkXSAWdBVV95cUxOcjZmU2pKRFlvT3hIUzFLUEllSDFERW8zYVdpZDIzRy1KU2tfUWdRcTR1XzNEYlZpSm9ib1lMUDNFZHVCeXZmdXg3VXVlbTY0cDU1SFA4U0VjVWRJbjg0Qm9PSWpTdjZF?oc=5\" target=\"_blank\">炒蛋加1款美國經典調味料 美味「瞬間升級」 鹹香微辣同時滿足</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界新聞網</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「炒蛋加1款美國經典調味料 美味「瞬間升級」 鹹香微辣同時滿足 - 世界新聞網」，可放在 世界料理趨勢 脈絡下觀察。炒蛋加1款美國經典調味料 美味「瞬間升級」 鹹香微辣同時滿足&nbsp;&nbsp;世界新聞網",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
+      }
+    },
+    {
+      "id": "fd3ea5743d0688a5",
+      "period": "today",
+      "title": "美好市多拿回162億關稅退款！牛排衛生紙降價 會員卻喊要現金 - TVBS新聞",
+      "source": "TVBS新聞",
+      "published_at": "2026-12-21T05:33:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Vek9CRFRZOHVCRUpfamJkMWFZUm9sT1dfX3oydmJ6MU96RkV0N3dtWEdhNExMU0xHYjA4VThWM0xYWnQ4V016UjFfQ09HU0E?oc=5",
+      "matched_keywords": [
+        "會員經濟"
+      ],
+      "categories": [
+        "membership"
+      ],
+      "category_labels": [
+        "會員經濟"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Vek9CRFRZOHVCRUpfamJkMWFZUm9sT1dfX3oydmJ6MU96RkV0N3dtWEdhNExMU0xHYjA4VThWM0xYWnQ4V016UjFfQ09HU0E?oc=5\" target=\"_blank\">美好市多拿回162億關稅退款！牛排衛生紙降價 會員卻喊要現金</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS新聞</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。",
+        "classification": "會員經濟",
+        "summary_zh": "這則新聞聚焦於「美好市多拿回162億關稅退款！牛排衛生紙降價 會員卻喊要現金 - TVBS新聞」，可放在 會員經濟 脈絡下觀察。美好市多拿回162億關稅退款！牛排衛生紙降價 會員卻喊要現金&nbsp;&nbsp;TVBS新聞",
+        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
+      }
+    },
+    {
+      "id": "2139642c9b992854",
+      "period": "today",
+      "title": "祖母聖誕布丁放52年沒丟！英國五代同堂挑戰吃下肚　孫曝真實口感 | 國際 | CTWANT - CTWANT",
+      "source": "CTWANT",
+      "published_at": "2026-12-21T05:02:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rZDIwUU9JOTczanVLb3l5U2tVTkl2d0thMnNRbXpOQko0OXNmNG51NjlxRUNiVDNWazMteXhqMlNzekxjQnRsMGtWdkp0TFnSAVRBVV95cUxOZ2Y2OHZDM1VWNFZIbG9qQnZXVF9RSHlnekllQmZkVlFlVWJnY2RXQjZka3A5T04zUW9SS0NMa1h3cXBBS1Z0ZUsxYzByQmxHWnVvOUY?oc=5",
+      "matched_keywords": [
+        "啤酒節"
+      ],
+      "categories": [
+        "craft_beer"
+      ],
+      "category_labels": [
+        "精釀啤酒"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rZDIwUU9JOTczanVLb3l5U2tVTkl2d0thMnNRbXpOQko0OXNmNG51NjlxRUNiVDNWazMteXhqMlNzekxjQnRsMGtWdkp0TFnSAVRBVV95cUxOZ2Y2OHZDM1VWNFZIbG9qQnZXVF9RSHlnekllQmZkVlFlVWJnY2RXQjZka3A5T04zUW9SS0NMa1h3cXBBS1Z0ZUsxYzByQmxHWnVvOUY?oc=5\" target=\"_blank\">祖母聖誕布丁放52年沒丟！英國五代同堂挑戰吃下肚　孫曝真實口感 | 國際 | CTWANT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTWANT</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 啤酒節，可作為「精釀啤酒」的輔助觀察。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「祖母聖誕布丁放52年沒丟！英國五代同堂挑戰吃下肚　孫曝真實口感 | 國際 | CTWANT - CTWANT」，可放在 精釀啤酒 脈絡下觀察。祖母聖誕布丁放52年沒丟！英國五代同堂挑戰吃下肚 孫曝真實口感 | 國際 | CTWANT&nbsp;&nbsp;CTWANT",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。"
+      }
+    },
+    {
+      "id": "148446c0daf92e79",
+      "period": "today",
+      "title": "2026最後一杯去哪喝？！「台虎喝到趴 8」串聯北中南五間門市推出無限暢飲 - Taiwan News",
+      "source": "Taiwan News",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ySmRjUFBHcnVSX3pPaUpzaTVYRW82akNlc0xRR3Z1dW1xY0VCVnBTY3BHM3VBVWVRRS1BNks4WVgwNk5XSU9TRFl4RmNhQVYzT1ZWTDliSGI?oc=5",
+      "matched_keywords": [
+        "精釀啤酒"
+      ],
+      "categories": [
+        "craft_beer"
+      ],
+      "category_labels": [
+        "精釀啤酒"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ySmRjUFBHcnVSX3pPaUpzaTVYRW82akNlc0xRR3Z1dW1xY0VCVnBTY3BHM3VBVWVRRS1BNks4WVgwNk5XSU9TRFl4RmNhQVYzT1ZWTDliSGI?oc=5\" target=\"_blank\">2026最後一杯去哪喝？！「台虎喝到趴 8」串聯北中南五間門市推出無限暢飲</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Taiwan News</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「2026最後一杯去哪喝？！「台虎喝到趴 8」串聯北中南五間門市推出無限暢飲 - Taiwan News」，可放在 精釀啤酒 脈絡下觀察。2026最後一杯去哪喝？！「台虎喝到趴 8」串聯北中南五間門市推出無限暢飲&nbsp;&nbsp;Taiwan News",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
+      }
+    },
+    {
+      "id": "96c5449b5c159af7",
+      "period": "today",
+      "title": "跨年喝到趴！「臺虎喝到趴8」5門市無限暢飲899元起 - 壹蘋新聞網",
+      "source": "壹蘋新聞網",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGh1VGpxYkM4aHIxeHNpeGJ6alpXU0tNXy1sSGthYmZ3VW5KZXFuT0hyTXRKU3BlUDFEMEZvQWl1c19GZlRGMWIyMzFXTnBoZU9Da3RkNFVxZEppWUwtVDg4ZXNkT3FtNjZpVFlzbnZPUkVsbXNEZXRIbkN6UzlLOGxaRGw?oc=5",
+      "matched_keywords": [
+        "精釀啤酒"
+      ],
+      "categories": [
+        "craft_beer"
+      ],
+      "category_labels": [
+        "精釀啤酒"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQWGh1VGpxYkM4aHIxeHNpeGJ6alpXU0tNXy1sSGthYmZ3VW5KZXFuT0hyTXRKU3BlUDFEMEZvQWl1c19GZlRGMWIyMzFXTnBoZU9Da3RkNFVxZEppWUwtVDg4ZXNkT3FtNjZpVFlzbnZPUkVsbXNEZXRIbkN6UzlLOGxaRGw?oc=5\" target=\"_blank\">跨年喝到趴！「臺虎喝到趴8」5門市無限暢飲899元起</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">壹蘋新聞網</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「跨年喝到趴！「臺虎喝到趴8」5門市無限暢飲899元起 - 壹蘋新聞網」，可放在 精釀啤酒 脈絡下觀察。跨年喝到趴！「臺虎喝到趴8」5門市無限暢飲899元起&nbsp;&nbsp;壹蘋新聞網",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
+      }
+    },
+    {
+      "id": "8e741a4de076f28f",
+      "period": "today",
+      "title": "台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮 - 民生電子報",
+      "source": "民生電子報",
+      "published_at": "2026-12-21T04:29:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE41Y3ZBd0Q1S1I3OEgzNzVTZ3N1Z0VjX0M2NEY5S1FKQ3UxY1o5bDc4TUJsdmRfQjBKYlVyaXYteE03SVpl?oc=5",
+      "matched_keywords": [
+        "台灣餐飲市場"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE41Y3ZBd0Q1S1I3OEgzNzVTZ3N1Z0VjX0M2NEY5S1FKQ3UxY1o5bDc4TUJsdmRfQjBKYlVyaXYteE03SVpl?oc=5\" target=\"_blank\">台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">民生電子報</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮 - 民生電子報」，可放在 市場情報 脈絡下觀察。台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮&nbsp;&nbsp;民生電子報",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
+      }
+    },
+    {
+      "id": "e949c4c0fe0de3c0",
+      "period": "today",
+      "title": "身分超反差！正妹議員「大拍泳裝寫真」掀網論戰 真實原因曝 - 鏡週刊Mirror Media",
+      "source": "鏡週刊Mirror Media",
+      "published_at": "2026-12-21T04:05:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wcWwxSVJmQ2huanRVQU8tNC03dFZyMVZkYnIyZkhKNC1fdFZMZ3F3dkpGeGN6dTloOUZKcTVlbExacDdTdlpEaFh2R3J5UUNuZ0p1b0F1V1loMUNqTEp6bVkyZ3VmQQ?oc=5",
+      "matched_keywords": [
+        "酒吧活動"
+      ],
+      "categories": [
+        "marketing"
+      ],
+      "category_labels": [
+        "行銷靈感"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wcWwxSVJmQ2huanRVQU8tNC03dFZyMVZkYnIyZkhKNC1fdFZMZ3F3dkpGeGN6dTloOUZKcTVlbExacDdTdlpEaFh2R3J5UUNuZ0p1b0F1V1loMUNqTEp6bVkyZ3VmQQ?oc=5\" target=\"_blank\">身分超反差！正妹議員「大拍泳裝寫真」掀網論戰 真實原因曝</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 酒吧活動，但目前訊號較弱，可低優先追蹤。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「身分超反差！正妹議員「大拍泳裝寫真」掀網論戰 真實原因曝 - 鏡週刊Mirror Media」，可放在 行銷靈感 脈絡下觀察。身分超反差！正妹議員「大拍泳裝寫真」掀網論戰 真實原因曝&nbsp;&nbsp;鏡週刊Mirror Media",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「酒吧活動」切入。"
+      }
+    },
+    {
+      "id": "8089856cde77e29b",
+      "period": "today",
+      "title": "台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮 - 墨新聞-MORE News",
+      "source": "墨新聞-MORE News",
+      "published_at": "2026-12-21T04:00:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UUFpHSHh5bER6Y1hUeWpVeXpMOWdTaVc5MlQwdjJQSXc3dWlReG5KREtJMjVaNmxyVDZiV0pfZGxPQQ?oc=5",
+      "matched_keywords": [
+        "餐飲趨勢"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UUFpHSHh5bER6Y1hUeWpVeXpMOWdTaVc5MlQwdjJQSXc3dWlReG5KREtJMjVaNmxyVDZiV0pfZGxPQQ?oc=5\" target=\"_blank\">台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">墨新聞-MORE News</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮 - 墨新聞-MORE News」，可放在 市場情報 脈絡下觀察。台灣餐廳「海外食材直採」怎麼改變你的用餐選擇？從日本漁港到泰國農場的全球溯源新浪潮&nbsp;&nbsp;墨新聞-MORE News",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢」切入。"
+      }
+    },
+    {
+      "id": "aac165098e6c8775",
+      "period": "today",
+      "title": "少添加與GLP-1飲食成焦點 美媒盤點2027年八大食品趨勢 - 商傳媒 - SUN MEDIA",
+      "source": "商傳媒 - SUN MEDIA",
+      "published_at": "2026-12-21T03:35:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUUE0ZGtzYUNYU2xSeTNNMmxVMmtfMWt4cWJzT283RTBXdkdsNnNROXZzNFhvWjljZ3ZScXludjVaUU1Id1R5UjNNTW9WaFhiTzhTWDNGRnRqT1NZZjlhakFzeEtmbGxZR3ZYOFZ4YzRlOXpvam1oM0tqNm1KU3NpV3RSSll2b1pISUhlV2Q3WEtMXzlrU1ByUFpieE5CYXNQZXVhVUJ6Q0FVN3Q3MVdwNm53NlVXbTJDbTFsTElEVlE2a3hHdUtLb1ByQjBwSEJ5NUprWU9mcU5acHV1NTJMeWdaNktwdjc1ZldEamVyZ214MDVRN2Q5UjdxQ2pJNklqMDBEdklQOEVCNGxkU18tdWdSeXJNZUR5S0N6TjZPZ0hCV3RoRU1MQWtQeUk1dw?oc=5",
+      "matched_keywords": [
+        "餐飲趨勢"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxQUUE0ZGtzYUNYU2xSeTNNMmxVMmtfMWt4cWJzT283RTBXdkdsNnNROXZzNFhvWjljZ3ZScXludjVaUU1Id1R5UjNNTW9WaFhiTzhTWDNGRnRqT1NZZjlhakFzeEtmbGxZR3ZYOFZ4YzRlOXpvam1oM0tqNm1KU3NpV3RSSll2b1pISUhlV2Q3WEtMXzlrU1ByUFpieE5CYXNQZXVhVUJ6Q0FVN3Q3MVdwNm53NlVXbTJDbTFsTElEVlE2a3hHdUtLb1ByQjBwSEJ5NUprWU9mcU5acHV1NTJMeWdaNktwdjc1ZldEamVyZ214MDVRN2Q5UjdxQ2pJNklqMDBEdklQOEVCNGxkU18tdWdSeXJNZUR5S0N6TjZPZ0hCV3RoRU1MQWtQeUk1dw?oc=5\" target=\"_blank\">少添加與GLP-1飲食成焦點 美媒盤點2027年八大食品趨勢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">商傳媒 - SUN MEDIA</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 餐飲趨勢，可作為「市場情報」的輔助觀察。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「少添加與GLP-1飲食成焦點 美媒盤點2027年八大食品趨勢 - 商傳媒 - SUN MEDIA」，可放在 市場情報 脈絡下觀察。少添加與GLP-1飲食成焦點 美媒盤點2027年八大食品趨勢&nbsp;&nbsp;商傳媒 - SUN MEDIA",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢」切入。"
+      }
+    },
+    {
+      "id": "c34f9125186d6f36",
+      "period": "today",
+      "title": "北海道二世古比羅夫新拉麵店「しょうゆさん」12月開幕 濃厚醬油湯頭可加黑松露片 - 報新聞 Mega News",
       "source": "報新聞 Mega News",
-      "published_at": "2026-12-20T04:55:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOc2Z3UjczOHNDclNEVmF3d19jcFUxX2ZJd2o2N1NCN0plb2JjTFdWbkQtRkpBMlBfWWE3Z1JKY3daYVlWYjc2QmZjTGNfRjFTV1lmSFhMM2ZMZ3FYZHB3Z1JyVjM1VEk4MU5SWHFubzA0TXpEYm05bXM4WUlxTFlxVkRsb0NBRk5ORkRSbmJGYmNXWnctYWxSdGtsM3RRbHhvdXVHQkttUjFja0pKam0yNUk3WDZXMGE4RmFNRHg0dFNnTVdOY2dnakQwTEp6NDQ1Y3dxQTZ6V1d1X243ODNZWEF6NW9KU015aGZfeGQ3aWRmMmxWdVR4RVN0cDljV1NXOElYY1hvQUJ3VmY5czFMakdtNW9hMnpXMmxva2dqMjRQREYwRmgzM0JiUVQ3RmdVdllVdkYzZV9nWlI5ZVVFdkl6QjExLW4wSm9GUnRPZW1JLVRkNlpkbEt4UQ?oc=5",
+      "published_at": "2026-12-21T03:03:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPZ2N0OXZuZU12NUM2TlBwdWt1ZE1Ecmc1SlRwdm8zaHBPRF82SHhpZ1hodFB1MEJabm1xb2VmX3VyU3VUdnc1VENwUWxsdUtqOW1IbnlidkVpMGdNNC02VkhmdlNzSE5MV2lWa25hNTNvOXJJVDNOVG5DUW9wamJFZWlFalBYYkt4SVpJSlhhYXgxUnpkNjV1SDNrNm5YVTdCdGFfMl9HYW0yeEp5RG1TNnFac3V0N0h6T18zMTU2M3lwQ2NzczBTcHRBTHZRZDlSMXB3SnNKSXB6YWs5cFpKaHp3dURDemtEUUZva1NucFF6b3h3TDAxU0FXRkpyNW5LMTJrdTczZkYzam9CUV9TT3JONE9uajVDc3RkR19aSS1QZWV3a3pfcWtUb2VyeV9WSmhHcmRocy1TeGhZZFU4R3lVMmdXZG81U1lxOFJhb3RkVVpzTzdrRWs3VUlqS2NYV2lEMC16M0Z2QQ?oc=5",
+      "matched_keywords": [
+        "精釀啤酒"
+      ],
+      "categories": [
+        "craft_beer"
+      ],
+      "category_labels": [
+        "精釀啤酒"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gJBVV95cUxPZ2N0OXZuZU12NUM2TlBwdWt1ZE1Ecmc1SlRwdm8zaHBPRF82SHhpZ1hodFB1MEJabm1xb2VmX3VyU3VUdnc1VENwUWxsdUtqOW1IbnlidkVpMGdNNC02VkhmdlNzSE5MV2lWa25hNTNvOXJJVDNOVG5DUW9wamJFZWlFalBYYkt4SVpJSlhhYXgxUnpkNjV1SDNrNm5YVTdCdGFfMl9HYW0yeEp5RG1TNnFac3V0N0h6T18zMTU2M3lwQ2NzczBTcHRBTHZRZDlSMXB3SnNKSXB6YWs5cFpKaHp3dURDemtEUUZva1NucFF6b3h3TDAxU0FXRkpyNW5LMTJrdTczZkYzam9CUV9TT3JONE9uajVDc3RkR19aSS1QZWV3a3pfcWtUb2VyeV9WSmhHcmRocy1TeGhZZFU4R3lVMmdXZG81U1lxOFJhb3RkVVpzTzdrRWs3VUlqS2NYV2lEMC16M0Z2QQ?oc=5\" target=\"_blank\">北海道二世古比羅夫新拉麵店「しょうゆさん」12月開幕 濃厚醬油湯頭可加黑松露片</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">報新聞 Mega News</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 精釀啤酒，且與「精釀啤酒」高度相關，值得優先閱讀。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「北海道二世古比羅夫新拉麵店「しょうゆさん」12月開幕 濃厚醬油湯頭可加黑松露片 - 報新聞 Mega News」，可放在 精釀啤酒 脈絡下觀察。北海道二世古比羅夫新拉麵店「しょうゆさん」12月開幕 濃厚醬油湯頭可加黑松露片&nbsp;&nbsp;報新聞 Mega News",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
+      }
+    },
+    {
+      "id": "55e864a00029aa7f",
+      "period": "today",
+      "title": "2027年春節提前到2月初 日本業者籲12月就對旅客發訊息，訪日客源不再只看中國 - 報新聞 Mega News",
+      "source": "報新聞 Mega News",
+      "published_at": "2026-12-21T03:02:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxObmQ3SnZqMlhnWkI4NVVKYXB1aXBtZnJfU05TZVQyU1ZrTVByd3FzMzVtMGFQa1lESWNzdV9ZTkhCbFdZWE1GQ0J5Qk5oTHRaYTk3UXJOTDYzaWVaNnJod2ZDU2EydmZPcm0xNWVsUlJkSFQ0ZHhtZUxTWnVpcXcwVE1fZHk0M2JlNnFqcnhrTVpibzYtVi1DUTg4MUxQa3NiTWxwZUlQTmlOV0g3OWJjZU9ZZmRmZWhIYkc4UFhjbDJtTTh5Q01ZcG8wUm55SHVrOUVzSXliNjNFcjVqdTZRbjFZbkpmWE55enphdGZabnFIbWk3MFZITVFPU0RJT3RIeVRISzVUVWJJOEJQM1Qwd1QyTDZSbnp4SnVDWFpwLXVRWGVnR3E5Q0RaWFZSV2IweUMtNjNZT0FuUWZCVnZDUFBrYnB2WWhSN3A2bGRBUFBtSUFxSmVUUWlhcTlva0lDcmxROA?oc=5",
+      "matched_keywords": [
+        "餐廳社群行銷",
+        "觀光餐飲"
+      ],
+      "categories": [
+        "marketing",
+        "market"
+      ],
+      "category_labels": [
+        "行銷靈感",
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AJBVV95cUxObmQ3SnZqMlhnWkI4NVVKYXB1aXBtZnJfU05TZVQyU1ZrTVByd3FzMzVtMGFQa1lESWNzdV9ZTkhCbFdZWE1GQ0J5Qk5oTHRaYTk3UXJOTDYzaWVaNnJod2ZDU2EydmZPcm0xNWVsUlJkSFQ0ZHhtZUxTWnVpcXcwVE1fZHk0M2JlNnFqcnhrTVpibzYtVi1DUTg4MUxQa3NiTWxwZUlQTmlOV0g3OWJjZU9ZZmRmZWhIYkc4UFhjbDJtTTh5Q01ZcG8wUm55SHVrOUVzSXliNjNFcjVqdTZRbjFZbkpmWE55enphdGZabnFIbWk3MFZITVFPU0RJT3RIeVRISzVUVWJJOEJQM1Qwd1QyTDZSbnp4SnVDWFpwLXVRWGVnR3E5Q0RaWFZSV2IweUMtNjNZT0FuUWZCVnZDUFBrYnB2WWhSN3A2bGRBUFBtSUFxSmVUUWlhcTlva0lDcmxROA?oc=5\" target=\"_blank\">2027年春節提前到2月初 日本業者籲12月就對旅客發訊息，訪日客源不再只看中國</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">報新聞 Mega News</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 餐廳社群行銷、觀光餐飲，可作為「行銷靈感」的輔助觀察。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「2027年春節提前到2月初 日本業者籲12月就對旅客發訊息，訪日客源不再只看中國 - 報新聞 Mega News」，可放在 行銷靈感、市場情報 脈絡下觀察。2027年春節提前到2月初 日本業者籲12月就對旅客發訊息，訪日客源不再只看中國&nbsp;&nbsp;報新聞 Mega News",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐廳社群行銷、觀光餐飲」切入。"
+      }
+    },
+    {
+      "id": "01cb303678b8fc0f",
+      "period": "today",
+      "title": "13度寒雨擋不住 關渡人文藝術週兩天近萬五人次 - 蕃新聞",
+      "source": "蕃新聞",
+      "published_at": "2026-12-21T03:01:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWGd4X2hTRmNCUGh1VWlmQVVPeWFGeEJsbmZpNVZra0JVTnZETklEZWtySGcwY19TcU53WkZyOTFOMjhoTGJmWURvQVkyVkVPN0E?oc=5",
+      "matched_keywords": [
+        "異國料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWGd4X2hTRmNCUGh1VWlmQVVPeWFGeEJsbmZpNVZra0JVTnZETklEZWtySGcwY19TcU53WkZyOTFOMjhoTGJmWURvQVkyVkVPN0E?oc=5\" target=\"_blank\">13度寒雨擋不住 關渡人文藝術週兩天近萬五人次</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">蕃新聞</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 異國料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「13度寒雨擋不住 關渡人文藝術週兩天近萬五人次 - 蕃新聞」，可放在 世界料理趨勢 脈絡下觀察。13度寒雨擋不住 關渡人文藝術週兩天近萬五人次&nbsp;&nbsp;蕃新聞",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「異國料理」切入。"
+      }
+    },
+    {
+      "id": "c1c7cf84c9a6c0a8",
+      "period": "today",
+      "title": "2027社群行銷趨勢：品牌明年社群該怎麼調整？5個方向 - 行銷人",
+      "source": "行銷人",
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNZFlKUjBxcUg1UUtxelZYNVJMVjA1bHNReDBuemdPekZjUzRCWU81ZDdrRExHNXIwMXFiUjhpUUFHMjhZaXhRRkdoMWsxM3VDRzFVaXNLNXpHM1lCUnZuWHY2WnB5dmJrbWpxemJ6QmR2Y1RrUVhMWWZpMmJPSnFsSUZhdk1UR0o1MmtkSmVXc09KMkY5WVhjVUZYN3FmRFpjN2tJbUtvVWQxbnlwMktCS043YjVPVnh1Rks1X1FyRlRDa1JSY0M0Qk1TQmNSbXFTS016akdBaHBSQmpjZ1A2QkdFWThfaXVqYzRXWENDdlNnSHBFbHpyeHlQMmRaMVR3YnpWTzZaSXYxQXdRX01NR0F1Yjl6WmdkeTM2VFNiZ1pXVEEyMGozeldCTVdSVG1sV2d1WUthMkpNR1R3dDVUTlI2WERKUEhoRHdxc3RRYlZqTllQY2Zn?oc=5",
+      "matched_keywords": [
+        "餐廳社群行銷"
+      ],
+      "categories": [
+        "marketing"
+      ],
+      "category_labels": [
+        "行銷靈感"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxNZFlKUjBxcUg1UUtxelZYNVJMVjA1bHNReDBuemdPekZjUzRCWU81ZDdrRExHNXIwMXFiUjhpUUFHMjhZaXhRRkdoMWsxM3VDRzFVaXNLNXpHM1lCUnZuWHY2WnB5dmJrbWpxemJ6QmR2Y1RrUVhMWWZpMmJPSnFsSUZhdk1UR0o1MmtkSmVXc09KMkY5WVhjVUZYN3FmRFpjN2tJbUtvVWQxbnlwMktCS043YjVPVnh1Rks1X1FyRlRDa1JSY0M0Qk1TQmNSbXFTS016akdBaHBSQmpjZ1A2QkdFWThfaXVqYzRXWENDdlNnSHBFbHpyeHlQMmRaMVR3YnpWTzZaSXYxQXdRX01NR0F1Yjl6WmdkeTM2VFNiZ1pXVEEyMGozeldCTVdSVG1sV2d1WUthMkpNR1R3dDVUTlI2WERKUEhoRHdxc3RRYlZqTllQY2Zn?oc=5\" target=\"_blank\">2027社群行銷趨勢：品牌明年社群該怎麼調整？5個方向</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">行銷人</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 餐廳社群行銷，且與「行銷靈感」高度相關，值得優先閱讀。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「2027社群行銷趨勢：品牌明年社群該怎麼調整？5個方向 - 行銷人」，可放在 行銷靈感 脈絡下觀察。2027社群行銷趨勢：品牌明年社群該怎麼調整？5個方向&nbsp;&nbsp;行銷人",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐廳社群行銷」切入。"
+      }
+    },
+    {
+      "id": "b03d453df2dd42b4",
+      "period": "today",
+      "title": "【聖誕節2026】聖誕精明消費攻略：信用卡回贈、餐飲自助餐、購物及旅遊優惠懶人包（持續更新） - 香港經濟日報HKET",
+      "source": "香港經濟日報HKET",
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxNWWZNaVVESWJNUEgtZkY1elVJTXJFUTgzWWRSakhDbXZfeWFobld4NDdHUHphSDFKaG1xdW5QcDZsMUxlVVhlOTNnR0djMndaQ3hUTF84azlib1dzMVYwUTBfZVl3RW5MR2FQcFdBcGw3LU02Zk5UaEtPTFFlVkFxSk1xMGlfRzhMZ0Y5VmRTNHZkeWIwR29HQk16STU1V3JyOGFaN3IzbGw5Vk5qMGc3MUVXTXh1NHlIRzhnc01EOGJzdmE0WUpPblpYRHZtZkdvcEVfSm5qZkhhbEJmWVlqSU5GaWNNYkpxUmhPYXZPcUg1U2pvUmJ2dXNrN2hDZXdLRGlBM3JGd19CQ1ZNSFJrM0g0TEdSTHY0QWpVMXFEbU83bDBBamtzM1IyeVdsZk1hUDJycmhyMmRSYUw4NW5RaUV5V3NWeW9ocUI0NDJvZmVNX1YzZ2lPMEhueEVLaWxwTXVwTTEtRTRiM0psOUlIRWREdWxqWU5YcXhQTThJRVRSQjFLWHdKTnBIY1VQbjZwa25JNjFVMVZDd3FoTUdad1Q0ODhhOEtrVWl0TjdCOTIyYTV2aWhDOXJsRmFQWlcxdGxrTDczNzBHQjBHeWhuMTRzUkUyV1BFa0hlN0R5X3lOeGxjci1wai1DMUIxSDUwS1VuRS1VWW1tbHpCbS04aUYzNldqZ25MMHlqNkRjd0ktY3B1TVlscktzRkdoV1pJbVVtb1J5bXlzTTFtOHZIS0czdEZ1czAxYXQxRUZrRkZjenpOWHNZbUo3djk2Tm1zLUg3TEVWMHhLVWdS?oc=5",
+      "matched_keywords": [
+        "餐飲趨勢"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3ARBVV95cUxNWWZNaVVESWJNUEgtZkY1elVJTXJFUTgzWWRSakhDbXZfeWFobld4NDdHUHphSDFKaG1xdW5QcDZsMUxlVVhlOTNnR0djMndaQ3hUTF84azlib1dzMVYwUTBfZVl3RW5MR2FQcFdBcGw3LU02Zk5UaEtPTFFlVkFxSk1xMGlfRzhMZ0Y5VmRTNHZkeWIwR29HQk16STU1V3JyOGFaN3IzbGw5Vk5qMGc3MUVXTXh1NHlIRzhnc01EOGJzdmE0WUpPblpYRHZtZkdvcEVfSm5qZkhhbEJmWVlqSU5GaWNNYkpxUmhPYXZPcUg1U2pvUmJ2dXNrN2hDZXdLRGlBM3JGd19CQ1ZNSFJrM0g0TEdSTHY0QWpVMXFEbU83bDBBamtzM1IyeVdsZk1hUDJycmhyMmRSYUw4NW5RaUV5V3NWeW9ocUI0NDJvZmVNX1YzZ2lPMEhueEVLaWxwTXVwTTEtRTRiM0psOUlIRWREdWxqWU5YcXhQTThJRVRSQjFLWHdKTnBIY1VQbjZwa25JNjFVMVZDd3FoTUdad1Q0ODhhOEtrVWl0TjdCOTIyYTV2aWhDOXJsRmFQWlcxdGxrTDczNzBHQjBHeWhuMTRzUkUyV1BFa0hlN0R5X3lOeGxjci1wai1DMUIxSDUwS1VuRS1VWW1tbHpCbS04aUYzNldqZ25MMHlqNkRjd0ktY3B1TVlscktzRkdoV1pJbVVtb1J5bXlzTTFtOHZIS0czdEZ1czAxYXQxRUZrRkZjenpOWHNZbUo3djk2Tm1zLUg3TEVWMHhLVWdS?oc=5\" target=\"_blank\">【聖誕節2026】聖誕精明消費攻略：信用卡回贈、餐飲自助餐、購物及旅遊優惠懶人包（持續更新）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港經濟日報HKET</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 餐飲趨勢，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「【聖誕節2026】聖誕精明消費攻略：信用卡回贈、餐飲自助餐、購物及旅遊優惠懶人包（持續更新） - 香港經濟日報HKET」，可放在 市場情報 脈絡下觀察。【聖誕節2026】聖誕精明消費攻略：信用卡回贈、餐飲自助餐、購物及旅遊優惠懶人包（持續更新）&nbsp;&nbsp;香港經濟日報HKET",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢」切入。"
+      }
+    },
+    {
+      "id": "7b9612245a1b6923",
+      "period": "today",
+      "title": "年菜早鳥預購開跑 富邦媒攜手150大品牌 估業績增雙位數 - 鉅亨網",
+      "source": "鉅亨網",
+      "published_at": "2026-12-21T02:27:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ibmp6YzZ4bmFmNnN5YTNiRDVfYTR6SlI5MFBmWGxsQWtOZUVBOGlIbGJReXZFaHo4UExqWERFdUt2aGdPMTdvOW1JdUZwT0U?oc=5",
+      "matched_keywords": [
+        "餐飲趨勢"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ibmp6YzZ4bmFmNnN5YTNiRDVfYTR6SlI5MFBmWGxsQWtOZUVBOGlIbGJReXZFaHo4UExqWERFdUt2aGdPMTdvOW1JdUZwT0U?oc=5\" target=\"_blank\">年菜早鳥預購開跑 富邦媒攜手150大品牌 估業績增雙位數</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 餐飲趨勢，可作為「市場情報」的輔助觀察。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「年菜早鳥預購開跑 富邦媒攜手150大品牌 估業績增雙位數 - 鉅亨網」，可放在 市場情報 脈絡下觀察。年菜早鳥預購開跑 富邦媒攜手150大品牌 估業績增雙位數&nbsp;&nbsp;鉅亨網",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢」切入。"
+      }
+    },
+    {
+      "id": "41faf0b355825095",
+      "period": "today",
+      "title": "加油快看！中油會員卡新制今上路　取消1免費服務、完成2步驟回饋5000點 - 三立新聞",
+      "source": "三立新聞",
+      "published_at": "2026-12-21T02:15:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIR2xiUjNoa05aSlpfMVFsZzZLMXZwb0JaMzh3ZzdZeDhSSGNkdUdpUG1YMWwyR3VCZHl0bmtVX01wUmNGM29uVdIBTEFVX3lxTE1fYjNsRjFnODFzNnFVcHIwdE41Q3NMUWlVeXFpandJZXptU29KOXVVZDNtNk1leFhPQnZKU3J3N051TTJtZGUwYnV6NFA?oc=5",
+      "matched_keywords": [
+        "餐飲會員"
+      ],
+      "categories": [
+        "membership"
+      ],
+      "category_labels": [
+        "會員經濟"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIR2xiUjNoa05aSlpfMVFsZzZLMXZwb0JaMzh3ZzdZeDhSSGNkdUdpUG1YMWwyR3VCZHl0bmtVX01wUmNGM29uVdIBTEFVX3lxTE1fYjNsRjFnODFzNnFVcHIwdE41Q3NMUWlVeXFpandJZXptU29KOXVVZDNtNk1leFhPQnZKU3J3N051TTJtZGUwYnV6NFA?oc=5\" target=\"_blank\">加油快看！中油會員卡新制今上路　取消1免費服務、完成2步驟回饋5000點</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">三立新聞</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。",
+        "classification": "會員經濟",
+        "summary_zh": "這則新聞聚焦於「加油快看！中油會員卡新制今上路　取消1免費服務、完成2步驟回饋5000點 - 三立新聞」，可放在 會員經濟 脈絡下觀察。加油快看！中油會員卡新制今上路 取消1免費服務、完成2步驟回饋5000點&nbsp;&nbsp;三立新聞",
+        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「餐飲會員」切入。"
+      }
+    },
+    {
+      "id": "d3369f72e20d1b30",
+      "period": "today",
+      "title": "萬能科大航服系舉辦創新工作坊 邀業界專家解鎖AI實戰賦能創新創業 - PChome Online 新聞",
+      "source": "PChome Online 新聞",
+      "published_at": "2026-12-21T02:01:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOThXR2FzVWgxNHN2d0ZoWnJ3SzJDQVYxcXB4ajFOckZDdFFuRFR4LWgtaUotWEwwTFBHQWFJMTQydmlxMGxRUGYxSUF6ZjJncHNOVlcwaVV4TUlpYV9NMVQyUEh0dWRlTmRSOTVBWjBjVDQ1OWxvakxPZnJwdUJJUW5kNkVuYl96RGFz?oc=5",
       "matched_keywords": [
         "觀光餐飲"
       ],
@@ -16,14 +487,222 @@
       "category_labels": [
         "市場情報"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wJBVV95cUxOc2Z3UjczOHNDclNEVmF3d19jcFUxX2ZJd2o2N1NCN0plb2JjTFdWbkQtRkpBMlBfWWE3Z1JKY3daYVlWYjc2QmZjTGNfRjFTV1lmSFhMM2ZMZ3FYZHB3Z1JyVjM1VEk4MU5SWHFubzA0TXpEYm05bXM4WUlxTFlxVkRsb0NBRk5ORkRSbmJGYmNXWnctYWxSdGtsM3RRbHhvdXVHQkttUjFja0pKam0yNUk3WDZXMGE4RmFNRHg0dFNnTVdOY2dnakQwTEp6NDQ1Y3dxQTZ6V1d1X243ODNZWEF6NW9KU015aGZfeGQ3aWRmMmxWdVR4RVN0cDljV1NXOElYY1hvQUJ3VmY5czFMakdtNW9hMnpXMmxva2dqMjRQREYwRmgzM0JiUVQ3RmdVdllVdkYzZV9nWlI5ZVVFdkl6QjExLW4wSm9GUnRPZW1JLVRkNlpkbEt4UQ?oc=5\" target=\"_blank\">大湖草莓文化季登場 農會推草莓果凍米香新品</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">報新聞 Mega News</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOThXR2FzVWgxNHN2d0ZoWnJ3SzJDQVYxcXB4ajFOckZDdFFuRFR4LWgtaUotWEwwTFBHQWFJMTQydmlxMGxRUGYxSUF6ZjJncHNOVlcwaVV4TUlpYV9NMVQyUEh0dWRlTmRSOTVBWjBjVDQ1OWxvakxPZnJwdUJJUW5kNkVuYl96RGFz?oc=5\" target=\"_blank\">萬能科大航服系舉辦創新工作坊 邀業界專家解鎖AI實戰賦能創新創業</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「萬能科大航服系舉辦創新工作坊 邀業界專家解鎖AI實戰賦能創新創業 - PChome Online 新聞」，可放在 市場情報 脈絡下觀察。萬能科大航服系舉辦創新工作坊 邀業界專家解鎖AI實戰賦能創新創業&nbsp;&nbsp;PChome Online 新聞",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
+      }
+    },
+    {
+      "id": "2c1d0fc4085d94d0",
+      "period": "today",
+      "title": "陽明春天進駐圓山大飯店 以茶為引 以食為藝 演繹台灣當代飲食美學 | 食品餐飲 | 商情 - 經濟日報",
+      "source": "經濟日報",
+      "published_at": "2026-12-21T02:00:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xaEF6LTdaU1V0ME9MZzFHV0RiZHFkUEU1YVBUWnFad2p1TFdYTW5OQUlJa2l5bXJoNjlFLTNEWFRHMTM1dEVqOGJqVVVJODh4Z3hVRG52NlJCdw?oc=5",
+      "matched_keywords": [
+        "觀光餐飲"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xaEF6LTdaU1V0ME9MZzFHV0RiZHFkUEU1YVBUWnFad2p1TFdYTW5OQUlJa2l5bXJoNjlFLTNEWFRHMTM1dEVqOGJqVVVJODh4Z3hVRG52NlJCdw?oc=5\" target=\"_blank\">陽明春天進駐圓山大飯店 以茶為引 以食為藝 演繹台灣當代飲食美學 | 食品餐飲 | 商情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「陽明春天進駐圓山大飯店 以茶為引 以食為藝 演繹台灣當代飲食美學 | 食品餐飲 | 商情 - 經濟日報」，可放在 市場情報 脈絡下觀察。陽明春天進駐圓山大飯店 以茶為引 以食為藝 演繹台灣當代飲食美學 | 食品餐飲 | 商情&nbsp;&nbsp;經濟日報",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
+      }
+    },
+    {
+      "id": "644c42eea53173ac",
+      "period": "today",
+      "title": "王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情 - 經濟日報",
+      "source": "經濟日報",
+      "published_at": "2026-12-21T02:00:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYXB5SnFNNHg5MUFJbUNfQlE2emFkT2l3V1h4SlBCZGJwcjNkNEt4ZGU1T1hDYUYzRi1mazF0MEdjLThDVHRnTUo2eUhCRGlKd3A1b01MWmxMdw?oc=5",
+      "matched_keywords": [
+        "台灣餐飲市場"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XYXB5SnFNNHg5MUFJbUNfQlE2emFkT2l3V1h4SlBCZGJwcjNkNEt4ZGU1T1hDYUYzRi1mazF0MEdjLThDVHRnTUo2eUhCRGlKd3A1b01MWmxMdw?oc=5\" target=\"_blank\">王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
       "ai": {
         "worth_reading": true,
         "score": 3,
-        "reason": "命中 觀光餐飲，可作為「市場情報」的輔助觀察。",
+        "reason": "命中 台灣餐飲市場，可作為「市場情報」的輔助觀察。",
         "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「大湖草莓文化季登場 農會推草莓果凍米香新品 - 報新聞 Mega News」，可放在 市場情報 脈絡下觀察。大湖草莓文化季登場 農會推草莓果凍米香新品&nbsp;&nbsp;報新聞 Mega News",
+        "summary_zh": "這則新聞聚焦於「王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情 - 經濟日報」，可放在 市場情報 脈絡下觀察。王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情&nbsp;&nbsp;經濟日報",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
+      }
+    },
+    {
+      "id": "fc0ecbe1e1b64cb8",
+      "period": "today",
+      "title": "王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情 - 經濟日報",
+      "source": "經濟日報",
+      "published_at": "2026-12-21T02:00:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RcndKZHRNZFdkRzFyT3lHeHNCeDZPZklhbTFZZXpzNXBPSjJ4aWV0dGJySlIycDJnTFdfTFAwc3h1OFpLZm5ZR24zNmZDeS1IR1hLcU5MdU5sX2FSZUFkaEVWQmhVblFCY3ZwNGxfX1VBUndTYng3VlVrWEc?oc=5",
+      "matched_keywords": [
+        "世界料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1RcndKZHRNZFdkRzFyT3lHeHNCeDZPZklhbTFZZXpzNXBPSjJ4aWV0dGJySlIycDJnTFdfTFAwc3h1OFpLZm5ZR24zNmZDeS1IR1hLcU5MdU5sX2FSZUFkaEVWQmhVblFCY3ZwNGxfX1VBUndTYng3VlVrWEc?oc=5\" target=\"_blank\">王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 世界料理，可作為「世界料理趨勢」的輔助觀察。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情 - 經濟日報」，可放在 世界料理趨勢 脈絡下觀察。王劭仁打造台北國際精品餐飲版圖！集結日西正統料理、全球酒莊與跨國團隊 | 時尚生活 | 商情&nbsp;&nbsp;經濟日報",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
+      }
+    },
+    {
+      "id": "0d86b68d8b3c3837",
+      "period": "today",
+      "title": "免費暢玩、餐飲購物優惠 劍湖山世界打造特色員工福利 - PChome Online 新聞",
+      "source": "PChome Online 新聞",
+      "published_at": "2026-12-21T01:36:51+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXdpNURITUxsNlprTDZjS21SV0Vqbzg3d2xWMVdweHJiX3lES0d0ZWE0ZUNYY2RZVXJhSWJsQWh0ekdidXFNZ3N1ckR4TVlaV2lLMVdNSElSTTBRV0ozTkFtRGFTT0hGdG15QmlpZHZwcnVVVktYVXdUbHZNR0paX01iUlBYclY3Y0h3?oc=5",
+      "matched_keywords": [
+        "餐飲行銷"
+      ],
+      "categories": [
+        "marketing"
+      ],
+      "category_labels": [
+        "行銷靈感"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXdpNURITUxsNlprTDZjS21SV0Vqbzg3d2xWMVdweHJiX3lES0d0ZWE0ZUNYY2RZVXJhSWJsQWh0ekdidXFNZ3N1ckR4TVlaV2lLMVdNSElSTTBRV0ozTkFtRGFTT0hGdG15QmlpZHZwcnVVVktYVXdUbHZNR0paX01iUlBYclY3Y0h3?oc=5\" target=\"_blank\">免費暢玩、餐飲購物優惠 劍湖山世界打造特色員工福利</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「免費暢玩、餐飲購物優惠 劍湖山世界打造特色員工福利 - PChome Online 新聞」，可放在 行銷靈感 脈絡下觀察。免費暢玩、餐飲購物優惠 劍湖山世界打造特色員工福利&nbsp;&nbsp;PChome Online 新聞",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
+      }
+    },
+    {
+      "id": "0fe4e99cbe00a3b2",
+      "period": "today",
+      "title": "日本黑芝麻吹向全球- 生活新聞 - PChome Online 新聞",
+      "source": "PChome Online 新聞",
+      "published_at": "2026-12-21T01:30:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnVaUTFqYWZFcjFhbm8tUmRXVEUzY2puOTBOa0pCTU5TOHB0TWlCWVA0MUxxVVR2N3VGemMzQ1AtZVhJcGt1RnFJTGNteHZMYnV0S2xScU9wa3JxbmF4SDNMa1hVTkVkX1FXcFhiZi1qZjFRWjFrdFgtTDZJZVdXX1VHVlJjZzVCcEE?oc=5",
+      "matched_keywords": [
+        "世界料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnVaUTFqYWZFcjFhbm8tUmRXVEUzY2puOTBOa0pCTU5TOHB0TWlCWVA0MUxxVVR2N3VGemMzQ1AtZVhJcGt1RnFJTGNteHZMYnV0S2xScU9wa3JxbmF4SDNMa1hVTkVkX1FXcFhiZi1qZjFRWjFrdFgtTDZJZVdXX1VHVlJjZzVCcEE?oc=5\" target=\"_blank\">日本黑芝麻吹向全球- 生活新聞</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「日本黑芝麻吹向全球- 生活新聞 - PChome Online 新聞」，可放在 世界料理趨勢 脈絡下觀察。日本黑芝麻吹向全球- 生活新聞&nbsp;&nbsp;PChome Online 新聞",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
+      }
+    },
+    {
+      "id": "93551328ec783b10",
+      "period": "today",
+      "title": "新北市卓越青工總會以觀光消費支持花蓮經濟 - 花蓮最速報",
+      "source": "花蓮最速報",
+      "published_at": "2026-12-21T00:54:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX0Z5Znh6bXc1WDY3dHJEdGJlNjBFYzdWX3Nkc2xUNll0NDFHNzQyREhpSExnVUtfSnJXSEg1QVFmZ2F5T2VaUkttbkRMRVo1OFhXUnphZ214THR6Q09DRDRCRElSUDZyc01paTQybndaM2hrdUdTcFpIV05kajluM1ljbXRmQV9yZHBob0ctZ2t0QmhhQ24teTkzTW1Xb2w5RjVDbWJ2V1hGaUlFMWMwYkhMRzJ3cWJMOTdMYWpYVGc1QXVUNXcwZFpSUjd4VXVlQUlnM0xvc1EzZw?oc=5",
+      "matched_keywords": [
+        "觀光餐飲"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX0Z5Znh6bXc1WDY3dHJEdGJlNjBFYzdWX3Nkc2xUNll0NDFHNzQyREhpSExnVUtfSnJXSEg1QVFmZ2F5T2VaUkttbkRMRVo1OFhXUnphZ214THR6Q09DRDRCRElSUDZyc01paTQybndaM2hrdUdTcFpIV05kajluM1ljbXRmQV9yZHBob0ctZ2t0QmhhQ24teTkzTW1Xb2w5RjVDbWJ2V1hGaUlFMWMwYkhMRzJ3cWJMOTdMYWpYVGc1QXVUNXcwZFpSUjd4VXVlQUlnM0xvc1EzZw?oc=5\" target=\"_blank\">新北市卓越青工總會以觀光消費支持花蓮經濟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">花蓮最速報</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「新北市卓越青工總會以觀光消費支持花蓮經濟 - 花蓮最速報」，可放在 市場情報 脈絡下觀察。新北市卓越青工總會以觀光消費支持花蓮經濟&nbsp;&nbsp;花蓮最速報",
         "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
+      }
+    },
+    {
+      "id": "60e3b3aa98749e93",
+      "period": "today",
+      "title": "29歲沒存款、出道5年零收入！韓女團BESTie解散8年逆襲奪冠，等了4908天終於翻身| 生活娛樂 - udn 女子漾",
+      "source": "udn 女子漾",
+      "published_at": "2026-12-20T23:59:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GdlVPcUZGUVdtMGN5NlI1VWhFZ0lVOFQ1Wmk1c2tRNzdHakpvX0FQNmFod2Q2ZWpVWHo5Nk1RLW9RYmtfNVlkNy1jQTFyRm52N291Z2RGNXRIVEl4MWZVSEZ3?oc=5",
+      "matched_keywords": [
+        "啤酒餐廳"
+      ],
+      "categories": [
+        "competitors"
+      ],
+      "category_labels": [
+        "競品異動"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GdlVPcUZGUVdtMGN5NlI1VWhFZ0lVOFQ1Wmk1c2tRNzdHakpvX0FQNmFod2Q2ZWpVWHo5Nk1RLW9RYmtfNVlkNy1jQTFyRm52N291Z2RGNXRIVEl4MWZVSEZ3?oc=5\" target=\"_blank\">29歲沒存款、出道5年零收入！韓女團BESTie解散8年逆襲奪冠，等了4908天終於翻身| 生活娛樂</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn 女子漾</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 啤酒餐廳，可作為「競品異動」的輔助觀察。",
+        "classification": "競品異動",
+        "summary_zh": "這則新聞聚焦於「29歲沒存款、出道5年零收入！韓女團BESTie解散8年逆襲奪冠，等了4908天終於翻身| 生活娛樂 - udn 女子漾」，可放在 競品異動 脈絡下觀察。29歲沒存款、出道5年零收入！韓女團BESTie解散8年逆襲奪冠，等了4908天終於翻身| 生活娛樂&nbsp;&nbsp;udn 女子漾",
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「啤酒餐廳」切入。"
+      }
+    },
+    {
+      "id": "a9ceccf38bdc246b",
+      "period": "today",
+      "title": "藤原浩 主導的概念選物空間 V.A. 第二間店鋪「V.A. OSAKA」正式開幕 - https://www.kiks.com.tw/",
+      "source": "https://www.kiks.com.tw/",
+      "published_at": "2026-12-20T23:36:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOZ0ZkNDJpLWo1bXpFNEFSVm5TZHZNV05xOUJpdzdzSGhIT0hnR2dpem5vX3VDYWR1VjFwOS1RSVh6emlwWkRSdTBXZkp3Q0xRemZTcjl3VXlVQVQtQzFqZXBBQW91RHg2S3ViU3dFcGNHazBfeHlRTm9MZm5CaXM0QWkxanprMnNCLTlITmN6Wnc1cng4Rno2NE5HOGRxV3MzYkVHTUJJNW0wbVRpS1p6ZkxMZXdYM0ZvaERVRktMVnVaMGJHTXBZRU94UnpxMXpqenJRU1dXbC1LOFRFc05PMWtnUkJCd1NFSTFxZzk0WXVZQWxSa3ZoQWxyX2RnNU5pUzJKOEFVVGlEdzRkbGlMblBoeWc0ZEpKbFV6TmxVWFRRdUZEMFozMElBXzdfcFZFQTd0R1ExTUJtb1VrZzNSN1paeDRlY2haektIUUVUUTMyNW5hV0hmaTVqTFpuUUtQeEZ0T3gwUENJbTg?oc=5",
+      "matched_keywords": [
+        "酒吧新開幕"
+      ],
+      "categories": [
+        "competitors"
+      ],
+      "category_labels": [
+        "競品異動"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wJBVV95cUxOZ0ZkNDJpLWo1bXpFNEFSVm5TZHZNV05xOUJpdzdzSGhIT0hnR2dpem5vX3VDYWR1VjFwOS1RSVh6emlwWkRSdTBXZkp3Q0xRemZTcjl3VXlVQVQtQzFqZXBBQW91RHg2S3ViU3dFcGNHazBfeHlRTm9MZm5CaXM0QWkxanprMnNCLTlITmN6Wnc1cng4Rno2NE5HOGRxV3MzYkVHTUJJNW0wbVRpS1p6ZkxMZXdYM0ZvaERVRktMVnVaMGJHTXBZRU94UnpxMXpqenJRU1dXbC1LOFRFc05PMWtnUkJCd1NFSTFxZzk0WXVZQWxSa3ZoQWxyX2RnNU5pUzJKOEFVVGlEdzRkbGlMblBoeWc0ZEpKbFV6TmxVWFRRdUZEMFozMElBXzdfcFZFQTd0R1ExTUJtb1VrZzNSN1paeDRlY2haektIUUVUUTMyNW5hV0hmaTVqTFpuUUtQeEZ0T3gwUENJbTg?oc=5\" target=\"_blank\">藤原浩 主導的概念選物空間 V.A. 第二間店鋪「V.A. OSAKA」正式開幕</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.kiks.com.tw/</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。",
+        "classification": "競品異動",
+        "summary_zh": "這則新聞聚焦於「藤原浩 主導的概念選物空間 V.A. 第二間店鋪「V.A. OSAKA」正式開幕 - https://www.kiks.com.tw/」，可放在 競品異動 脈絡下觀察。藤原浩 主導的概念選物空間 V.A. 第二間店鋪「V.A. OSAKA」正式開幕&nbsp;&nbsp;https://www.kiks.com.tw/",
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。"
       }
     },
     {
@@ -31,7 +710,7 @@
       "period": "today",
       "title": "聖誕好去處2026｜香港邊度最有聖誕氣氛？ 精選好去處、最新活動｜持續更新 - TVB",
       "source": "TVB",
-      "published_at": "2026-12-20T04:39:42+00:00",
+      "published_at": "2026-12-20T22:41:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQeU1obnZmSzBxeG9QRTJiSWFWa0lVNTNmczJ4Zmw5SEc1bHFYMWJxb3Z5SjBWQjlJV2dsVWVfbUFfUXZ5WmRncDVaYndnSk5Ea0JsdzJGcDJRNU5yZmtXODNUU2tDZlJwbXJlT2RvaV9yZ09LZzVkc3kwTnZZN004TVRaLVRUbjY4QndzUTlWZ3FQdFdRYkpZc01Tb1dSMlMxZWxxMF9BN3N2NHVZanR2cmVrLVpPbFYyY2oxTnZvckZCZzRyOUNqTjFrTjU5b0VZYnpfWG5kVHB2OHV3Q2ExeTA3d3dWV3hoZnZ1dmJRdk9ObHU5eFlMN19ZYlM0bVExclYwTGJWNDZqdmN4WVhCYThYemNPM3ppZ3J2NzJtMHo4a2V4SFA3VF9xaVdIbVJZbElGaUowSjhoRDd6RV94Z3VjWWNYWm5jdTNKSk44dW0xdk11NTR2Zk9ldENuVDZaRE1nbm9yLW1kX19qdlRYZ2hzbzhVRk5neFNRNndfcl8wbjVmdXM0RDVFb0d4YV9UYzZSUnpwRGUwd0Zx?oc=5",
       "matched_keywords": [
         "酒吧活動"
@@ -53,40 +732,14 @@
       }
     },
     {
-      "id": "cac455173c952cf4",
+      "id": "1fd268b52db1da3a",
       "period": "today",
-      "title": "300支威士忌打造特色酒吧！高雄青創補助6年逾1.8億元 助青年返鄉築夢 - 蕃新聞",
-      "source": "蕃新聞",
-      "published_at": "2026-12-20T04:28:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBOGZvRFlFZXVEWTloM2lLbUlGLVFiVzlQODBMRmZQRy1VN3pITVhyTEJzLXZZdkxzLWxkNE5YdVFfRHNPUHdTQ1h5dHdqa2NSYXc?oc=5",
+      "title": "【藝術文化】故宮文創選品日本快閃 首站梅田蔦屋書店 - 自由藝文網",
+      "source": "自由藝文網",
+      "published_at": "2026-12-20T21:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VQlBieVR1OHVVSzBGY0Nxal9xSGcwdHBuV2dqaFpsZ19BU1RNU1FGS2M3by1JaHFiZ09NNmxkSmNnMkZ4YVBwZlFOVVgwTkJUdkVFaVI2SdIBXEFVX3lxTE44RzZnQ2pmY0o5U2xpUVFlS1VtUFZORHUzRnA2S29NdG0yaXNKbUdlNzJDN2xQb28zUTA2WnZIeVAyR3ZhZF9YLVJvWHNLZ09lbTg2aEY4WXFLNFl3?oc=5",
       "matched_keywords": [
-        "酒吧活動"
-      ],
-      "categories": [
-        "marketing"
-      ],
-      "category_labels": [
-        "行銷靈感"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBOGZvRFlFZXVEWTloM2lLbUlGLVFiVzlQODBMRmZQRy1VN3pITVhyTEJzLXZZdkxzLWxkNE5YdVFfRHNPUHdTQ1h5dHdqa2NSYXc?oc=5\" target=\"_blank\">300支威士忌打造特色酒吧！高雄青創補助6年逾1.8億元 助青年返鄉築夢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">蕃新聞</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 酒吧活動，但目前訊號較弱，可低優先追蹤。",
-        "classification": "行銷靈感",
-        "summary_zh": "這則新聞聚焦於「300支威士忌打造特色酒吧！高雄青創補助6年逾1.8億元 助青年返鄉築夢 - 蕃新聞」，可放在 行銷靈感 脈絡下觀察。300支威士忌打造特色酒吧！高雄青創補助6年逾1.8億元 助青年返鄉築夢&nbsp;&nbsp;蕃新聞",
-        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「酒吧活動」切入。"
-      }
-    },
-    {
-      "id": "d708f94bd06e7e57",
-      "period": "today",
-      "title": "生菜根別丟 「水耕生菜」零成本種植法 一杯水就能長出嫩葉 - 世界新聞網",
-      "source": "世界新聞網",
-      "published_at": "2026-12-20T02:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVp4MHpFU0NZTzBSaFFOUnNQYmJDbkNILVBxOV9wd2d1bkdRN2ZNanpObXA1eHR1aGVqSjU0SGZueHp0TjdkUjJJalp2TmtsdU1Sa0JrVXJnN2pqbENMSHpqb3JuSknSAWdBVV95cUxQUklaeDB6RVNDWU8wUmhRTlJzUGJiQ25DSC1QcTlfcHdndW5HUTdmTWp6Tm1wNXh0dWhlako1NEhmbnh6dE43ZFIySWpadk5rbHVNUmtCa1VyZzdqamxDTEh6am9ybkpJ?oc=5",
-      "matched_keywords": [
-        "世界料理"
+        "異國料理"
       ],
       "categories": [
         "world_cuisine"
@@ -94,23 +747,23 @@
       "category_labels": [
         "世界料理趨勢"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSSVp4MHpFU0NZTzBSaFFOUnNQYmJDbkNILVBxOV9wd2d1bkdRN2ZNanpObXA1eHR1aGVqSjU0SGZueHp0TjdkUjJJalp2TmtsdU1Sa0JrVXJnN2pqbENMSHpqb3JuSknSAWdBVV95cUxQUklaeDB6RVNDWU8wUmhRTlJzUGJiQ25DSC1QcTlfcHdndW5HUTdmTWp6Tm1wNXh0dWhlako1NEhmbnh6dE43ZFIySWpadk5rbHVNUmtCa1VyZzdqamxDTEh6am9ybkpJ?oc=5\" target=\"_blank\">生菜根別丟 「水耕生菜」零成本種植法 一杯水就能長出嫩葉</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界新聞網</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VQlBieVR1OHVVSzBGY0Nxal9xSGcwdHBuV2dqaFpsZ19BU1RNU1FGS2M3by1JaHFiZ09NNmxkSmNnMkZ4YVBwZlFOVVgwTkJUdkVFaVI2SdIBXEFVX3lxTE44RzZnQ2pmY0o5U2xpUVFlS1VtUFZORHUzRnA2S29NdG0yaXNKbUdlNzJDN2xQb28zUTA2WnZIeVAyR3ZhZF9YLVJvWHNLZ09lbTg2aEY4WXFLNFl3?oc=5\" target=\"_blank\">【藝術文化】故宮文創選品日本快閃 首站梅田蔦屋書店</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由藝文網</font>",
       "ai": {
         "worth_reading": false,
         "score": 2,
-        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
+        "reason": "命中 異國料理，但目前訊號較弱，可低優先追蹤。",
         "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「生菜根別丟 「水耕生菜」零成本種植法 一杯水就能長出嫩葉 - 世界新聞網」，可放在 世界料理趨勢 脈絡下觀察。生菜根別丟 「水耕生菜」零成本種植法 一杯水就能長出嫩葉&nbsp;&nbsp;世界新聞網",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
+        "summary_zh": "這則新聞聚焦於「【藝術文化】故宮文創選品日本快閃 首站梅田蔦屋書店 - 自由藝文網」，可放在 世界料理趨勢 脈絡下觀察。【藝術文化】故宮文創選品日本快閃 首站梅田蔦屋書店&nbsp;&nbsp;自由藝文網",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「異國料理」切入。"
       }
     },
     {
-      "id": "c32cc20168caea01",
+      "id": "8977752fa9a2e778",
       "period": "today",
-      "title": "超商美食推薦！2026年7-ELEVEN七大食飲趨勢　蛋白質補充、周子瑜聯名、杜拜巧克力上榜 - udn 女子漾",
-      "source": "udn 女子漾",
-      "published_at": "2026-12-20T02:02:16+00:00",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OeklSNW1mOEZ3R0dOOEh2Zkl5UkZTV19NbEczWFdpR0ZUWjlSSlExaXpvOWlQVkZ2Z1A4RjVkTFFNNUxzQ0VfZkVtV0c2ZEJPTnpscmhidTZoRjdaSnl0QXFqODJ5R01Wck1fWHQ3UXl2MzNMRGl0VGFYMWV6UdIBYkFVX3lxTE1aY1cxdHFrTEQzUHRUMTQ1eW9aTTdFZmtOelJBQjVwSGpIN0VtU1FxT3dBZ2VNTjYtZG1aWld4R2Z1VnZYV2hBcHZHOVl6eEttcy13ckUzdl95bktnSV8zeVd3?oc=5",
+      "title": "除了港點，五連莊還提供哪些香港街頭美食？ - Bella.tw儂儂",
+      "source": "Bella.tw儂儂",
+      "published_at": "2026-12-20T20:35:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkhFUmF5OEhGaGFxOXZmazdWZXhMRXB2bjNEdWxZalNnN3lHQVFwN3J4MHNpY3BfWUI5aHhUZXNGejN0N2w5eUpCNEVoaFhNbFo4ZzBXRExiNW1ES1AtMDFNeXNrLU9Bajc5NmE1cGFsZWh6WUpwUGdvbFB3RXZYV2VSXzBSX3N3VlkxTk9qNlhaOHJGbHNLR2VoUGdTSmsyWXJzM2NBMXA?oc=5",
       "matched_keywords": [
         "美食趨勢"
       ],
@@ -120,51 +773,52 @@
       "category_labels": [
         "世界料理趨勢"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9OeklSNW1mOEZ3R0dOOEh2Zkl5UkZTV19NbEczWFdpR0ZUWjlSSlExaXpvOWlQVkZ2Z1A4RjVkTFFNNUxzQ0VfZkVtV0c2ZEJPTnpscmhidTZoRjdaSnl0QXFqODJ5R01Wck1fWHQ3UXl2MzNMRGl0VGFYMWV6UdIBYkFVX3lxTE1aY1cxdHFrTEQzUHRUMTQ1eW9aTTdFZmtOelJBQjVwSGpIN0VtU1FxT3dBZ2VNTjYtZG1aWld4R2Z1VnZYV2hBcHZHOVl6eEttcy13ckUzdl95bktnSV8zeVd3?oc=5\" target=\"_blank\">超商美食推薦！2026年7-ELEVEN七大食飲趨勢　蛋白質補充、周子瑜聯名、杜拜巧克力上榜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn 女子漾</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkhFUmF5OEhGaGFxOXZmazdWZXhMRXB2bjNEdWxZalNnN3lHQVFwN3J4MHNpY3BfWUI5aHhUZXNGejN0N2w5eUpCNEVoaFhNbFo4ZzBXRExiNW1ES1AtMDFNeXNrLU9Bajc5NmE1cGFsZWh6WUpwUGdvbFB3RXZYV2VSXzBSX3N3VlkxTk9qNlhaOHJGbHNLR2VoUGdTSmsyWXJzM2NBMXA?oc=5\" target=\"_blank\">除了港點，五連莊還提供哪些香港街頭美食？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bella.tw儂儂</font>",
       "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。",
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 美食趨勢，但目前訊號較弱，可低優先追蹤。",
         "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「超商美食推薦！2026年7-ELEVEN七大食飲趨勢　蛋白質補充、周子瑜聯名、杜拜巧克力上榜 - udn 女子漾」，可放在 世界料理趨勢 脈絡下觀察。超商美食推薦！2026年7-ELEVEN七大食飲趨勢 蛋白質補充、周子瑜聯名、杜拜巧克力上榜&nbsp;&nbsp;udn 女子漾",
+        "summary_zh": "這則新聞聚焦於「除了港點，五連莊還提供哪些香港街頭美食？ - Bella.tw儂儂」，可放在 世界料理趨勢 脈絡下觀察。除了港點，五連莊還提供哪些香港街頭美食？&nbsp;&nbsp;Bella.tw儂儂",
         "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
       }
     },
     {
-      "id": "a2ff7c01184b59b8",
+      "id": "d853785c40c2963f",
       "period": "today",
-      "title": "書法文協會員作品展開幕 - 澳門日報",
-      "source": "澳門日報",
-      "published_at": "2026-12-19T23:23:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTDlRVVBlbUQtZC0tRVBqNFRkMGl3aHBKZG1UVHFBa0JNMzdlNG5HSjNXVUFsMThKdjFyZURkYjNSY1oxdnBxNmktVVU1V1lVeS16enpYQXRMR01hd1RvUTNDRmZPTDZ0?oc=5",
+      "title": "普發1萬元如何轉化為品牌業績？餐飲零售業從短期商機到長期經營的4大策略 - 食力 foodNEXT",
+      "source": "食力 foodNEXT",
+      "published_at": "2026-12-20T20:11:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52UW5uYmhYYjQzLW5RdGhfM3I1dkZRdTJSWU1TbV9CVmM5NHY5dmdaZUdXZFhEdkxFT3JPVWFZckhBNlh5X2VIWUJwX0w4NzdKeTNlODNXTTNXd3FRLU5lMWwzODFRV3pGSUE?oc=5",
       "matched_keywords": [
-        "會員經濟"
+        "餐飲趨勢",
+        "台灣餐飲市場"
       ],
       "categories": [
-        "membership"
+        "market"
       ],
       "category_labels": [
-        "會員經濟"
+        "市場情報"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTDlRVVBlbUQtZC0tRVBqNFRkMGl3aHBKZG1UVHFBa0JNMzdlNG5HSjNXVUFsMThKdjFyZURkYjNSY1oxdnBxNmktVVU1V1lVeS16enpYQXRMR01hd1RvUTNDRmZPTDZ0?oc=5\" target=\"_blank\">書法文協會員作品展開幕</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">澳門日報</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE52UW5uYmhYYjQzLW5RdGhfM3I1dkZRdTJSWU1TbV9CVmM5NHY5dmdaZUdXZFhEdkxFT3JPVWFZckhBNlh5X2VIWUJwX0w4NzdKeTNlODNXTTNXd3FRLU5lMWwzODFRV3pGSUE?oc=5\" target=\"_blank\">普發1萬元如何轉化為品牌業績？餐飲零售業從短期商機到長期經營的4大策略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">食力 foodNEXT</font>",
       "ai": {
         "worth_reading": true,
-        "score": 5,
-        "reason": "命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「書法文協會員作品展開幕 - 澳門日報」，可放在 會員經濟 脈絡下觀察。書法文協會員作品展開幕&nbsp;&nbsp;澳門日報",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
+        "score": 4,
+        "reason": "命中 餐飲趨勢、台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「普發1萬元如何轉化為品牌業績？餐飲零售業從短期商機到長期經營的4大策略 - 食力 foodNEXT」，可放在 市場情報 脈絡下觀察。普發1萬元如何轉化為品牌業績？餐飲零售業從短期商機到長期經營的4大策略&nbsp;&nbsp;食力 foodNEXT",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢、台灣餐飲市場」切入。"
       }
     },
     {
-      "id": "50f5b158cb527001",
+      "id": "3eeba2e6eae4ce5c",
       "period": "today",
-      "title": "台北遠東香格里拉 春節禮品上市 - 中時新聞網",
+      "title": "以創新驅動 用餐飲成就感動世界 - 中時新聞網",
       "source": "中時新聞網",
-      "published_at": "2026-12-19T20:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LLUdxUDJ3enpKQ3hxUW4xVFYwTmZ5RXZaeF82UTk0WnJYdWF2aTVvRURNRmpOcVRTeTc1WUR1a3c1ZFVIUnVwb2pmZ3Fvalp2NzhDX3ZWUkVJdW1lRTh3ZzNMWjEyS0pRR1BZ?oc=5",
+      "published_at": "2026-12-20T20:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IUFk0YmhMdnNjaEVET1g2UjUyMGhZYmptM3dUb0RjSWN1NjZEbEhJRkZmRFRjLVhKUjFHN3hteExNeG9WM1hpUi12c1lsalRQZWVQdGVJLW43UXBPbjI4RFBQMHVmX0VSaDk4?oc=5",
       "matched_keywords": [
-        "觀光餐飲"
+        "台灣餐飲市場"
       ],
       "categories": [
         "market"
@@ -172,49 +826,23 @@
       "category_labels": [
         "市場情報"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5LLUdxUDJ3enpKQ3hxUW4xVFYwTmZ5RXZaeF82UTk0WnJYdWF2aTVvRURNRmpOcVRTeTc1WUR1a3c1ZFVIUnVwb2pmZ3Fvalp2NzhDX3ZWUkVJdW1lRTh3ZzNMWjEyS0pRR1BZ?oc=5\" target=\"_blank\">台北遠東香格里拉 春節禮品上市</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9IUFk0YmhMdnNjaEVET1g2UjUyMGhZYmptM3dUb0RjSWN1NjZEbEhJRkZmRFRjLVhKUjFHN3hteExNeG9WM1hpUi12c1lsalRQZWVQdGVJLW43UXBPbjI4RFBQMHVmX0VSaDk4?oc=5\" target=\"_blank\">以創新驅動 用餐飲成就感動世界</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
       "ai": {
         "worth_reading": false,
         "score": 2,
-        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
+        "reason": "命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。",
         "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「台北遠東香格里拉 春節禮品上市 - 中時新聞網」，可放在 市場情報 脈絡下觀察。台北遠東香格里拉 春節禮品上市&nbsp;&nbsp;中時新聞網",
-        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
+        "summary_zh": "這則新聞聚焦於「以創新驅動 用餐飲成就感動世界 - 中時新聞網」，可放在 市場情報 脈絡下觀察。以創新驅動 用餐飲成就感動世界&nbsp;&nbsp;中時新聞網",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
       }
     },
     {
-      "id": "e91e41d84d78c9c1",
+      "id": "7737891a28130065",
       "period": "today",
-      "title": "台東 鳳梨釋迦季開跑 加國搶訂144噸 - 中時新聞網",
+      "title": "整治地方債陸明年經濟重點- 全球財經- 工商時報 - 中時新聞網",
       "source": "中時新聞網",
-      "published_at": "2026-12-19T20:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JeTFMQ24tZkZDOGVsQ2RoSGZRcExGOHZDR2EzN0FnSGE5TmZrMHVuTE5tOEEtVEhPcmI1QXZuMC03aGZMU2JtUjZYcTc1Y3JUdHJvV2JXZ25lUDgtRDJXckR6TGY5RU1RSDdF?oc=5",
-      "matched_keywords": [
-        "觀光餐飲"
-      ],
-      "categories": [
-        "market"
-      ],
-      "category_labels": [
-        "市場情報"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9JeTFMQ24tZkZDOGVsQ2RoSGZRcExGOHZDR2EzN0FnSGE5TmZrMHVuTE5tOEEtVEhPcmI1QXZuMC03aGZMU2JtUjZYcTc1Y3JUdHJvV2JXZ25lUDgtRDJXckR6TGY5RU1RSDdF?oc=5\" target=\"_blank\">台東 鳳梨釋迦季開跑 加國搶訂144噸</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
-        "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「台東 鳳梨釋迦季開跑 加國搶訂144噸 - 中時新聞網」，可放在 市場情報 脈絡下觀察。台東 鳳梨釋迦季開跑 加國搶訂144噸&nbsp;&nbsp;中時新聞網",
-        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
-      }
-    },
-    {
-      "id": "57501804d9b39ba5",
-      "period": "today",
-      "title": "滬上觀察》上海拚城市外交穩經濟甩反腐陰影- 兩岸新聞- 旺報 - 中時新聞網",
-      "source": "中時新聞網",
-      "published_at": "2026-12-19T20:10:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0dxUlB3T3Q4dmlpQ0lWZDlBNi1NbEstb0pqM0ZYMUd4VFYyWkhOUzN3LTRlRU9CaWJlTzA1QlV1SVVKcVdQOUdGUlF6RnZaTGxNaENGOU1vUFB3SDQyYlBacXRoSnhWVm9z?oc=5",
+      "published_at": "2026-12-20T20:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lREFhcm9JM0duclNfellraDZfdUZudUlISEpLc2NnY1pHVDh2eUZ2TjVtb01iZWtLLV95QlpOazB3Rlp5Uks4My1RaEluTkk4LW44dWwzdXpLUnlKUW5aSXdvX0ZaR1BCZ0E4?oc=5",
       "matched_keywords": [
         "會員經濟"
       ],
@@ -224,23 +852,129 @@
       "category_labels": [
         "會員經濟"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0dxUlB3T3Q4dmlpQ0lWZDlBNi1NbEstb0pqM0ZYMUd4VFYyWkhOUzN3LTRlRU9CaWJlTzA1QlV1SVVKcVdQOUdGUlF6RnZaTGxNaENGOU1vUFB3SDQyYlBacXRoSnhWVm9z?oc=5\" target=\"_blank\">滬上觀察》上海拚城市外交穩經濟甩反腐陰影- 兩岸新聞- 旺報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1lREFhcm9JM0duclNfellraDZfdUZudUlISEpLc2NnY1pHVDh2eUZ2TjVtb01iZWtLLV95QlpOazB3Rlp5Uks4My1RaEluTkk4LW44dWwzdXpLUnlKUW5aSXdvX0ZaR1BCZ0E4?oc=5\" target=\"_blank\">整治地方債陸明年經濟重點- 全球財經- 工商時報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
       "ai": {
         "worth_reading": true,
         "score": 3,
         "reason": "命中 會員經濟，可作為「會員經濟」的輔助觀察。",
         "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「滬上觀察》上海拚城市外交穩經濟甩反腐陰影- 兩岸新聞- 旺報 - 中時新聞網」，可放在 會員經濟 脈絡下觀察。滬上觀察》上海拚城市外交穩經濟甩反腐陰影- 兩岸新聞- 旺報&nbsp;&nbsp;中時新聞網",
+        "summary_zh": "這則新聞聚焦於「整治地方債陸明年經濟重點- 全球財經- 工商時報 - 中時新聞網」，可放在 會員經濟 脈絡下觀察。整治地方債陸明年經濟重點- 全球財經- 工商時報&nbsp;&nbsp;中時新聞網",
         "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
       }
     },
     {
-      "id": "a0b8b49c06704b7a",
+      "id": "2e47516d000ba8f9",
       "period": "today",
-      "title": "銅鑼灣港式聖誕市集 - 香港文匯報",
-      "source": "香港文匯報",
-      "published_at": "2026-12-19T20:00:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSzEyem9fdmlzTmtPd1RxMXoxVk9LS2E5SzUta0pzTHZtcVpCeHdJZU1kU3AwX3JSUHVvZkZrYTd0cDlKRzk3UVpsQUFQMVdNMkZUeTlaOG1QY252Yk1hbTBjYVNrYWhyNURtMzBza2hDekVVRzFF?oc=5",
+      "title": "穩經濟基本盤陸官媒籲保傳產- 兩岸新聞- 旺報 - 中時新聞網",
+      "source": "中時新聞網",
+      "published_at": "2026-12-20T20:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2RFZQMnI3b1YwMXdkYzE3YUIySXhjbTV6U0l6N3U5ejlscURZQTJuRVFQTGVFVzFQZU54QWNuTWFwQzRBTkVFSWhfWFkyd21mU2ZwdHhBWWtYd1Z3UlZXWlJabTFvTXU3b3Bn?oc=5",
+      "matched_keywords": [
+        "會員經濟"
+      ],
+      "categories": [
+        "membership"
+      ],
+      "category_labels": [
+        "會員經濟"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFA2RFZQMnI3b1YwMXdkYzE3YUIySXhjbTV6U0l6N3U5ejlscURZQTJuRVFQTGVFVzFQZU54QWNuTWFwQzRBTkVFSWhfWFkyd21mU2ZwdHhBWWtYd1Z3UlZXWlJabTFvTXU3b3Bn?oc=5\" target=\"_blank\">穩經濟基本盤陸官媒籲保傳產- 兩岸新聞- 旺報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 會員經濟，可作為「會員經濟」的輔助觀察。",
+        "classification": "會員經濟",
+        "summary_zh": "這則新聞聚焦於「穩經濟基本盤陸官媒籲保傳產- 兩岸新聞- 旺報 - 中時新聞網」，可放在 會員經濟 脈絡下觀察。穩經濟基本盤陸官媒籲保傳產- 兩岸新聞- 旺報&nbsp;&nbsp;中時新聞網",
+        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
+      }
+    },
+    {
+      "id": "5a16b41d3318ebb0",
+      "period": "today",
+      "title": "廚餘清運去化費三級跳…餐飲業叫苦 恐轉嫁消費者 | 聯合新聞網 - LINE TODAY",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-20T16:56:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lUExpbEZCQ3hNcEdlZWRpaUFsWWRFZXN5aDZPWU1jTWRHcUc2LURRel9BUk51X2hDdnpnbWhLbnFDanhmY3ZZN0VSYnUtVVVZNEJTSml3?oc=5",
+      "matched_keywords": [
+        "台灣餐飲市場"
+      ],
+      "categories": [
+        "market"
+      ],
+      "category_labels": [
+        "市場情報"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lUExpbEZCQ3hNcEdlZWRpaUFsWWRFZXN5aDZPWU1jTWRHcUc2LURRel9BUk51X2hDdnpnbWhLbnFDanhmY3ZZN0VSYnUtVVVZNEJTSml3?oc=5\" target=\"_blank\">廚餘清運去化費三級跳…餐飲業叫苦 恐轉嫁消費者 | 聯合新聞網</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LINE TODAY</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 台灣餐飲市場，但目前訊號較弱，可低優先追蹤。",
+        "classification": "市場情報",
+        "summary_zh": "這則新聞聚焦於「廚餘清運去化費三級跳…餐飲業叫苦 恐轉嫁消費者 | 聯合新聞網 - LINE TODAY」，可放在 市場情報 脈絡下觀察。廚餘清運去化費三級跳…餐飲業叫苦 恐轉嫁消費者 | 聯合新聞網&nbsp;&nbsp;LINE TODAY",
+        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
+      }
+    },
+    {
+      "id": "0e6e080ad799dee7",
+      "period": "today",
+      "title": "美國2025加盟10大熱門趨勢出爐！平價飲品雞肉甜點動能強勁！ - JUKSY 街星",
+      "source": "JUKSY 街星",
+      "published_at": "2026-12-20T16:21:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zQ0J1dXFwRXhHbW5obzFHOC1ZQ3dibi1wWlFWUGlCdWtxaURINVRvRnZ6OEs2dFRXcXdKMXVHWU11eTZaTVBtelN3QXM?oc=5",
+      "matched_keywords": [
+        "美食趨勢"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zQ0J1dXFwRXhHbW5obzFHOC1ZQ3dibi1wWlFWUGlCdWtxaURINVRvRnZ6OEs2dFRXcXdKMXVHWU11eTZaTVBtelN3QXM?oc=5\" target=\"_blank\">美國2025加盟10大熱門趨勢出爐！平價飲品雞肉甜點動能強勁！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">JUKSY 街星</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「美國2025加盟10大熱門趨勢出爐！平價飲品雞肉甜點動能強勁！ - JUKSY 街星」，可放在 世界料理趨勢 脈絡下觀察。美國2025加盟10大熱門趨勢出爐！平價飲品雞肉甜點動能強勁！&nbsp;&nbsp;JUKSY 街星",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
+      }
+    }
+  ],
+  "history_7d": [
+    {
+      "id": "d350ca2df4c8be3b",
+      "period": "history_7d",
+      "title": "Threads爆紅新開店！板橋最美森林星空酒吧開箱，必點亞洲50大酒吧聯名特調 - 食尚玩家",
+      "source": "食尚玩家",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xWGlRcDcwQnpRWUxIM0duNUNULWc0aGFIelFMR3ZmTV85NmpBVFdjY1lOVGpaLWJGZmFUZ0JFazRZZGFyZWM3Q3VydUc3T2E2Nlhn?oc=5",
+      "matched_keywords": [
+        "酒吧新開幕"
+      ],
+      "categories": [
+        "competitors"
+      ],
+      "category_labels": [
+        "競品異動"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xWGlRcDcwQnpRWUxIM0duNUNULWc0aGFIelFMR3ZmTV85NmpBVFdjY1lOVGpaLWJGZmFUZ0JFazRZZGFyZWM3Q3VydUc3T2E2Nlhn?oc=5\" target=\"_blank\">Threads爆紅新開店！板橋最美森林星空酒吧開箱，必點亞洲50大酒吧聯名特調</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">食尚玩家</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 酒吧新開幕，可作為「競品異動」的輔助觀察。",
+        "classification": "競品異動",
+        "summary_zh": "這則新聞聚焦於「Threads爆紅新開店！板橋最美森林星空酒吧開箱，必點亞洲50大酒吧聯名特調 - 食尚玩家」，可放在 競品異動 脈絡下觀察。Threads爆紅新開店！板橋最美森林星空酒吧開箱，必點亞洲50大酒吧聯名特調&nbsp;&nbsp;食尚玩家",
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。"
+      }
+    },
+    {
+      "id": "55517a06cf9a1f6e",
+      "period": "history_7d",
+      "title": "影音／啤酒也能在宇宙釀！日本送酵母升空 太空人變「釀酒師」親手搖瓶發酵 - TVBS新聞",
+      "source": "TVBS新聞",
+      "published_at": "2026-12-20T10:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HMjd6cW1mSGNzVnZIbEwtNVV4WGxYV2tKU29WWk9BdEtjOENoN2I1dnJtbV9zR1BENTZMelRRWm9qRjBuWWswLVBXR0M3M0k?oc=5",
       "matched_keywords": [
         "精釀啤酒"
       ],
@@ -250,122 +984,16 @@
       "category_labels": [
         "精釀啤酒"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1BSzEyem9fdmlzTmtPd1RxMXoxVk9LS2E5SzUta0pzTHZtcVpCeHdJZU1kU3AwX3JSUHVvZkZrYTd0cDlKRzk3UVpsQUFQMVdNMkZUeTlaOG1QY252Yk1hbTBjYVNrYWhyNURtMzBza2hDekVVRzFF?oc=5\" target=\"_blank\">銅鑼灣港式聖誕市集</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">香港文匯報</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 精釀啤酒，可作為「精釀啤酒」的輔助觀察。",
-        "classification": "精釀啤酒",
-        "summary_zh": "這則新聞聚焦於「銅鑼灣港式聖誕市集 - 香港文匯報」，可放在 精釀啤酒 脈絡下觀察。銅鑼灣港式聖誕市集&nbsp;&nbsp;香港文匯報",
-        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
-      }
-    },
-    {
-      "id": "16345f79124096ff",
-      "period": "today",
-      "title": "經濟 - 澳門日報",
-      "source": "澳門日報",
-      "published_at": "2026-12-19T19:37:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04dVpJc2REellvQVRqM0h2NjBoLUVpUGNMZTBEV3BBejVPNEFBekw0UkE4ZWt1UDRRaHdsTG96amN6bmdLdE04YUZ4YlRzb29IYzdIWUFqX1FnQWdCSkZlRm9kMWhjR3R0RDRR?oc=5",
-      "matched_keywords": [
-        "會員經濟"
-      ],
-      "categories": [
-        "membership"
-      ],
-      "category_labels": [
-        "會員經濟"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE04dVpJc2REellvQVRqM0h2NjBoLUVpUGNMZTBEV3BBejVPNEFBekw0UkE4ZWt1UDRRaHdsTG96amN6bmdLdE04YUZ4YlRzb29IYzdIWUFqX1FnQWdCSkZlRm9kMWhjR3R0RDRR?oc=5\" target=\"_blank\">經濟</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">澳門日報</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 會員經濟，可作為「會員經濟」的輔助觀察。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「經濟 - 澳門日報」，可放在 會員經濟 脈絡下觀察。經濟&nbsp;&nbsp;澳門日報",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
-      }
-    },
-    {
-      "id": "8f35f5253953ede8",
-      "period": "today",
-      "title": "單人房到家譜尋根 全球遊輪市場掀七大轉型趨勢 - 品傳媒",
-      "source": "品傳媒",
-      "published_at": "2026-12-19T19:29:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSE16UGlZbUZqRVlFcmI1Q0tyMVFzaXUzYkFoMUpCaHlwRDVINWtmR2xsSVRlM1JwN2VFV2VxQTd3SEVzaGRWNFFoNV9nZ28?oc=5",
-      "matched_keywords": [
-        "美食趨勢"
-      ],
-      "categories": [
-        "world_cuisine"
-      ],
-      "category_labels": [
-        "世界料理趨勢"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSE16UGlZbUZqRVlFcmI1Q0tyMVFzaXUzYkFoMUpCaHlwRDVINWtmR2xsSVRlM1JwN2VFV2VxQTd3SEVzaGRWNFFoNV9nZ28?oc=5\" target=\"_blank\">單人房到家譜尋根 全球遊輪市場掀七大轉型趨勢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">品傳媒</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HMjd6cW1mSGNzVnZIbEwtNVV4WGxYV2tKU29WWk9BdEtjOENoN2I1dnJtbV9zR1BENTZMelRRWm9qRjBuWWswLVBXR0M3M0k?oc=5\" target=\"_blank\">影音／啤酒也能在宇宙釀！日本送酵母升空 太空人變「釀酒師」親手搖瓶發酵</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS新聞</font>",
       "ai": {
         "worth_reading": true,
         "score": 4,
-        "reason": "命中 美食趨勢，且與「世界料理趨勢」高度相關，值得優先閱讀。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「單人房到家譜尋根 全球遊輪市場掀七大轉型趨勢 - 品傳媒」，可放在 世界料理趨勢 脈絡下觀察。單人房到家譜尋根 全球遊輪市場掀七大轉型趨勢&nbsp;&nbsp;品傳媒",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
+        "reason": "命中 精釀啤酒，且與「精釀啤酒」高度相關，值得優先閱讀。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「影音／啤酒也能在宇宙釀！日本送酵母升空 太空人變「釀酒師」親手搖瓶發酵 - TVBS新聞」，可放在 精釀啤酒 脈絡下觀察。影音／啤酒也能在宇宙釀！日本送酵母升空 太空人變「釀酒師」親手搖瓶發酵&nbsp;&nbsp;TVBS新聞",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
       }
     },
-    {
-      "id": "8a359825b28b03fc",
-      "period": "today",
-      "title": "亞洲資本支出超級周期未熄火 | 國際專欄 | 專欄 - 經濟日報",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T17:14:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTFXNnRmTjU5bUltdnZsLW44MnM4NEJib1RKYWxVTnp3bXY3Q0NZR3hlQldjVzZPdHE4R2pKQlllNFpfem5mRlZMQkpDNXM1VFV2LTAyNk8wX0N1YldIc2JaSU53c2RiVFlzQ25ZNzlIcDg3WVc2LXoySkVfUVB3dkZR?oc=5",
-      "matched_keywords": [
-        "會員經濟"
-      ],
-      "categories": [
-        "membership"
-      ],
-      "category_labels": [
-        "會員經濟"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQdTFXNnRmTjU5bUltdnZsLW44MnM4NEJib1RKYWxVTnp3bXY3Q0NZR3hlQldjVzZPdHE4R2pKQlllNFpfem5mRlZMQkpDNXM1VFV2LTAyNk8wX0N1YldIc2JaSU53c2RiVFlzQ25ZNzlIcDg3WVc2LXoySkVfUVB3dkZR?oc=5\" target=\"_blank\">亞洲資本支出超級周期未熄火 | 國際專欄 | 專欄</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 會員經濟，可作為「會員經濟」的輔助觀察。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「亞洲資本支出超級周期未熄火 | 國際專欄 | 專欄 - 經濟日報」，可放在 會員經濟 脈絡下觀察。亞洲資本支出超級周期未熄火 | 國際專欄 | 專欄&nbsp;&nbsp;經濟日報",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
-      }
-    },
-    {
-      "id": "5245a44d8ba61d82",
-      "period": "today",
-      "title": "要求人民幣升值…錯過良機 | 國際專欄 | 專欄 - 經濟日報",
-      "source": "經濟日報",
-      "published_at": "2026-12-19T16:56:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05OXpBb0pnWXJHSFo2NFotaktNN1FOWEhJdURvQ0RfSmh2MER0aDhkY0xrWHNHcFBUX2VwLWQydmV6WTdJVmJzRGVMM0t1aEZjajVYZHYtcThiQQ?oc=5",
-      "matched_keywords": [
-        "會員經濟"
-      ],
-      "categories": [
-        "membership"
-      ],
-      "category_labels": [
-        "會員經濟"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE05OXpBb0pnWXJHSFo2NFotaktNN1FOWEhJdURvQ0RfSmh2MER0aDhkY0xrWHNHcFBUX2VwLWQydmV6WTdJVmJzRGVMM0t1aEZjajVYZHYtcThiQQ?oc=5\" target=\"_blank\">要求人民幣升值…錯過良機 | 國際專欄 | 專欄</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 會員經濟，可作為「會員經濟」的輔助觀察。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「要求人民幣升值…錯過良機 | 國際專欄 | 專欄 - 經濟日報」，可放在 會員經濟 脈絡下觀察。要求人民幣升值…錯過良機 | 國際專欄 | 專欄&nbsp;&nbsp;經濟日報",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
-      }
-    }
-  ],
-  "history_7d": [
     {
       "id": "5d48410e9ea97a87",
       "period": "history_7d",
@@ -393,29 +1021,29 @@
       }
     },
     {
-      "id": "7cb9452572039afe",
+      "id": "ed6d01dac10f3c74",
       "period": "history_7d",
-      "title": "僑光科大青春真有味 異國美食創意行銷呈現跨文化交流 - 17news民生好報",
-      "source": "17news民生好報",
-      "published_at": "2026-12-19T09:37:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZY0VwREE5V3FPZjhHWjFGZ25yYURMWU9FR0VJdkNoOXRmU3pKVVF6UkRrdnlPRmFNQjRqcUdWWmZMN1pBVVk5UmxR?oc=5",
+      "title": "50名高餐大學生「總鋪師」為百位獨居弱勢長輩辦桌 - 中華新聞雲／中華日報",
+      "source": "中華新聞雲／中華日報",
+      "published_at": "2026-12-19T09:51:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoeWJBcGxNWXU5OUdtZzhPRFhJM0luc0xveWp6N0tLNThiVWE0MG9QVlJGUnhDMURzcXROMVZ6V09BU0JsNDJLZVZ0LW9kS1hSOXc?oc=5",
       "matched_keywords": [
-        "餐飲行銷"
+        "世界料理"
       ],
       "categories": [
-        "marketing"
+        "world_cuisine"
       ],
       "category_labels": [
-        "行銷靈感"
+        "世界料理趨勢"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZY0VwREE5V3FPZjhHWjFGZ25yYURMWU9FR0VJdkNoOXRmU3pKVVF6UkRrdnlPRmFNQjRqcUdWWmZMN1pBVVk5UmxR?oc=5\" target=\"_blank\">僑光科大青春真有味 異國美食創意行銷呈現跨文化交流</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">17news民生好報</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoeWJBcGxNWXU5OUdtZzhPRFhJM0luc0xveWp6N0tLNThiVWE0MG9QVlJGUnhDMURzcXROMVZ6V09BU0JsNDJLZVZ0LW9kS1hSOXc?oc=5\" target=\"_blank\">50名高餐大學生「總鋪師」為百位獨居弱勢長輩辦桌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中華新聞雲／中華日報</font>",
       "ai": {
         "worth_reading": false,
         "score": 2,
-        "reason": "命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。",
-        "classification": "行銷靈感",
-        "summary_zh": "這則新聞聚焦於「僑光科大青春真有味 異國美食創意行銷呈現跨文化交流 - 17news民生好報」，可放在 行銷靈感 脈絡下觀察。僑光科大青春真有味 異國美食創意行銷呈現跨文化交流&nbsp;&nbsp;17news民生好報",
-        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
+        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「50名高餐大學生「總鋪師」為百位獨居弱勢長輩辦桌 - 中華新聞雲／中華日報」，可放在 世界料理趨勢 脈絡下觀察。50名高餐大學生「總鋪師」為百位獨居弱勢長輩辦桌&nbsp;&nbsp;中華新聞雲／中華日報",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
       }
     },
     {
@@ -495,6 +1123,32 @@
         "classification": "世界料理趨勢",
         "summary_zh": "這則新聞聚焦於「美國加盟4大熱門趨勢曝光！寵物、廢棄物清運、個人護理、亞洲美食為何成長？ - JUKSY 街星」，可放在 世界料理趨勢 脈絡下觀察。美國加盟4大熱門趨勢曝光！寵物、廢棄物清運、個人護理、亞洲美食為何成長？&nbsp;&nbsp;JUKSY 街星",
         "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
+      }
+    },
+    {
+      "id": "a84c6891ec2a0293",
+      "period": "history_7d",
+      "title": "南灣老字號釀酒餐廳經營34年收攤 最後倒數不到兩週全時段歡樂價 - VOCO News",
+      "source": "VOCO News",
+      "published_at": "2026-12-18T16:20:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWdV9RWUNoUFNSbVhrQ3lncGlqel92VnoxeUo4YWM3cUNyLWhOVmw3ejkwVTBBQy1PS2FaM0FLd2JOdExXODU1Xy1UWnVaTFZjdXh6ZF8zOEt3ckRzNi1GcjkxNm53OEVBelZId3NLNVh0eGFkSDRN?oc=5",
+      "matched_keywords": [
+        "啤酒餐廳"
+      ],
+      "categories": [
+        "competitors"
+      ],
+      "category_labels": [
+        "競品異動"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBWdV9RWUNoUFNSbVhrQ3lncGlqel92VnoxeUo4YWM3cUNyLWhOVmw3ejkwVTBBQy1PS2FaM0FLd2JOdExXODU1Xy1UWnVaTFZjdXh6ZF8zOEt3ckRzNi1GcjkxNm53OEVBelZId3NLNVh0eGFkSDRN?oc=5\" target=\"_blank\">南灣老字號釀酒餐廳經營34年收攤 最後倒數不到兩週全時段歡樂價</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VOCO News</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 啤酒餐廳，可作為「競品異動」的輔助觀察。",
+        "classification": "競品異動",
+        "summary_zh": "這則新聞聚焦於「南灣老字號釀酒餐廳經營34年收攤 最後倒數不到兩週全時段歡樂價 - VOCO News」，可放在 競品異動 脈絡下觀察。南灣老字號釀酒餐廳經營34年收攤 最後倒數不到兩週全時段歡樂價&nbsp;&nbsp;VOCO News",
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「啤酒餐廳」切入。"
       }
     },
     {
@@ -654,6 +1308,32 @@
       }
     },
     {
+      "id": "3d48cfb3704daba4",
+      "period": "history_7d",
+      "title": "foodpanda 金食獎迎戰餐飲新局！攜手近百家商家開拓成長新商機 - 中華新聞雲／中華日報",
+      "source": "中華新聞雲／中華日報",
+      "published_at": "2026-12-18T09:39:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pb0Zta05aemF6Y3VNb25CVEhrNVp6Z3JtQS1oa180X2hIeFZCNUs0TnhybEM4blBnLTNsUWRUeEsyeFYxLV9ZUy1ybG11dng2ZHc?oc=5",
+      "matched_keywords": [
+        "餐飲行銷"
+      ],
+      "categories": [
+        "marketing"
+      ],
+      "category_labels": [
+        "行銷靈感"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pb0Zta05aemF6Y3VNb25CVEhrNVp6Z3JtQS1oa180X2hIeFZCNUs0TnhybEM4blBnLTNsUWRUeEsyeFYxLV9ZUy1ybG11dng2ZHc?oc=5\" target=\"_blank\">foodpanda 金食獎迎戰餐飲新局！攜手近百家商家開拓成長新商機</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中華新聞雲／中華日報</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「foodpanda 金食獎迎戰餐飲新局！攜手近百家商家開拓成長新商機 - 中華新聞雲／中華日報」，可放在 行銷靈感 脈絡下觀察。foodpanda 金食獎迎戰餐飲新局！攜手近百家商家開拓成長新商機&nbsp;&nbsp;中華新聞雲／中華日報",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
+      }
+    },
+    {
       "id": "39ef9c15c3b9ddeb",
       "period": "history_7d",
       "title": "500元有找吃遍異國蔬食！旭穗Buffet八成原型食物、酸種麵包掀熱潮 - FTNN 新聞網",
@@ -703,6 +1383,32 @@
         "classification": "精釀啤酒",
         "summary_zh": "這則新聞聚焦於「星際釀造 日本企業啟動「太空釀啤酒」實驗 - 大紀元」，可放在 精釀啤酒 脈絡下觀察。星際釀造 日本企業啟動「太空釀啤酒」實驗&nbsp;&nbsp;大紀元",
         "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
+      }
+    },
+    {
+      "id": "eb00e58e6a391b58",
+      "period": "history_7d",
+      "title": "Uber Eats「金U獎」表揚93家商家　會員與自取成夥伴經濟重點 - 立報傳媒",
+      "source": "立報傳媒",
+      "published_at": "2026-12-18T04:57:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vNFkzNmxLc3AxS05ITlI4aEJDZnhQUDcyTW9IdG9qZ3NZTGgySjBkVTJ1V2Y1bUQweWRHa3pRUFllUlRLQzVkU3RB0gFKQVVfeXFMTm80WTM2bEtzcDFLTkhOUjhoQkNmeFBQNzJNb0h0b2pnc1lMaDJKMGRVMnVXZjVtRDB5ZEdrelFQWWVSVEtDNWRTdEE?oc=5",
+      "matched_keywords": [
+        "會員經濟"
+      ],
+      "categories": [
+        "membership"
+      ],
+      "category_labels": [
+        "會員經濟"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vNFkzNmxLc3AxS05ITlI4aEJDZnhQUDcyTW9IdG9qZ3NZTGgySjBkVTJ1V2Y1bUQweWRHa3pRUFllUlRLQzVkU3RB0gFKQVVfeXFMTm80WTM2bEtzcDFLTkhOUjhoQkNmeFBQNzJNb0h0b2pnc1lMaDJKMGRVMnVXZjVtRDB5ZEdrelFQWWVSVEtDNWRTdEE?oc=5\" target=\"_blank\">Uber Eats「金U獎」表揚93家商家　會員與自取成夥伴經濟重點</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">立報傳媒</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。",
+        "classification": "會員經濟",
+        "summary_zh": "這則新聞聚焦於「Uber Eats「金U獎」表揚93家商家　會員與自取成夥伴經濟重點 - 立報傳媒」，可放在 會員經濟 脈絡下觀察。Uber Eats「金U獎」表揚93家商家 會員與自取成夥伴經濟重點&nbsp;&nbsp;立報傳媒",
+        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
       }
     },
     {
@@ -810,12 +1516,12 @@
       }
     },
     {
-      "id": "b46f7142bc89de3c",
+      "id": "1a6002e1a7674493",
       "period": "history_7d",
-      "title": "名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單連路邊粥粉麵飯都能搭| 品味生活 - udnSTYLE",
-      "source": "udnSTYLE",
+      "title": "名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單 連路邊粥粉麵飯都能搭 - 500輯",
+      "source": "500輯",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cmNuSHd4LURPUWsyUEdqLTRXMzNfaVhUaXNDYTI5QjNSQzN1YUtNZUtpeW1RSE9wallTQnFHNHRYY0h3cVMzbERTNHl6YTRqemE3dFZ2aUp3UGVNOVRCMXZzQW56blBzbFhIMm1RbTNKZUExR1pKWnJZZVJYSFk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tOXczSEZsaXNxVURDM0t6UlFpTGYwYThmUmR2bGUzdy1Sb2VXRHlDVkRXLTdEbGxUdzhGcmdXd2ZkZDFnSVRkczc2aHhpVnhqeTYydnFxNGxmZ1hFcUJ1YdIBZkFVX3lxTE5yakFkTjJpbzZDVjZnbExxWkdfSjZNdWhTaWZEdVc2TXJZem5CZjZsUlMySDI0cjBmMGg2WUxHNUxBTElTNnk2ckgzeXhkVUYxNFJoWWxGWnpNaDNJc2I2SEJKaFFTZw?oc=5",
       "matched_keywords": [
         "酒吧新開幕"
       ],
@@ -825,13 +1531,13 @@
       "category_labels": [
         "競品異動"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE54cmNuSHd4LURPUWsyUEdqLTRXMzNfaVhUaXNDYTI5QjNSQzN1YUtNZUtpeW1RSE9wallTQnFHNHRYY0h3cVMzbERTNHl6YTRqemE3dFZ2aUp3UGVNOVRCMXZzQW56blBzbFhIMm1RbTNKZUExR1pKWnJZZVJYSFk?oc=5\" target=\"_blank\">名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單連路邊粥粉麵飯都能搭| 品味生活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udnSTYLE</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tOXczSEZsaXNxVURDM0t6UlFpTGYwYThmUmR2bGUzdy1Sb2VXRHlDVkRXLTdEbGxUdzhGcmdXd2ZkZDFnSVRkczc2aHhpVnhqeTYydnFxNGxmZ1hFcUJ1YdIBZkFVX3lxTE5yakFkTjJpbzZDVjZnbExxWkdfSjZNdWhTaWZEdVc2TXJZem5CZjZsUlMySDI0cjBmMGg2WUxHNUxBTElTNnk2ckgzeXhkVUYxNFJoWWxGWnpNaDNJc2I2SEJKaFFTZw?oc=5\" target=\"_blank\">名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單 連路邊粥粉麵飯都能搭</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">500輯</font>",
       "ai": {
         "worth_reading": true,
         "score": 3,
         "reason": "命中 酒吧新開幕，可作為「競品異動」的輔助觀察。",
         "classification": "競品異動",
-        "summary_zh": "這則新聞聚焦於「名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單連路邊粥粉麵飯都能搭| 品味生活 - udnSTYLE」，可放在 競品異動 脈絡下觀察。名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單連路邊粥粉麵飯都能搭| 品味生活&nbsp;&nbsp;udnSTYLE",
+        "summary_zh": "這則新聞聚焦於「名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單 連路邊粥粉麵飯都能搭 - 500輯」，可放在 競品異動 脈絡下觀察。名人帶路／香港是葡萄酒玩家的天堂！ 葡萄酒評論家T大公開私藏酒單 連路邊粥粉麵飯都能搭&nbsp;&nbsp;500輯",
         "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。"
       }
     },
@@ -888,32 +1594,6 @@
       }
     },
     {
-      "id": "fc332f6889d2a4b5",
-      "period": "history_7d",
-      "title": "外送平台下一個10年如何成長？Uber Eats從王品會員串接、大苑子外帶自取深化「夥伴經濟」 - 食力 foodNEXT",
-      "source": "食力 foodNEXT",
-      "published_at": "2026-12-17T14:01:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0X1ZuRVZ0MTJOX2VyUXozME5HRW1xTkp6a0hVeDNIazFfMGdaY3dYSnlnVjhzcU4xdU5HVk84czlSRXFXZDlJd2ZFU1RIM3dnanZOY1pRdjZQZnBiTjZLQTRPbVhFUQ?oc=5",
-      "matched_keywords": [
-        "會員經濟"
-      ],
-      "categories": [
-        "membership"
-      ],
-      "category_labels": [
-        "會員經濟"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0X1ZuRVZ0MTJOX2VyUXozME5HRW1xTkp6a0hVeDNIazFfMGdaY3dYSnlnVjhzcU4xdU5HVk84czlSRXFXZDlJd2ZFU1RIM3dnanZOY1pRdjZQZnBiTjZLQTRPbVhFUQ?oc=5\" target=\"_blank\">外送平台下一個10年如何成長？Uber Eats從王品會員串接、大苑子外帶自取深化「夥伴經濟」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">食力 foodNEXT</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 4,
-        "reason": "命中 會員經濟，且與「會員經濟」高度相關，值得優先閱讀。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「外送平台下一個10年如何成長？Uber Eats從王品會員串接、大苑子外帶自取深化「夥伴經濟」 - 食力 foodNEXT」，可放在 會員經濟 脈絡下觀察。外送平台下一個10年如何成長？Uber Eats從王品會員串接、大苑子外帶自取深化「夥伴經濟」&nbsp;&nbsp;食力 foodNEXT",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「會員經濟」切入。"
-      }
-    },
-    {
       "id": "c8911152ea4e36c5",
       "period": "history_7d",
       "title": "外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成 - 自由時報",
@@ -921,31 +1601,31 @@
       "published_at": "2026-12-17T12:02:44+00:00",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YTGUxRGppZzVJSVBIdkNzYU1jc1lIbUxRTmpYckhRdm5qdy0ta3lrN19mS1dSS2o3Yl9pNnA2YkhOZ2N0TnM3RFJnSzEyNnV6MmNOSW8tdFQ?oc=5",
       "matched_keywords": [
-        "餐飲會員"
+        "餐飲行銷"
       ],
       "categories": [
-        "membership"
+        "marketing"
       ],
       "category_labels": [
-        "會員經濟"
+        "行銷靈感"
       ],
       "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YTGUxRGppZzVJSVBIdkNzYU1jc1lIbUxRTmpYckhRdm5qdy0ta3lrN19mS1dSS2o3Yl9pNnA2YkhOZ2N0TnM3RFJnSzEyNnV6MmNOSW8tdFQ?oc=5\" target=\"_blank\">外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">自由時報</font>",
       "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 餐飲會員，可作為「會員經濟」的輔助觀察。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成 - 自由時報」，可放在 會員經濟 脈絡下觀察。外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成&nbsp;&nbsp;自由時報",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「餐飲會員」切入。"
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。",
+        "classification": "行銷靈感",
+        "summary_zh": "這則新聞聚焦於「外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成 - 自由時報」，可放在 行銷靈感 脈絡下觀察。外帶自取訂單升溫！foodpanda成長92％、Uber Eats年增逾4成&nbsp;&nbsp;自由時報",
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
       }
     },
     {
-      "id": "7de2db69dd0a9262",
+      "id": "99e1b47ed1b0b41c",
       "period": "history_7d",
-      "title": "foodpanda：會員數創新高將強化配送準時- 財經 - 華視新聞網",
-      "source": "華視新聞網",
-      "published_at": "2026-12-17T11:54:49+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzV1c094ZktVS1dGeEVVWXJwWmV1UmNRY3hmdG9XZmpMbXpmTHJUX3ZmVXBKYVJ3dmgzQkx1RnJEcUh2YktKYnlfd2ttU1l5M1JMYlZ5ZEdMUThpbXE5UDZSNUR0RC1jYldoeDVR?oc=5",
+      "title": "foodpanda：會員數創新高　將強化配送準時 - 經濟日報",
+      "source": "經濟日報",
+      "published_at": "2026-12-17T12:01:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbjNaTHJ2QnFGaHNQMnNhbzhyQ1REQm8wLUY3cE1OSklLQkxKRW1sUjR3bzFYUmtxNXJ2UHdWZ0VxMldvNG9WSnp0RG9EY01Zc21sZXRqUkdvQdIBX0FVX3lxTE1EZ1JPekJhZnl5S1JUQXU3YUpMREd1RjQwMV8yYXEwd0xHT0NIeG5XaUhaQ3ZGT2l6bHZ3Tl82QUF2N2ZlQjdHbDZmcUkybURjUmI4ZnNVS1ZuN19SY2JJ?oc=5",
       "matched_keywords": [
         "餐飲會員"
       ],
@@ -955,13 +1635,13 @@
       "category_labels": [
         "會員經濟"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzV1c094ZktVS1dGeEVVWXJwWmV1UmNRY3hmdG9XZmpMbXpmTHJUX3ZmVXBKYVJ3dmgzQkx1RnJEcUh2YktKYnlfd2ttU1l5M1JMYlZ5ZEdMUThpbXE5UDZSNUR0RC1jYldoeDVR?oc=5\" target=\"_blank\">foodpanda：會員數創新高將強化配送準時- 財經</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">華視新聞網</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbjNaTHJ2QnFGaHNQMnNhbzhyQ1REQm8wLUY3cE1OSklLQkxKRW1sUjR3bzFYUmtxNXJ2UHdWZ0VxMldvNG9WSnp0RG9EY01Zc21sZXRqUkdvQdIBX0FVX3lxTE1EZ1JPekJhZnl5S1JUQXU3YUpMREd1RjQwMV8yYXEwd0xHT0NIeG5XaUhaQ3ZGT2l6bHZ3Tl82QUF2N2ZlQjdHbDZmcUkybURjUmI4ZnNVS1ZuN19SY2JJ?oc=5\" target=\"_blank\">foodpanda：會員數創新高　將強化配送準時</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">經濟日報</font>",
       "ai": {
         "worth_reading": true,
         "score": 4,
         "reason": "命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。",
         "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「foodpanda：會員數創新高將強化配送準時- 財經 - 華視新聞網」，可放在 會員經濟 脈絡下觀察。foodpanda：會員數創新高將強化配送準時- 財經&nbsp;&nbsp;華視新聞網",
+        "summary_zh": "這則新聞聚焦於「foodpanda：會員數創新高　將強化配送準時 - 經濟日報」，可放在 會員經濟 脈絡下觀察。foodpanda：會員數創新高 將強化配送準時&nbsp;&nbsp;經濟日報",
         "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「餐飲會員」切入。"
       }
     },
@@ -992,58 +1672,6 @@
         "classification": "市場情報",
         "summary_zh": "這則新聞聚焦於「從吃美食、搭捷運到刷臉結帳！揭密新世代刷卡三大趨勢 - 鏡週刊Mirror Media」，可放在 市場情報、世界料理趨勢 脈絡下觀察。從吃美食、搭捷運到刷臉結帳！揭密新世代刷卡三大趨勢&nbsp;&nbsp;鏡週刊Mirror Media",
         "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢、美食趨勢」切入。"
-      }
-    },
-    {
-      "id": "8778449ffdab5148",
-      "period": "history_7d",
-      "title": "餐飲旺季拚業績! 限定青森蘋果甜點搶攻味蕾| 生活 - 非凡新聞台",
-      "source": "非凡新聞台",
-      "published_at": "2026-12-17T10:17:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HcVRLdjRXdzdyaDU0bjZ6d2dyaE5zZmFVNkVXVWpMeEgtYUs4QjZzdHl2SzAwSkt6WnlKanNidVVZMjhEeTVCNEFRX3VDN1hTSkRLd1NERlpGb0E?oc=5",
-      "matched_keywords": [
-        "餐飲行銷"
-      ],
-      "categories": [
-        "marketing"
-      ],
-      "category_labels": [
-        "行銷靈感"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HcVRLdjRXdzdyaDU0bjZ6d2dyaE5zZmFVNkVXVWpMeEgtYUs4QjZzdHl2SzAwSkt6WnlKanNidVVZMjhEeTVCNEFRX3VDN1hTSkRLd1NERlpGb0E?oc=5\" target=\"_blank\">餐飲旺季拚業績! 限定青森蘋果甜點搶攻味蕾| 生活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">非凡新聞台</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 餐飲行銷，但目前訊號較弱，可低優先追蹤。",
-        "classification": "行銷靈感",
-        "summary_zh": "這則新聞聚焦於「餐飲旺季拚業績! 限定青森蘋果甜點搶攻味蕾| 生活 - 非凡新聞台」，可放在 行銷靈感 脈絡下觀察。餐飲旺季拚業績! 限定青森蘋果甜點搶攻味蕾| 生活&nbsp;&nbsp;非凡新聞台",
-        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
-      }
-    },
-    {
-      "id": "9e09ad4b9eb35dc2",
-      "period": "history_7d",
-      "title": "劍湖山渡假大飯店第9年住房提撥響應展望會助學行動 - PeoPo 公民新聞",
-      "source": "PeoPo 公民新聞",
-      "published_at": "2026-12-17T09:38:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSMFJIdW43R2NlRGNFdGNmS3NXcm1kMXQ4bkRERy0zWmNoWXZWamVmcUt1YmRtM3FPVUwzNUZNaml5MXFVSzZpOQ?oc=5",
-      "matched_keywords": [
-        "世界料理"
-      ],
-      "categories": [
-        "world_cuisine"
-      ],
-      "category_labels": [
-        "世界料理趨勢"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSMFJIdW43R2NlRGNFdGNmS3NXcm1kMXQ4bkRERy0zWmNoWXZWamVmcUt1YmRtM3FPVUwzNUZNaml5MXFVSzZpOQ?oc=5\" target=\"_blank\">劍湖山渡假大飯店第9年住房提撥響應展望會助學行動</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PeoPo 公民新聞</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 世界料理，但目前訊號較弱，可低優先追蹤。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「劍湖山渡假大飯店第9年住房提撥響應展望會助學行動 - PeoPo 公民新聞」，可放在 世界料理趨勢 脈絡下觀察。劍湖山渡假大飯店第9年住房提撥響應展望會助學行動&nbsp;&nbsp;PeoPo 公民新聞",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「世界料理」切入。"
       }
     },
     {
@@ -1104,32 +1732,6 @@
       }
     },
     {
-      "id": "3a2034dfabcbfe62",
-      "period": "history_7d",
-      "title": "東京傳奇平價鰻魚飯「名代宇奈とと」今天開幕！99元、買一送一優惠一次看 - ELLE",
-      "source": "ELLE",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0p5Uno5VDNZM0p4M0lXZEpJWjQ5cjU0UV9Bc1RETlhGQ2V4LWlaWkZMYUZpMlo1aWZoMFpPWHpTMVJzWFFvUHdvREhIOTRub0ZaZWd2dVg1RWlJZ3FZNmJGaW9yLU9CaWN2MFNFRWtvSXRtUGRodTZRdE4taXFRVVIyTHdRalNueU53ZUdBeklUZUo0S3RoMzFlZHlkYXc?oc=5",
-      "matched_keywords": [
-        "酒吧新開幕"
-      ],
-      "categories": [
-        "competitors"
-      ],
-      "category_labels": [
-        "競品異動"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0p5Uno5VDNZM0p4M0lXZEpJWjQ5cjU0UV9Bc1RETlhGQ2V4LWlaWkZMYUZpMlo1aWZoMFpPWHpTMVJzWFFvUHdvREhIOTRub0ZaZWd2dVg1RWlJZ3FZNmJGaW9yLU9CaWN2MFNFRWtvSXRtUGRodTZRdE4taXFRVVIyTHdRalNueU53ZUdBeklUZUo0S3RoMzFlZHlkYXc?oc=5\" target=\"_blank\">東京傳奇平價鰻魚飯「名代宇奈とと」今天開幕！99元、買一送一優惠一次看</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ELLE</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 4,
-        "reason": "命中 酒吧新開幕，且與「競品異動」高度相關，值得優先閱讀。",
-        "classification": "競品異動",
-        "summary_zh": "這則新聞聚焦於「東京傳奇平價鰻魚飯「名代宇奈とと」今天開幕！99元、買一送一優惠一次看 - ELLE」，可放在 競品異動 脈絡下觀察。東京傳奇平價鰻魚飯「名代宇奈とと」今天開幕！99元、買一送一優惠一次看&nbsp;&nbsp;ELLE",
-        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。"
-      }
-    },
-    {
       "id": "2e2be418aaab65f5",
       "period": "history_7d",
       "title": "貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場 - Niusnews妞新聞",
@@ -1137,51 +1739,48 @@
       "published_at": "2026-12-17T07:40:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaVFl1eHlBUTFOWGgtWk5Jd0ZNRlNYcDN4aHBzcGQ0eFpjeGhCX1h6LVhqNktIbHVRWFFIMzAtYnlmNTVDbEk3aWJTcw?oc=5",
       "matched_keywords": [
-        "精釀酒吧",
         "精釀啤酒"
       ],
       "categories": [
-        "competitors",
         "craft_beer"
       ],
       "category_labels": [
-        "競品異動",
         "精釀啤酒"
       ],
       "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaVFl1eHlBUTFOWGgtWk5Jd0ZNRlNYcDN4aHBzcGQ0eFpjeGhCX1h6LVhqNktIbHVRWFFIMzAtYnlmNTVDbEk3aWJTcw?oc=5\" target=\"_blank\">貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Niusnews妞新聞</font>",
       "ai": {
         "worth_reading": true,
         "score": 5,
-        "reason": "命中 精釀酒吧、精釀啤酒，且與「競品異動」高度相關，值得優先閱讀。",
-        "classification": "競品異動",
-        "summary_zh": "這則新聞聚焦於「貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場 - Niusnews妞新聞」，可放在 競品異動、精釀啤酒 脈絡下觀察。貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場&nbsp;&nbsp;Niusnews妞新聞",
-        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「精釀酒吧、精釀啤酒」切入。"
+        "reason": "命中 精釀啤酒，且與「精釀啤酒」高度相關，值得優先閱讀。",
+        "classification": "精釀啤酒",
+        "summary_zh": "這則新聞聚焦於「貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場 - Niusnews妞新聞」，可放在 精釀啤酒 脈絡下觀察。貓下去敦北十週年攜手米凱樂開啤酒吧！丹麥精釀配招牌涼麵超對味，冬至小湯圓、聖誕葡萄酒暢飲優惠同步登場&nbsp;&nbsp;Niusnews妞新聞",
+        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「精釀啤酒」切入。"
       }
     },
     {
-      "id": "99ab18fd548754df",
+      "id": "ebd59f330ea50f65",
       "period": "history_7d",
-      "title": "SOGO 大巨蛋感謝慶！會員享 3200 元電子折價券、美食買一送一、三麗鷗消費禮一次看 - 上報Up Media",
-      "source": "上報Up Media",
-      "published_at": "2026-12-17T06:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbXg3N2ZORnlpaDVSQ01Oa1g1cEhEa3Q3bDZjMC1ZcDZONVN0bDVrYWRrR2pPWUpsOTNoV0RNU21tdG90cUp3SjNCbVk0RFp1MHBJTVZYVUdzZnM?oc=5",
+      "title": "BESTie 人生催淚辛酸畫面 懷著夢想唱跳的她們一路上獲得了什麼 - 鏡週刊Mirror Media",
+      "source": "鏡週刊Mirror Media",
+      "published_at": "2026-12-17T06:39:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zd1Fja0JBbl9NZE81VkY5NTFuTHR5ZThkSG93bGJJTEVNbUVOUWgwc1EzTVZaRHh1YmtwUGdmLTI0THVmQUpLVlJrcHMwbExEYmJfWUQ0OXBhUUdNaW9FVkpiSHI1UQ?oc=5",
       "matched_keywords": [
-        "餐飲會員"
+        "啤酒餐廳"
       ],
       "categories": [
-        "membership"
+        "competitors"
       ],
       "category_labels": [
-        "會員經濟"
+        "競品異動"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbXg3N2ZORnlpaDVSQ01Oa1g1cEhEa3Q3bDZjMC1ZcDZONVN0bDVrYWRrR2pPWUpsOTNoV0RNU21tdG90cUp3SjNCbVk0RFp1MHBJTVZYVUdzZnM?oc=5\" target=\"_blank\">SOGO 大巨蛋感謝慶！會員享 3200 元電子折價券、美食買一送一、三麗鷗消費禮一次看</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上報Up Media</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zd1Fja0JBbl9NZE81VkY5NTFuTHR5ZThkSG93bGJJTEVNbUVOUWgwc1EzTVZaRHh1YmtwUGdmLTI0THVmQUpLVlJrcHMwbExEYmJfWUQ0OXBhUUdNaW9FVkpiSHI1UQ?oc=5\" target=\"_blank\">BESTie 人生催淚辛酸畫面 懷著夢想唱跳的她們一路上獲得了什麼</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
       "ai": {
         "worth_reading": true,
-        "score": 4,
-        "reason": "命中 餐飲會員，且與「會員經濟」高度相關，值得優先閱讀。",
-        "classification": "會員經濟",
-        "summary_zh": "這則新聞聚焦於「SOGO 大巨蛋感謝慶！會員享 3200 元電子折價券、美食買一送一、三麗鷗消費禮一次看 - 上報Up Media」，可放在 會員經濟 脈絡下觀察。SOGO 大巨蛋感謝慶！會員享 3200 元電子折價券、美食買一送一、三麗鷗消費禮一次看&nbsp;&nbsp;上報Up Media",
-        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「餐飲會員」切入。"
+        "score": 3,
+        "reason": "命中 啤酒餐廳，可作為「競品異動」的輔助觀察。",
+        "classification": "競品異動",
+        "summary_zh": "這則新聞聚焦於「BESTie 人生催淚辛酸畫面 懷著夢想唱跳的她們一路上獲得了什麼 - 鏡週刊Mirror Media」，可放在 競品異動 脈絡下觀察。BESTie 人生催淚辛酸畫面 懷著夢想唱跳的她們一路上獲得了什麼&nbsp;&nbsp;鏡週刊Mirror Media",
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「啤酒餐廳」切入。"
       }
     },
     {
@@ -1219,7 +1818,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc3FUcTdZVnUwRV8xMkl2RVRlb3pXYjN3NHYtVDZCMFlvbENKUVV3eWF1UWROOWVjRFVlS0dXREU4NzFJd0Z3XzZqX2JjNHZxSnc?oc=5",
       "matched_keywords": [
         "精釀酒吧",
-        "精釀啤酒",
         "啤酒節"
       ],
       "categories": [
@@ -1234,10 +1832,10 @@
       "ai": {
         "worth_reading": true,
         "score": 5,
-        "reason": "命中 精釀酒吧、精釀啤酒、啤酒節，且與「競品異動」高度相關，值得優先閱讀。",
+        "reason": "命中 精釀酒吧、啤酒節，且與「競品異動」高度相關，值得優先閱讀。",
         "classification": "競品異動",
         "summary_zh": "這則新聞聚焦於「貓下去敦北十週年攜手米凱樂啤酒吧 丹麥精釀碰撞台味美食 - 蕃新聞」，可放在 競品異動、精釀啤酒 脈絡下觀察。貓下去敦北十週年攜手米凱樂啤酒吧 丹麥精釀碰撞台味美食&nbsp;&nbsp;蕃新聞",
-        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「精釀酒吧、精釀啤酒」切入。"
+        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「精釀酒吧、啤酒節」切入。"
       }
     },
     {
@@ -1319,29 +1917,29 @@
       }
     },
     {
-      "id": "bfda7b7f951a5cf4",
+      "id": "0c9de5270544134e",
       "period": "history_7d",
-      "title": "2026超商美食年度盤點！7-ELEVEN揭曉7大爆紅食飲趨勢，免剝殼水煮蛋、搞怪布丁都上榜 - udn 女子漾",
-      "source": "udn 女子漾",
-      "published_at": "2026-12-16T09:34:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUcER1N21ZVUFKZVB6Qk5sVXVvb2VoSU5lTzVTMFRXS1FPUm9BOVJCVE83S2phdlJ1ZTNIVFFrWTJmeDdUX0RnVVh3WmY5RjF4UjRXXzJ4OXNySU9CdjhTZUFn0gFiQVVfeXFMUFRwRHU3bVlVQUplUHpCTmxVdW9vZWhJTmVPNVMwVFdLUU9Sb0E5UkJUTzdLamF2UnVlM0hUUWtZMmZ4N1RfRGdVWHdaZjlGMXhSNFdfMng5c3JJT0J2OFNlQWc?oc=5",
+      "title": "叫外送也能賺哩程 美航聯手DoorDash 消費滿20元累積雙重點數 - 世界新聞網",
+      "source": "世界新聞網",
+      "published_at": "2026-12-16T09:11:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KZVNjaFVSdGVvNFFJXzFwNERZMGZCTzRGRkx1d3gxTFYyZndMZUFuWTJnUk5PZEYtY0xWUGlNeFNKX2xkX0NpM2Roazc2b0ZJZmJ4a2U1Tjc1UDVtbDVNbXlLdmVxcmPSAWdBVV95cUxNSmVTY2hVUnRlbzRRSV8xcDREWTBmQk80RkZMdXd4MUxWMmZ3TGVBblkyZ1JOT2RGLWNMVlBpTXhTSl9sZF9DaTNkaGs3Nm9GSWZieGtlNU43NVA1bWw1TW15S3ZlcXJj?oc=5",
       "matched_keywords": [
-        "美食趨勢"
+        "餐飲會員"
       ],
       "categories": [
-        "world_cuisine"
+        "membership"
       ],
       "category_labels": [
-        "世界料理趨勢"
+        "會員經濟"
       ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUcER1N21ZVUFKZVB6Qk5sVXVvb2VoSU5lTzVTMFRXS1FPUm9BOVJCVE83S2phdlJ1ZTNIVFFrWTJmeDdUX0RnVVh3WmY5RjF4UjRXXzJ4OXNySU9CdjhTZUFn0gFiQVVfeXFMUFRwRHU3bVlVQUplUHpCTmxVdW9vZWhJTmVPNVMwVFdLUU9Sb0E5UkJUTzdLamF2UnVlM0hUUWtZMmZ4N1RfRGdVWHdaZjlGMXhSNFdfMng5c3JJT0J2OFNlQWc?oc=5\" target=\"_blank\">2026超商美食年度盤點！7-ELEVEN揭曉7大爆紅食飲趨勢，免剝殼水煮蛋、搞怪布丁都上榜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn 女子漾</font>",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KZVNjaFVSdGVvNFFJXzFwNERZMGZCTzRGRkx1d3gxTFYyZndMZUFuWTJnUk5PZEYtY0xWUGlNeFNKX2xkX0NpM2Roazc2b0ZJZmJ4a2U1Tjc1UDVtbDVNbXlLdmVxcmPSAWdBVV95cUxNSmVTY2hVUnRlbzRRSV8xcDREWTBmQk80RkZMdXd4MUxWMmZ3TGVBblkyZ1JOT2RGLWNMVlBpTXhTSl9sZF9DaTNkaGs3Nm9GSWZieGtlNU43NVA1bWw1TW15S3ZlcXJj?oc=5\" target=\"_blank\">叫外送也能賺哩程 美航聯手DoorDash 消費滿20元累積雙重點數</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">世界新聞網</font>",
       "ai": {
         "worth_reading": true,
         "score": 3,
-        "reason": "命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「2026超商美食年度盤點！7-ELEVEN揭曉7大爆紅食飲趨勢，免剝殼水煮蛋、搞怪布丁都上榜 - udn 女子漾」，可放在 世界料理趨勢 脈絡下觀察。2026超商美食年度盤點！7-ELEVEN揭曉7大爆紅食飲趨勢，免剝殼水煮蛋、搞怪布丁都上榜&nbsp;&nbsp;udn 女子漾",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
+        "reason": "命中 餐飲會員，可作為「會員經濟」的輔助觀察。",
+        "classification": "會員經濟",
+        "summary_zh": "這則新聞聚焦於「叫外送也能賺哩程 美航聯手DoorDash 消費滿20元累積雙重點數 - 世界新聞網」，可放在 會員經濟 脈絡下觀察。叫外送也能賺哩程 美航聯手DoorDash 消費滿20元累積雙重點數&nbsp;&nbsp;世界新聞網",
+        "abv_value": "可用於優化會員分眾、回訪誘因與 LINE 推播策略。本則可從「餐飲會員」切入。"
       }
     },
     {
@@ -1368,6 +1966,32 @@
         "classification": "競品異動",
         "summary_zh": "這則新聞聚焦於「HAHA GELATO、Bar Chu朱式會社進駐三重一村 - 中央社 CNA」，可放在 競品異動 脈絡下觀察。HAHA GELATO、Bar Chu朱式會社進駐三重一村&nbsp;&nbsp;中央社 CNA",
         "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「酒吧新開幕」切入。"
+      }
+    },
+    {
+      "id": "16e49ee4a12c3102",
+      "period": "history_7d",
+      "title": "「2026超商食飲趨勢」你都跟上了嗎！7-ELEVEN揭曉年度7大熱門話題 - udn",
+      "source": "udn",
+      "published_at": "2026-12-16T08:30:55+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jaHlPYzdWXzk3eVNIOEZ5bGRWY2hkZ3lyMWN6QzNzV2FEbXNhVW4yd1BsZTIzZG9OZDhiZXN1TUt5Y1dlbDU3di1fSWlUQUNPRENTZHRpRVN5Vzg5?oc=5",
+      "matched_keywords": [
+        "美食趨勢"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jaHlPYzdWXzk3eVNIOEZ5bGRWY2hkZ3lyMWN6QzNzV2FEbXNhVW4yd1BsZTIzZG9OZDhiZXN1TUt5Y1dlbDU3di1fSWlUQUNPRENTZHRpRVN5Vzg5?oc=5\" target=\"_blank\">「2026超商食飲趨勢」你都跟上了嗎！7-ELEVEN揭曉年度7大熱門話題</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 3,
+        "reason": "命中 美食趨勢，可作為「世界料理趨勢」的輔助觀察。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「「2026超商食飲趨勢」你都跟上了嗎！7-ELEVEN揭曉年度7大熱門話題 - udn」，可放在 世界料理趨勢 脈絡下觀察。「2026超商食飲趨勢」你都跟上了嗎！7-ELEVEN揭曉年度7大熱門話題&nbsp;&nbsp;udn",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
       }
     },
     {
@@ -1423,32 +2047,6 @@
       }
     },
     {
-      "id": "517eff0fcfcb612f",
-      "period": "history_7d",
-      "title": "還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看 - udn 女子漾",
-      "source": "udn 女子漾",
-      "published_at": "2026-12-16T02:53:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVZlVkhTSU41bG1pMVRIeThCeXFMR0VxX2tIdm9HcGZnUF80TS12bXRNOXpteFRhQVdHQ3U4d2ZpYTh6VmU4REZudl9TY1RSUHd4RDFNN0hXSTBrWGs3dG9uT0UyVnQwOEs2TWJGTl85N0hCVm1uSjZHTW1LdDhiZzVsSdIBYkFVX3lxTE9MaDMyNlZIeUsyNGpJaHlyMHlCNXdwVTl5ZXpYdF9aSFgtNzF4SXRGRnJrdi1Ic05mc0haTkpQdklrVmZDT18xQ3BfSGE1RmU5NWtEV3ZGamVBc0tyR0txQldR?oc=5",
-      "matched_keywords": [
-        "餐廳社群行銷"
-      ],
-      "categories": [
-        "marketing"
-      ],
-      "category_labels": [
-        "行銷靈感"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVZlVkhTSU41bG1pMVRIeThCeXFMR0VxX2tIdm9HcGZnUF80TS12bXRNOXpteFRhQVdHQ3U4d2ZpYTh6VmU4REZudl9TY1RSUHd4RDFNN0hXSTBrWGs3dG9uT0UyVnQwOEs2TWJGTl85N0hCVm1uSjZHTW1LdDhiZzVsSdIBYkFVX3lxTE9MaDMyNlZIeUsyNGpJaHlyMHlCNXdwVTl5ZXpYdF9aSFgtNzF4SXRGRnJrdi1Ic05mc0haTkpQdklrVmZDT18xQ3BfSGE1RmU5NWtEV3ZGamVBc0tyR0txQldR?oc=5\" target=\"_blank\">還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn 女子漾</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 餐廳社群行銷，但目前訊號較弱，可低優先追蹤。",
-        "classification": "行銷靈感",
-        "summary_zh": "這則新聞聚焦於「還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看 - udn 女子漾」，可放在 行銷靈感 脈絡下觀察。還在自己比價、查餐廳空位？Meta個人AI「MUSE」4大聰明用法一次看&nbsp;&nbsp;udn 女子漾",
-        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐廳社群行銷」切入。"
-      }
-    },
-    {
       "id": "6e114d61e2bb2beb",
       "period": "history_7d",
       "title": "社長專欄》告別流血打折戰！從「生日禮行銷」看懂餐飲業的數據變現與款待經濟 - SPN新聞網",
@@ -1478,32 +2076,6 @@
       }
     },
     {
-      "id": "b47861f9f4f1e555",
-      "period": "history_7d",
-      "title": "2026餐飲營收刷新高跨價格帶拓品牌搶商機| 生活 - 非凡新聞台",
-      "source": "非凡新聞台",
-      "published_at": "2026-12-15T20:41:52+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WllLUlg4R0dmeXdFWlE2RTJYTVdtSmtIQ1ZGejlKdDFkRjBnY01zUHYyM2hxVndWQTVpM0dibGVDRW94SlV4aEtwb2gtNWVLN05xQlBOLS1taTN6?oc=5",
-      "matched_keywords": [
-        "台灣餐飲市場"
-      ],
-      "categories": [
-        "market"
-      ],
-      "category_labels": [
-        "市場情報"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0WllLUlg4R0dmeXdFWlE2RTJYTVdtSmtIQ1ZGejlKdDFkRjBnY01zUHYyM2hxVndWQTVpM0dibGVDRW94SlV4aEtwb2gtNWVLN05xQlBOLS1taTN6?oc=5\" target=\"_blank\">2026餐飲營收刷新高跨價格帶拓品牌搶商機| 生活</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">非凡新聞台</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 台灣餐飲市場，可作為「市場情報」的輔助觀察。",
-        "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「2026餐飲營收刷新高跨價格帶拓品牌搶商機| 生活 - 非凡新聞台」，可放在 市場情報 脈絡下觀察。2026餐飲營收刷新高跨價格帶拓品牌搶商機| 生活&nbsp;&nbsp;非凡新聞台",
-        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
-      }
-    },
-    {
       "id": "3ea3c82c969a3a77",
       "period": "history_7d",
       "title": "有流量就夠了嗎？品牌社群行銷如何從追曝光走向經營長期關係？ - 食力 foodNEXT",
@@ -1511,8 +2083,7 @@
       "published_at": "2026-12-15T17:27:42+00:00",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWm9zUmVqOFBnOUFZSHZ6WEhqcENlZXQzdUlCTGtnVWVCMnpxMFNlTi1tRm8taEFvS3p0Y1FTYWtjX05fbG9wU2EyMzhwcFZkUGVHYnY1RmwwY3c?oc=5",
       "matched_keywords": [
-        "餐飲行銷",
-        "餐廳社群行銷"
+        "餐飲行銷"
       ],
       "categories": [
         "marketing"
@@ -1523,11 +2094,11 @@
       "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWm9zUmVqOFBnOUFZSHZ6WEhqcENlZXQzdUlCTGtnVWVCMnpxMFNlTi1tRm8taEFvS3p0Y1FTYWtjX05fbG9wU2EyMzhwcFZkUGVHYnY1RmwwY3c?oc=5\" target=\"_blank\">有流量就夠了嗎？品牌社群行銷如何從追曝光走向經營長期關係？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">食力 foodNEXT</font>",
       "ai": {
         "worth_reading": true,
-        "score": 5,
-        "reason": "命中 餐飲行銷、餐廳社群行銷，且與「行銷靈感」高度相關，值得優先閱讀。",
+        "score": 4,
+        "reason": "命中 餐飲行銷，且與「行銷靈感」高度相關，值得優先閱讀。",
         "classification": "行銷靈感",
         "summary_zh": "這則新聞聚焦於「有流量就夠了嗎？品牌社群行銷如何從追曝光走向經營長期關係？ - 食力 foodNEXT」，可放在 行銷靈感 脈絡下觀察。有流量就夠了嗎？品牌社群行銷如何從追曝光走向經營長期關係？&nbsp;&nbsp;食力 foodNEXT",
-        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷、餐廳社群行銷」切入。"
+        "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
       }
     },
     {
@@ -1609,32 +2180,6 @@
       }
     },
     {
-      "id": "8dc9b56932b5a065",
-      "period": "history_7d",
-      "title": "真實版「深夜食堂」在哪？這幾家讓你半夜味蕾大開 - 三立新聞",
-      "source": "三立新聞",
-      "published_at": "2026-12-15T12:08:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hWE1HbEJwY3NKOFdaZl9lVE9JYndFOEcyQ3pweFNHZnBCLUIzdEVTWVNkZXFQZWNfR0h0VFFHdEhBTzJLZ1U40gFLQVVfeXFMT3c1NURGVXRoNno1THdCREprU0pDNnJiQTB3Y1JqRkk4c3RqdUNVWDRfTHNTZC12SGticG5yaGg3TUJ1TFdwUnUzVEZr?oc=5",
-      "matched_keywords": [
-        "ABV Bar Kitchen"
-      ],
-      "categories": [
-        "brand_monitoring"
-      ],
-      "category_labels": [
-        "品牌監控"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1hWE1HbEJwY3NKOFdaZl9lVE9JYndFOEcyQ3pweFNHZnBCLUIzdEVTWVNkZXFQZWNfR0h0VFFHdEhBTzJLZ1U40gFLQVVfeXFMT3c1NURGVXRoNno1THdCREprU0pDNnJiQTB3Y1JqRkk4c3RqdUNVWDRfTHNTZC12SGticG5yaGg3TUJ1TFdwUnUzVEZr?oc=5\" target=\"_blank\">真實版「深夜食堂」在哪？這幾家讓你半夜味蕾大開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">三立新聞</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 ABV Bar Kitchen，可作為「品牌監控」的輔助觀察。",
-        "classification": "品牌監控",
-        "summary_zh": "這則新聞聚焦於「真實版「深夜食堂」在哪？這幾家讓你半夜味蕾大開 - 三立新聞」，可放在 品牌監控 脈絡下觀察。真實版「深夜食堂」在哪？這幾家讓你半夜味蕾大開&nbsp;&nbsp;三立新聞",
-        "abv_value": "可協助 ABV 掌握品牌被討論的情境，及早回應口碑與搜尋需求。本則可從「ABV Bar Kitchen」切入。"
-      }
-    },
-    {
       "id": "01fce82bbae75309",
       "period": "history_7d",
       "title": "獨家／8千多退稅金「刷護照變4千」大筆消費全消失？專家教戰自保3步驟 - LIFE 生活網",
@@ -1713,32 +2258,6 @@
       }
     },
     {
-      "id": "dab4da9787c95b5b",
-      "period": "history_7d",
-      "title": "異國餐飲深耕社區商圈 文山區南洋餐館以跨國香料與手作甩餅搶攻日常餐桌 - 理財周刊",
-      "source": "理財周刊",
-      "published_at": "2026-12-15T05:46:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Jd1dkU21XQVZsZE9iQkRKMEpFekJoN0U1bkRWOWJWU1p0ci1Sd2tIOXFxajJTeUZxVnVlLWNfcnBsY0RVTlFQdS04TnZuWDlQWTNIZEx5bHl2RDM5ZUpGYk1lY2psZVdCVzJNV3lIUQ?oc=5",
-      "matched_keywords": [
-        "異國料理"
-      ],
-      "categories": [
-        "world_cuisine"
-      ],
-      "category_labels": [
-        "世界料理趨勢"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5Jd1dkU21XQVZsZE9iQkRKMEpFekJoN0U1bkRWOWJWU1p0ci1Sd2tIOXFxajJTeUZxVnVlLWNfcnBsY0RVTlFQdS04TnZuWDlQWTNIZEx5bHl2RDM5ZUpGYk1lY2psZVdCVzJNV3lIUQ?oc=5\" target=\"_blank\">異國餐飲深耕社區商圈 文山區南洋餐館以跨國香料與手作甩餅搶攻日常餐桌</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">理財周刊</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 異國料理，但目前訊號較弱，可低優先追蹤。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「異國餐飲深耕社區商圈 文山區南洋餐館以跨國香料與手作甩餅搶攻日常餐桌 - 理財周刊」，可放在 世界料理趨勢 脈絡下觀察。異國餐飲深耕社區商圈 文山區南洋餐館以跨國香料與手作甩餅搶攻日常餐桌&nbsp;&nbsp;理財周刊",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「異國料理」切入。"
-      }
-    },
-    {
       "id": "67e9113eb475c295",
       "period": "history_7d",
       "title": "APICTA Awards 2026 臺灣奪20獎牌居冠 數位科技結合AI打造跨域創新 - 台北市電腦商業同業公會Taipei Computer Association",
@@ -1788,6 +2307,32 @@
         "classification": "行銷靈感",
         "summary_zh": "這則新聞聚焦於「WEIGO餐飲規劃攜手富圖恩管理顧問- 商情 - 工商時報」，可放在 行銷靈感 脈絡下觀察。WEIGO餐飲規劃攜手富圖恩管理顧問- 商情&nbsp;&nbsp;工商時報",
         "abv_value": "可延伸為社群貼文、短影音或節慶活動主題，協助 ABV 提高內容新鮮度。本則可從「餐飲行銷」切入。"
+      }
+    },
+    {
+      "id": "63565fa6492d9364",
+      "period": "history_7d",
+      "title": "2026 TikTok 台灣年度趨勢出爐！從創意過節、熱血應援到懷舊娛樂，四大趨勢解密社群熱潮 - PChome Online 新聞",
+      "source": "PChome Online 新聞",
+      "published_at": "2026-12-14T11:28:26+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3dCbjZ6VzZjNEk0YmgtQmhMVHQ4UVNZZVdsUTY5enRlRFZObm1scG5SOWxYLUJTUnZ5QWRqenRocktvOHBuWDM2dktGWXVZb1BUY19FUlFSQUJxY0laMGRNWUxleWtTOHAwSDBnQm9lWFFTZ0hvanM1MkRoN2ZPanBmaHE3QnJha0V0MVFPZENuU00?oc=5",
+      "matched_keywords": [
+        "美食趨勢"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3dCbjZ6VzZjNEk0YmgtQmhMVHQ4UVNZZVdsUTY5enRlRFZObm1scG5SOWxYLUJTUnZ5QWRqenRocktvOHBuWDM2dktGWXVZb1BUY19FUlFSQUJxY0laMGRNWUxleWtTOHAwSDBnQm9lWFFTZ0hvanM1MkRoN2ZPanBmaHE3QnJha0V0MVFPZENuU00?oc=5\" target=\"_blank\">2026 TikTok 台灣年度趨勢出爐！從創意過節、熱血應援到懷舊娛樂，四大趨勢解密社群熱潮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PChome Online 新聞</font>",
+      "ai": {
+        "worth_reading": true,
+        "score": 4,
+        "reason": "命中 美食趨勢，且與「世界料理趨勢」高度相關，值得優先閱讀。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「2026 TikTok 台灣年度趨勢出爐！從創意過節、熱血應援到懷舊娛樂，四大趨勢解密社群熱潮 - PChome Online 新聞」，可放在 世界料理趨勢 脈絡下觀察。2026 TikTok 台灣年度趨勢出爐！從創意過節、熱血應援到懷舊娛樂，四大趨勢解密社群熱潮&nbsp;&nbsp;PChome Online 新聞",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
       }
     },
     {
@@ -1870,6 +2415,32 @@
         "classification": "市場情報",
         "summary_zh": "這則新聞聚焦於「台灣餐飲產值破9千億背後藏隱憂？「唯賀餐飲高峰會」集結五大名師領航突圍 - 勢傳媒」，可放在 市場情報 脈絡下觀察。台灣餐飲產值破9千億背後藏隱憂？「唯賀餐飲高峰會」集結五大名師領航突圍&nbsp;&nbsp;勢傳媒",
         "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「餐飲趨勢」切入。"
+      }
+    },
+    {
+      "id": "bd5579e38fad1334",
+      "period": "history_7d",
+      "title": "🎄✨全台北最夢幻的冬日盛典，跟著光一起出發吧～ - 臺北市政府全球資訊網",
+      "source": "臺北市政府全球資訊網",
+      "published_at": "2026-12-14T06:47:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU40bDBVbi1NSnZrVUUzV0ExZDJmcE5UZkQ1X2hwbFZsQ1hWZkxVNGFMU00xaWtMVG50RmxhNVhYRTlTTzZEd3pBNm4zV0tDay15Q0RXNDc4OHlOR0J3V09VNXpOelVGMm1KVU5yeG9jVnl5S1U1cGFCQmlzMDR6MWxfWURoOUpNV2NOeXIxZ25TODJ1Tk5iZW5YTTlmN2h3?oc=5",
+      "matched_keywords": [
+        "異國料理"
+      ],
+      "categories": [
+        "world_cuisine"
+      ],
+      "category_labels": [
+        "世界料理趨勢"
+      ],
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU40bDBVbi1NSnZrVUUzV0ExZDJmcE5UZkQ1X2hwbFZsQ1hWZkxVNGFMU00xaWtMVG50RmxhNVhYRTlTTzZEd3pBNm4zV0tDay15Q0RXNDc4OHlOR0J3V09VNXpOelVGMm1KVU5yeG9jVnl5S1U1cGFCQmlzMDR6MWxfWURoOUpNV2NOeXIxZ25TODJ1Tk5iZW5YTTlmN2h3?oc=5\" target=\"_blank\">🎄✨全台北最夢幻的冬日盛典，跟著光一起出發吧～</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">臺北市政府全球資訊網</font>",
+      "ai": {
+        "worth_reading": false,
+        "score": 2,
+        "reason": "命中 異國料理，但目前訊號較弱，可低優先追蹤。",
+        "classification": "世界料理趨勢",
+        "summary_zh": "這則新聞聚焦於「🎄✨全台北最夢幻的冬日盛典，跟著光一起出發吧～ - 臺北市政府全球資訊網」，可放在 世界料理趨勢 脈絡下觀察。🎄✨全台北最夢幻的冬日盛典，跟著光一起出發吧～&nbsp;&nbsp;臺北市政府全球資訊網",
+        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「異國料理」切入。"
       }
     },
     {
@@ -2026,162 +2597,6 @@
         "classification": "市場情報",
         "summary_zh": "這則新聞聚焦於「日本三重縣×WIRED CHAYA推「4款期間限定餐飲」點餐填問卷抽日本雙人住宿 - 17news民生好報」，可放在 市場情報 脈絡下觀察。日本三重縣×WIRED CHAYA推「4款期間限定餐飲」點餐填問卷抽日本雙人住宿&nbsp;&nbsp;17news民生好報",
         "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
-      }
-    },
-    {
-      "id": "b54697e5f94b1e70",
-      "period": "history_7d",
-      "title": "Lexus跨年煙火保留席限量登場！精選三大高空餐廳共賞台北101璀璨煙火 - Yahoo - 汽機車",
-      "source": "Yahoo - 汽機車",
-      "published_at": "2026-12-13T14:40:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPMENrdHRUM2xXRGNLcjZFeEw5cUROODNBWXFLekpTdUgxVWNFbE5qbXpUSkF6M3l2YjZ1OFoyNTI3NVNhbENtbFZvUl9EZWItbVpmMmthaTRXMG56WmJYbnpNTEZFWXo2dkFJUHRxT1ZiSzlNLWwyVmQtMkd4RENZQmxGSjJRclBCSTdKLUQ0THc4V3VuNmJtTmdheGhyTmNvWHdzMEFEWk9vRU92c2U0V09XZHA1X2hzV1JTbHN5TjdOQ2NGdTdtM3pfRjZ0eWd2NkhVYlA5LTRYbnR6Z0l6RkM3WGNKRVczbzhPeUxyRmhYc0ZyUEMySDhMbXJrYzNCMDNlajNoamhXc0Y1OVlubFUxUVpPSEtoV0FQOGhTdkdrSG9ESEhBT3J6VGdHZTZlQl9RRU1odlBPTTRYZzAyN1h4bkM5ampVMG13d2RaMFhqZXhhcjFFV0xacjY1VlBqZU5CNll0TGZWX3czbzhfSjZoZFk0TDB4alMxU2ZRcEZuZC10RkF1UldLZHhMaXhXN0J5MENxNlBKTkkzZzJrMzV4Z18tUTVJVUJj?oc=5",
-      "matched_keywords": [
-        "異國料理"
-      ],
-      "categories": [
-        "world_cuisine"
-      ],
-      "category_labels": [
-        "世界料理趨勢"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwNBVV95cUxPMENrdHRUM2xXRGNLcjZFeEw5cUROODNBWXFLekpTdUgxVWNFbE5qbXpUSkF6M3l2YjZ1OFoyNTI3NVNhbENtbFZvUl9EZWItbVpmMmthaTRXMG56WmJYbnpNTEZFWXo2dkFJUHRxT1ZiSzlNLWwyVmQtMkd4RENZQmxGSjJRclBCSTdKLUQ0THc4V3VuNmJtTmdheGhyTmNvWHdzMEFEWk9vRU92c2U0V09XZHA1X2hzV1JTbHN5TjdOQ2NGdTdtM3pfRjZ0eWd2NkhVYlA5LTRYbnR6Z0l6RkM3WGNKRVczbzhPeUxyRmhYc0ZyUEMySDhMbXJrYzNCMDNlajNoamhXc0Y1OVlubFUxUVpPSEtoV0FQOGhTdkdrSG9ESEhBT3J6VGdHZTZlQl9RRU1odlBPTTRYZzAyN1h4bkM5ampVMG13d2RaMFhqZXhhcjFFV0xacjY1VlBqZU5CNll0TGZWX3czbzhfSjZoZFk0TDB4alMxU2ZRcEZuZC10RkF1UldLZHhMaXhXN0J5MENxNlBKTkkzZzJrMzV4Z18tUTVJVUJj?oc=5\" target=\"_blank\">Lexus跨年煙火保留席限量登場！精選三大高空餐廳共賞台北101璀璨煙火</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo - 汽機車</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 異國料理，但目前訊號較弱，可低優先追蹤。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「Lexus跨年煙火保留席限量登場！精選三大高空餐廳共賞台北101璀璨煙火 - Yahoo - 汽機車」，可放在 世界料理趨勢 脈絡下觀察。Lexus跨年煙火保留席限量登場！精選三大高空餐廳共賞台北101璀璨煙火&nbsp;&nbsp;Yahoo - 汽機車",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「異國料理」切入。"
-      }
-    },
-    {
-      "id": "369c0f3eec6bcc8b",
-      "period": "history_7d",
-      "title": "餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲",
-      "source": "ETtoday新聞雲",
-      "published_at": "2026-12-13T12:25:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6WWFMTGh0c1g4bUpxS1UxZk5paVlDb3gwQVdOUHpDQkt3N095dWgtX29Vd2tBR1U2Q2dpWE4zY2M2bEdUZ1ZQSG4xb1BjbThJcHdOaEVjSjdoM1cyZkHSAUtBVV95cUxPUVNRWEc2bjBzbEwyOEw2UjFhSVNxLVJPZDhoeGFhbHF4M2RJNC12d0xaTzVkR291eHg4cWZ3ZkU0T3NfMlBwMTBrd0E?oc=5",
-      "matched_keywords": [
-        "台灣餐飲市場"
-      ],
-      "categories": [
-        "market"
-      ],
-      "category_labels": [
-        "市場情報"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6WWFMTGh0c1g4bUpxS1UxZk5paVlDb3gwQVdOUHpDQkt3N095dWgtX29Vd2tBR1U2Q2dpWE4zY2M2bEdUZ1ZQSG4xb1BjbThJcHdOaEVjSjdoM1cyZkHSAUtBVV95cUxPUVNRWEc2bjBzbEwyOEw2UjFhSVNxLVJPZDhoeGFhbHF4M2RJNC12d0xaTzVkR291eHg4cWZ3ZkU0T3NfMlBwMTBrd0E?oc=5\" target=\"_blank\">餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ETtoday新聞雲</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 4,
-        "reason": "命中 台灣餐飲市場，且與「市場情報」高度相關，值得優先閱讀。",
-        "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海 - ETtoday新聞雲」，可放在 市場情報 脈絡下觀察。餐飲市場競爭白熱化 業者跨領域交流尋求品牌新藍海&nbsp;&nbsp;ETtoday新聞雲",
-        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「台灣餐飲市場」切入。"
-      }
-    },
-    {
-      "id": "66a2638c8547366b",
-      "period": "history_7d",
-      "title": "「日本三重祭」12/12登場同步打造三重觀光主題展示 - 台灣民眾電子報",
-      "source": "台灣民眾電子報",
-      "published_at": "2026-12-13T10:39:49+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oQ0prdG0yRjFDYXd5ZXJIZUtZVlBkYzdHTnpPak12SXRNWTBWZjk1QjcxcmZZLW9NV0Y0S1RXSXhkRmNNQkotSA?oc=5",
-      "matched_keywords": [
-        "觀光餐飲"
-      ],
-      "categories": [
-        "market"
-      ],
-      "category_labels": [
-        "市場情報"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oQ0prdG0yRjFDYXd5ZXJIZUtZVlBkYzdHTnpPak12SXRNWTBWZjk1QjcxcmZZLW9NV0Y0S1RXSXhkRmNNQkotSA?oc=5\" target=\"_blank\">「日本三重祭」12/12登場同步打造三重觀光主題展示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">台灣民眾電子報</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 觀光餐飲，但目前訊號較弱，可低優先追蹤。",
-        "classification": "市場情報",
-        "summary_zh": "這則新聞聚焦於「「日本三重祭」12/12登場同步打造三重觀光主題展示 - 台灣民眾電子報」，可放在 市場情報 脈絡下觀察。「日本三重祭」12/12登場同步打造三重觀光主題展示&nbsp;&nbsp;台灣民眾電子報",
-        "abv_value": "可作為 ABV 評估餐飲需求、消費情緒與商圈變化的參考。本則可從「觀光餐飲」切入。"
-      }
-    },
-    {
-      "id": "228cae4d31aa41a0",
-      "period": "history_7d",
-      "title": "十二碼大戰仙台邁那比女足5-4埼玉精靈女足 - 懂球帝",
-      "source": "懂球帝",
-      "published_at": "2026-12-13T07:40:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VRUFjdUFoeXJ4SDEyRzg2STA4OXpHT1dCRmJHOTI1Ny0zaWF3Tk03VkdQcGhBaEloVTFRcXFFMF83dzdvSUtYNElmUFYzcjItVzYwd0JKWU93djg?oc=5",
-      "matched_keywords": [
-        "啤酒節"
-      ],
-      "categories": [
-        "craft_beer"
-      ],
-      "category_labels": [
-        "精釀啤酒"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VRUFjdUFoeXJ4SDEyRzg2STA4OXpHT1dCRmJHOTI1Ny0zaWF3Tk03VkdQcGhBaEloVTFRcXFFMF83dzdvSUtYNElmUFYzcjItVzYwd0JKWU93djg?oc=5\" target=\"_blank\">十二碼大戰仙台邁那比女足5-4埼玉精靈女足</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 啤酒節，可作為「精釀啤酒」的輔助觀察。",
-        "classification": "精釀啤酒",
-        "summary_zh": "這則新聞聚焦於「十二碼大戰仙台邁那比女足5-4埼玉精靈女足 - 懂球帝」，可放在 精釀啤酒 脈絡下觀察。十二碼大戰仙台邁那比女足5-4埼玉精靈女足&nbsp;&nbsp;懂球帝",
-        "abv_value": "可協助 ABV 強化啤酒選品、酒款教育與餐酒搭配內容。本則可從「啤酒節」切入。"
-      }
-    },
-    {
-      "id": "0fdb196933ab87e2",
-      "period": "history_7d",
-      "title": "台灣名店／非「筆」尋常 novium極山 - 鏡週刊Mirror Media",
-      "source": "鏡週刊Mirror Media",
-      "published_at": "2026-12-12T22:28:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQTBRY1NhS1BXZWc3MTdzX24xZzdDdWpWNXhqeHVmVkVFanJoUjZFelFkODVsOV9Bek50Y0VfckZxTkFRWDVkOVZGOEJGQnZyOTJzdldzMW1kT28?oc=5",
-      "matched_keywords": [
-        "啤酒餐廳"
-      ],
-      "categories": [
-        "competitors"
-      ],
-      "category_labels": [
-        "競品異動"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQTBRY1NhS1BXZWc3MTdzX24xZzdDdWpWNXhqeHVmVkVFanJoUjZFelFkODVsOV9Bek50Y0VfckZxTkFRWDVkOVZGOEJGQnZyOTJzdldzMW1kT28?oc=5\" target=\"_blank\">台灣名店／非「筆」尋常 novium極山</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鏡週刊Mirror Media</font>",
-      "ai": {
-        "worth_reading": true,
-        "score": 3,
-        "reason": "命中 啤酒餐廳，可作為「競品異動」的輔助觀察。",
-        "classification": "競品異動",
-        "summary_zh": "這則新聞聚焦於「台灣名店／非「筆」尋常 novium極山 - 鏡週刊Mirror Media」，可放在 競品異動 脈絡下觀察。台灣名店／非「筆」尋常 novium極山&nbsp;&nbsp;鏡週刊Mirror Media",
-        "abv_value": "可用來追蹤同業展店、活動包裝與產品組合，協助 ABV 調整檔期與店型定位。本則可從「啤酒餐廳」切入。"
-      }
-    },
-    {
-      "id": "c5427176581191c8",
-      "period": "history_7d",
-      "title": "美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 商傳媒",
-      "source": "商傳媒",
-      "published_at": "2026-12-12T20:56:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOZDB6RUxNRG5JbUJuRlV5MFpuQjVJbi1pVl80aHIwbC1JVXh4Y2hxdGk4WVFQMWZFODcwY3lQbW5Jd0NFai16Nk9IYnpyZlBZOEgtYzE0VHFicnp4dXR5UzlFN0hVUFItMVZjeERkZmtkaUNxb0tGUzVzQzNMTG5JU0tyaE1fWW9VZVJLNTNpWDlOUGdQekRiSHVHYi13OWdTaFVPYXc1T2lhZHlGVnhxS24wcUM2aTQyLWRmcnJ1d2E5QTh5c2VZU0FoQ3BQYXpMZzlJVmhzbjJUOHotX29zM3hYc3c1NWlLTGUzRmw3VmRtVWcxemwtaHhPcjY5Q1NYZVNTeXB1N1NES09IempqT0JUaURhcHZaRkVNTXl2dVBkTVJDOUllRnpfTHNJQVZRWUZFS2pSdFBDSG1NVWlCQ081ajFWbGlxcVFPVm9tbTBfZGZrME91cUlIX1JOUjMwR1ZlMl9xTUZwZGhG?oc=5",
-      "matched_keywords": [
-        "美食趨勢"
-      ],
-      "categories": [
-        "world_cuisine"
-      ],
-      "category_labels": [
-        "世界料理趨勢"
-      ],
-      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AJBVV95cUxOZDB6RUxNRG5JbUJuRlV5MFpuQjVJbi1pVl80aHIwbC1JVXh4Y2hxdGk4WVFQMWZFODcwY3lQbW5Jd0NFai16Nk9IYnpyZlBZOEgtYzE0VHFicnp4dXR5UzlFN0hVUFItMVZjeERkZmtkaUNxb0tGUzVzQzNMTG5JU0tyaE1fWW9VZVJLNTNpWDlOUGdQekRiSHVHYi13OWdTaFVPYXc1T2lhZHlGVnhxS24wcUM2aTQyLWRmcnJ1d2E5QTh5c2VZU0FoQ3BQYXpMZzlJVmhzbjJUOHotX29zM3hYc3c1NWlLTGUzRmw3VmRtVWcxemwtaHhPcjY5Q1NYZVNTeXB1N1NES09IempqT0JUaURhcHZaRkVNTXl2dVBkTVJDOUllRnpfTHNJQVZRWUZFS2pSdFBDSG1NVWlCQ081ajFWbGlxcVFPVm9tbTBfZGZrME91cUlIX1JOUjMwR1ZlMl9xTUZwZGhG?oc=5\" target=\"_blank\">美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">商傳媒</font>",
-      "ai": {
-        "worth_reading": false,
-        "score": 2,
-        "reason": "命中 美食趨勢，但目前訊號較弱，可低優先追蹤。",
-        "classification": "世界料理趨勢",
-        "summary_zh": "這則新聞聚焦於「美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單 - 商傳媒」，可放在 世界料理趨勢 脈絡下觀察。美食成出國關鍵 聖安東尼奧躋身全球頂尖旅遊名單&nbsp;&nbsp;商傳媒",
-        "abv_value": "可支援 ABV 菜單故事、主題餐期與跨國料理溝通角度。本則可從「美食趨勢」切入。"
       }
     }
   ]
